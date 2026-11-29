@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-11-29T19:41:21Z",
-  "lastOk": "2026-11-29T19:41:21Z",
+  "fetched": "2026-11-29T20:41:56Z",
+  "lastOk": "2026-11-29T20:41:56Z",
   "rows": [
    {
     "classes": [
@@ -2251,8 +2251,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-11-29T18:54:19Z",
-  "fetched": "2026-11-29T19:41:21Z",
+  "feedUpdated": "2026-11-29T19:54:21Z",
+  "fetched": "2026-11-29T20:41:56Z",
   "series": [
    {
     "anchors": [
@@ -8192,9 +8192,9 @@
    "ok": true
   },
   "ams2": {
-   "checked": "2026-11-29T19:41:21Z",
+   "checked": "2026-11-29T20:41:56Z",
    "found": 7,
-   "lastOk": "2026-11-29T19:41:21Z",
+   "lastOk": "2026-11-29T20:41:56Z",
    "ok": true
   },
   "lfm": {
@@ -8210,10 +8210,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-11-29T20:36:54Z",
-   "feedUpdated": "2026-11-29T18:54:19Z",
+   "checked": "2026-11-29T20:41:56Z",
+   "feedUpdated": "2026-11-29T19:54:21Z",
    "found": 7,
-   "lastOk": "2026-11-29T20:36:54Z",
+   "lastOk": "2026-11-29T20:41:56Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-11-29T20:21:45Z",
@@ -8231,6 +8231,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-11-29T20:36:54Z",
+ "updated": "2026-11-29T20:41:56Z",
  "version": 1
 }
