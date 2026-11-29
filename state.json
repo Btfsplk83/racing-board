@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-11-29T12:35:22Z",
-  "lastOk": "2026-11-29T12:35:22Z",
+  "fetched": "2026-11-29T13:36:23Z",
+  "lastOk": "2026-11-29T13:36:23Z",
   "rows": [
    {
     "classes": [
@@ -257,8 +257,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-11-29T13:05:51Z",
-  "lastOk": "2026-11-29T13:05:51Z",
+  "fetched": "2026-11-29T13:36:23Z",
+  "lastOk": "2026-11-29T13:36:23Z",
   "rows": [
    {
     "cars": [
@@ -2328,8 +2328,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-11-29T11:54:06Z",
-  "fetched": "2026-11-29T12:35:22Z",
+  "feedUpdated": "2026-11-29T12:54:08Z",
+  "fetched": "2026-11-29T13:36:23Z",
   "series": [
    {
     "anchors": [
@@ -5858,7 +5858,7 @@
   "Twin Ring Motegi - Road Course": {
    "practiceMin": 5,
    "sec": 256,
-   "seen": "2026-11-29T11:34:39Z"
+   "seen": "2026-11-29T13:36:23Z"
   },
   "Watkins Glen International - Grand Prix with Inner Loop": {
    "practiceMin": 5,
@@ -5883,7 +5883,7 @@
    "game": "acevo",
    "id": "acevo-fanatec-eifel-trophy-nurburgring-24h",
    "kind": "Championship",
-   "lastSeen": "2026-11-29T13:21:03Z",
+   "lastSeen": "2026-11-29T13:36:23Z",
    "starts": [
     "2026-11-27T16:30:00Z",
     "2026-11-27T17:30:00Z",
@@ -5928,7 +5928,8 @@
     "2026-11-29T11:30:00Z",
     "2026-11-29T12:30:00Z",
     "2026-11-29T13:30:00Z",
-    "2026-11-29T14:30:00Z"
+    "2026-11-29T14:30:00Z",
+    "2026-11-29T15:30:00Z"
    ],
    "title": "Fanatec Eifel Trophy",
    "track": "Nurburgring - 24h",
@@ -5945,7 +5946,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-suzuka-gp",
    "kind": "Championship",
-   "lastSeen": "2026-11-29T13:21:03Z",
+   "lastSeen": "2026-11-29T13:36:23Z",
    "starts": [
     "2026-11-27T16:50:00Z",
     "2026-11-27T17:30:00Z",
@@ -5990,7 +5991,8 @@
     "2026-11-29T12:10:00Z",
     "2026-11-29T12:50:00Z",
     "2026-11-29T13:30:00Z",
-    "2026-11-29T14:10:00Z"
+    "2026-11-29T14:10:00Z",
+    "2026-11-29T14:50:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Suzuka - GP",
@@ -6007,7 +6009,7 @@
    "game": "acevo",
    "id": "acevo-gt4-super-sprint-imola-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-11-29T13:21:03Z",
+   "lastSeen": "2026-11-29T13:36:23Z",
    "starts": [
     "2026-11-27T16:40:00Z",
     "2026-11-27T17:20:00Z",
@@ -6070,7 +6072,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-laguna-seca-gp",
    "kind": "Championship",
-   "lastSeen": "2026-11-29T13:21:03Z",
+   "lastSeen": "2026-11-29T13:36:23Z",
    "starts": [
     "2026-11-27T16:15:00Z",
     "2026-11-27T16:45:00Z",
@@ -6137,7 +6139,7 @@
    "game": "acevo",
    "id": "acevo-vintage-trophy-watkins-glen-international-short",
    "kind": "Quick Race",
-   "lastSeen": "2026-11-29T13:21:03Z",
+   "lastSeen": "2026-11-29T13:36:23Z",
    "starts": [
     "2026-11-27T16:30:00Z",
     "2026-11-27T17:00:00Z",
@@ -6182,7 +6184,8 @@
     "2026-11-29T12:30:00Z",
     "2026-11-29T13:00:00Z",
     "2026-11-29T13:30:00Z",
-    "2026-11-29T14:00:00Z"
+    "2026-11-29T14:00:00Z",
+    "2026-11-29T14:30:00Z"
    ],
    "title": "Vintage Trophy",
    "track": "Watkins Glen International - Short",
@@ -6193,7 +6196,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-advanced-elms-super-60-daytona",
-   "lastSeen": "2026-11-29T13:21:03Z",
+   "lastSeen": "2026-11-29T13:36:23Z",
    "starts": [
     "2026-11-26T13:55:00Z",
     "2026-11-26T15:25:00Z",
@@ -6281,9 +6284,8 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-advanced-one-stint-sprint-spa-francorchamps",
-   "lastSeen": "2026-11-29T13:21:03Z",
+   "lastSeen": "2026-11-29T13:36:23Z",
    "starts": [
-    "2026-11-26T13:25:00Z",
     "2026-11-26T14:55:00Z",
     "2026-11-26T16:25:00Z",
     "2026-11-26T17:55:00Z",
@@ -6360,7 +6362,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-advanced-wec-xperience-paul-ricard-2025",
-   "lastSeen": "2026-11-29T13:21:03Z",
+   "lastSeen": "2026-11-29T13:36:23Z",
    "starts": [
     "2026-11-26T14:25:00Z",
     "2026-11-26T15:55:00Z",
@@ -6427,7 +6429,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-beginner-lmgt3-fixed-le-mans",
-   "lastSeen": "2026-11-29T13:21:03Z",
+   "lastSeen": "2026-11-29T13:36:23Z",
    "starts": [
     "2026-11-26T13:45:00Z",
     "2026-11-26T14:30:00Z",
@@ -6568,9 +6570,8 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-beginner-lmp3-fixed-spa-francorchamps",
-   "lastSeen": "2026-11-29T13:21:03Z",
+   "lastSeen": "2026-11-29T13:36:23Z",
    "starts": [
-    "2026-11-26T13:30:00Z",
     "2026-11-26T14:15:00Z",
     "2026-11-26T15:00:00Z",
     "2026-11-26T15:45:00Z",
@@ -6698,7 +6699,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-beginner-logitech-mclaren-g-challenge-winter-q4-portimao-wec-2023",
-   "lastSeen": "2026-11-29T13:21:03Z",
+   "lastSeen": "2026-11-29T13:36:23Z",
    "starts": [
     "2026-11-26T14:00:00Z",
     "2026-11-26T14:45:00Z",
@@ -6831,7 +6832,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-intermediate-elms-sprint-trophy-sebring",
-   "lastSeen": "2026-11-29T13:21:03Z",
+   "lastSeen": "2026-11-29T13:36:23Z",
    "starts": [
     "2026-11-26T13:50:00Z",
     "2026-11-26T14:50:00Z",
@@ -6926,7 +6927,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-intermediate-lmgt3-sprint-cup-circuit-de-barcelona-catalunya",
-   "lastSeen": "2026-11-29T13:21:03Z",
+   "lastSeen": "2026-11-29T13:36:23Z",
    "starts": [
     "2026-11-26T14:10:00Z",
     "2026-11-26T15:10:00Z",
@@ -7028,9 +7029,8 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-intermediate-prototype-classic-laguna-seca",
-   "lastSeen": "2026-11-29T13:21:03Z",
+   "lastSeen": "2026-11-29T13:36:23Z",
    "starts": [
-    "2026-11-26T13:30:00Z",
     "2026-11-26T14:30:00Z",
     "2026-11-26T15:30:00Z",
     "2026-11-26T16:30:00Z",
@@ -7897,23 +7897,22 @@
    "firstSeen": "2026-11-23T13:27:47Z",
    "game": "rr",
    "id": "rr-twin-ring-motegi-road-course",
-   "lastSeen": "2026-11-29T11:34:39Z",
+   "lastSeen": "2026-11-29T13:36:23Z",
    "leadSec": 256,
    "pool": {
     "carIds": {
-     "13394": "2026-11-29T11:34:39Z"
+     "13394": "2026-11-29T13:36:23Z"
     },
     "cars": {
-     "Alpine A110 Cup": "2026-11-29T11:34:39Z"
+     "Alpine A110 Cup": "2026-11-29T13:36:23Z"
     },
     "classes": {
-     "Alpine A110 Cup": "2026-11-29T11:34:39Z"
+     "Alpine A110 Cup": "2026-11-29T13:36:23Z"
     }
    },
    "practiceMin": 5,
-   "servers": 5,
+   "servers": 6,
    "starts": [
-    "2026-11-26T13:30:00Z",
     "2026-11-26T19:30:00Z",
     "2026-11-26T21:30:00Z",
     "2026-11-26T23:30:00Z",
@@ -7935,7 +7934,8 @@
     "2026-11-29T05:30:00Z",
     "2026-11-29T07:30:00Z",
     "2026-11-29T09:30:00Z",
-    "2026-11-29T11:30:00Z"
+    "2026-11-29T11:30:00Z",
+    "2026-11-29T13:30:00Z"
    ],
    "title": "Alpine A110 Cup",
    "track": "Twin Ring Motegi - Road Course",
@@ -8225,46 +8225,46 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-11-29T13:21:03Z",
+   "checked": "2026-11-29T13:36:23Z",
    "found": 5,
-   "lastOk": "2026-11-29T13:21:03Z",
+   "lastOk": "2026-11-29T13:36:23Z",
    "ok": true
   },
   "ams2": {
-   "checked": "2026-11-29T12:35:22Z",
+   "checked": "2026-11-29T13:36:23Z",
    "found": 7,
-   "lastOk": "2026-11-29T12:35:22Z",
+   "lastOk": "2026-11-29T13:36:23Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-11-29T13:05:51Z",
+   "checked": "2026-11-29T13:36:23Z",
    "found": 39,
-   "lastOk": "2026-11-29T13:05:51Z",
+   "lastOk": "2026-11-29T13:36:23Z",
    "ok": true
   },
   "lmu": {
-   "checked": "2026-11-29T13:21:03Z",
+   "checked": "2026-11-29T13:36:23Z",
    "found": 9,
-   "lastOk": "2026-11-29T13:21:03Z",
+   "lastOk": "2026-11-29T13:36:23Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-11-29T13:31:21Z",
-   "feedUpdated": "2026-11-29T11:54:06Z",
+   "checked": "2026-11-29T13:36:23Z",
+   "feedUpdated": "2026-11-29T12:54:08Z",
    "found": 7,
-   "lastOk": "2026-11-29T13:31:21Z",
+   "lastOk": "2026-11-29T13:36:23Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-11-29T13:05:51Z",
+    "checked": "2026-11-29T13:36:23Z",
     "found": 1,
     "leadSec": {
-     "Watkins Glen International - Grand Prix with Inner Loop": 256
+     "Twin Ring Motegi - Road Course": 256
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-11-29T13:31:21Z",
+ "updated": "2026-11-29T13:36:23Z",
  "version": 1
 }
