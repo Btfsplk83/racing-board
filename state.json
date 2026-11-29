@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-11-29T09:33:14Z",
-  "lastOk": "2026-11-29T09:33:14Z",
+  "fetched": "2026-11-29T10:33:55Z",
+  "lastOk": "2026-11-29T10:33:55Z",
   "rows": [
    {
     "classes": [
@@ -257,8 +257,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-11-29T10:03:41Z",
-  "lastOk": "2026-11-29T10:03:41Z",
+  "fetched": "2026-11-29T10:33:55Z",
+  "lastOk": "2026-11-29T10:33:55Z",
   "rows": [
    {
     "cars": [
@@ -1671,7 +1671,7 @@
      },
      {
       "name": "Toyota Altezza Cup",
-      "url": "https://mega.nz/file/wZ0WRBQB#h3fNcgYa9rXHFRj5IZ1YF4nvLaqq-Vxz8ZZ0Dxqj3zk"
+      "url": "https://sharemods.com/da7vsx1q3lre/toyota_altezza_cup.7z.html"
      },
      {
       "name": "BMW 318Ti Cup",
@@ -1964,10 +1964,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-11-29T10:20:00Z",
      "2026-11-29T12:20:00Z",
      "2026-11-29T14:20:00Z",
-     "2026-11-29T16:20:00Z"
+     "2026-11-29T16:20:00Z",
+     "2026-11-29T18:20:00Z"
     ],
     "title": "Open Wheel Championship",
     "track": "Losail",
@@ -2029,10 +2029,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-11-29T10:20:00Z",
      "2026-11-29T12:20:00Z",
      "2026-11-29T14:20:00Z",
-     "2026-11-29T16:20:00Z"
+     "2026-11-29T16:20:00Z",
+     "2026-11-29T18:20:00Z"
     ],
     "title": "Mazda Cup",
     "track": "Autodrom Most (No Chicane)",
@@ -2328,8 +2328,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-11-29T08:54:00Z",
-  "fetched": "2026-11-29T09:33:14Z",
+  "feedUpdated": "2026-11-29T09:54:02Z",
+  "fetched": "2026-11-29T10:33:55Z",
   "series": [
    {
     "anchors": [
@@ -5843,7 +5843,7 @@
   "Hockenheimring - Modern - Grand Prix": {
    "practiceMin": 5,
    "sec": 256,
-   "seen": "2026-11-29T08:32:31Z"
+   "seen": "2026-11-29T10:33:55Z"
   },
   "N\u00fcrburgring - Nordschleife - NLS": {
    "practiceMin": 10,
@@ -5883,7 +5883,7 @@
    "game": "acevo",
    "id": "acevo-fanatec-eifel-trophy-nurburgring-24h",
    "kind": "Championship",
-   "lastSeen": "2026-11-29T10:18:50Z",
+   "lastSeen": "2026-11-29T10:33:55Z",
    "starts": [
     "2026-11-27T16:30:00Z",
     "2026-11-27T17:30:00Z",
@@ -5925,7 +5925,8 @@
     "2026-11-29T08:30:00Z",
     "2026-11-29T09:30:00Z",
     "2026-11-29T10:30:00Z",
-    "2026-11-29T11:30:00Z"
+    "2026-11-29T11:30:00Z",
+    "2026-11-29T12:30:00Z"
    ],
    "title": "Fanatec Eifel Trophy",
    "track": "Nurburgring - 24h",
@@ -5942,7 +5943,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-suzuka-gp",
    "kind": "Championship",
-   "lastSeen": "2026-11-29T10:18:50Z",
+   "lastSeen": "2026-11-29T10:33:55Z",
    "starts": [
     "2026-11-27T16:50:00Z",
     "2026-11-27T17:30:00Z",
@@ -6000,7 +6001,7 @@
    "game": "acevo",
    "id": "acevo-gt4-super-sprint-imola-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-11-29T10:18:50Z",
+   "lastSeen": "2026-11-29T10:33:55Z",
    "starts": [
     "2026-11-27T16:40:00Z",
     "2026-11-27T17:20:00Z",
@@ -6058,7 +6059,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-laguna-seca-gp",
    "kind": "Championship",
-   "lastSeen": "2026-11-29T10:18:50Z",
+   "lastSeen": "2026-11-29T10:33:55Z",
    "starts": [
     "2026-11-27T16:15:00Z",
     "2026-11-27T16:45:00Z",
@@ -6119,7 +6120,7 @@
    "game": "acevo",
    "id": "acevo-vintage-trophy-watkins-glen-international-short",
    "kind": "Quick Race",
-   "lastSeen": "2026-11-29T10:18:50Z",
+   "lastSeen": "2026-11-29T10:33:55Z",
    "starts": [
     "2026-11-27T16:30:00Z",
     "2026-11-27T17:00:00Z",
@@ -6158,7 +6159,8 @@
     "2026-11-29T00:30:00Z",
     "2026-11-29T10:00:00Z",
     "2026-11-29T10:30:00Z",
-    "2026-11-29T11:00:00Z"
+    "2026-11-29T11:00:00Z",
+    "2026-11-29T11:30:00Z"
    ],
    "title": "Vintage Trophy",
    "track": "Watkins Glen International - Short",
@@ -6169,7 +6171,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-advanced-elms-super-60-daytona",
-   "lastSeen": "2026-11-29T10:18:50Z",
+   "lastSeen": "2026-11-29T10:33:55Z",
    "starts": [
     "2026-11-26T10:55:00Z",
     "2026-11-26T12:25:00Z",
@@ -6259,9 +6261,8 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-advanced-one-stint-sprint-spa-francorchamps",
-   "lastSeen": "2026-11-29T10:18:50Z",
+   "lastSeen": "2026-11-29T10:33:55Z",
    "starts": [
-    "2026-11-26T10:25:00Z",
     "2026-11-26T11:55:00Z",
     "2026-11-26T13:25:00Z",
     "2026-11-26T14:55:00Z",
@@ -6340,7 +6341,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-advanced-wec-xperience-paul-ricard-2025",
-   "lastSeen": "2026-11-29T10:18:50Z",
+   "lastSeen": "2026-11-29T10:33:55Z",
    "starts": [
     "2026-11-26T11:25:00Z",
     "2026-11-26T12:55:00Z",
@@ -6409,7 +6410,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-beginner-lmgt3-fixed-le-mans",
-   "lastSeen": "2026-11-29T10:18:50Z",
+   "lastSeen": "2026-11-29T10:33:55Z",
    "starts": [
     "2026-11-26T10:45:00Z",
     "2026-11-26T11:30:00Z",
@@ -6554,9 +6555,8 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-beginner-lmp3-fixed-spa-francorchamps",
-   "lastSeen": "2026-11-29T10:18:50Z",
+   "lastSeen": "2026-11-29T10:33:55Z",
    "starts": [
-    "2026-11-26T10:30:00Z",
     "2026-11-26T11:15:00Z",
     "2026-11-26T12:00:00Z",
     "2026-11-26T12:45:00Z",
@@ -6688,7 +6688,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-beginner-logitech-mclaren-g-challenge-winter-q4-portimao-wec-2023",
-   "lastSeen": "2026-11-29T10:18:50Z",
+   "lastSeen": "2026-11-29T10:33:55Z",
    "starts": [
     "2026-11-26T11:00:00Z",
     "2026-11-26T11:45:00Z",
@@ -6825,7 +6825,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-intermediate-elms-sprint-trophy-sebring",
-   "lastSeen": "2026-11-29T10:18:50Z",
+   "lastSeen": "2026-11-29T10:33:55Z",
    "starts": [
     "2026-11-26T10:50:00Z",
     "2026-11-26T11:50:00Z",
@@ -6923,7 +6923,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-intermediate-lmgt3-sprint-cup-circuit-de-barcelona-catalunya",
-   "lastSeen": "2026-11-29T10:18:50Z",
+   "lastSeen": "2026-11-29T10:33:55Z",
    "starts": [
     "2026-11-26T11:10:00Z",
     "2026-11-26T12:10:00Z",
@@ -7028,9 +7028,8 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-intermediate-prototype-classic-laguna-seca",
-   "lastSeen": "2026-11-29T10:18:50Z",
+   "lastSeen": "2026-11-29T10:33:55Z",
    "starts": [
-    "2026-11-26T10:30:00Z",
     "2026-11-26T11:30:00Z",
     "2026-11-26T12:30:00Z",
     "2026-11-26T13:30:00Z",
@@ -7586,23 +7585,22 @@
    "firstSeen": "2026-11-23T14:28:07Z",
    "game": "rr",
    "id": "rr-hockenheimring-modern-grand-prix",
-   "lastSeen": "2026-11-29T08:32:31Z",
+   "lastSeen": "2026-11-29T10:33:55Z",
    "leadSec": 256,
    "pool": {
     "carIds": {
-     "5051": "2026-11-29T08:32:31Z"
+     "5051": "2026-11-29T10:33:55Z"
     },
     "cars": {
-     "Tatuus F4": "2026-11-29T08:32:31Z"
+     "Tatuus F4": "2026-11-29T10:33:55Z"
     },
     "classes": {
-     "Tatuus F4 Cup": "2026-11-29T08:32:31Z"
+     "Tatuus F4 Cup": "2026-11-29T10:33:55Z"
     }
    },
    "practiceMin": 5,
-   "servers": 1,
+   "servers": 3,
    "starts": [
-    "2026-11-26T10:30:00Z",
     "2026-11-26T12:30:00Z",
     "2026-11-26T14:30:00Z",
     "2026-11-26T20:30:00Z",
@@ -7625,7 +7623,8 @@
     "2026-11-29T02:30:00Z",
     "2026-11-29T04:30:00Z",
     "2026-11-29T06:30:00Z",
-    "2026-11-29T08:30:00Z"
+    "2026-11-29T08:30:00Z",
+    "2026-11-29T10:30:00Z"
    ],
    "title": "Tatuus F4 Cup",
    "track": "Hockenheimring - Modern - Grand Prix",
@@ -8230,49 +8229,46 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-11-29T10:18:50Z",
+   "checked": "2026-11-29T10:33:55Z",
    "found": 5,
-   "lastOk": "2026-11-29T10:18:50Z",
+   "lastOk": "2026-11-29T10:33:55Z",
    "ok": true
   },
   "ams2": {
-   "checked": "2026-11-29T09:33:14Z",
+   "checked": "2026-11-29T10:33:55Z",
    "found": 7,
-   "lastOk": "2026-11-29T09:33:14Z",
+   "lastOk": "2026-11-29T10:33:55Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-11-29T10:03:41Z",
+   "checked": "2026-11-29T10:33:55Z",
    "found": 39,
-   "lastOk": "2026-11-29T10:03:41Z",
+   "lastOk": "2026-11-29T10:33:55Z",
    "ok": true
   },
   "lmu": {
-   "checked": "2026-11-29T10:18:50Z",
+   "checked": "2026-11-29T10:33:55Z",
    "found": 9,
-   "lastOk": "2026-11-29T10:18:50Z",
+   "lastOk": "2026-11-29T10:33:55Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-11-29T10:28:54Z",
-   "feedUpdated": "2026-11-29T08:54:00Z",
+   "checked": "2026-11-29T10:33:55Z",
+   "feedUpdated": "2026-11-29T09:54:02Z",
    "found": 7,
-   "lastOk": "2026-11-29T10:28:54Z",
+   "lastOk": "2026-11-29T10:33:55Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-11-29T10:03:41Z",
-    "found": 2,
+    "checked": "2026-11-29T10:33:55Z",
+    "found": 1,
     "leadSec": {
-     "Watkins Glen International - Grand Prix with Inner Loop": 256,
-     "WeatherTech Raceway Laguna Seca - Modern - Grand Prix": 256
+     "Hockenheimring - Modern - Grand Prix": 256
     },
-    "mismatch": [
-     "WeatherTech Raceway Laguna Seca - Modern - Grand Prix 09:00Z"
-    ]
+    "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-11-29T10:28:54Z",
+ "updated": "2026-11-29T10:33:55Z",
  "version": 1
 }
