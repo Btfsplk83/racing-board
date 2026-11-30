@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-11-30T11:44:45Z",
-  "lastOk": "2026-11-30T11:44:45Z",
+  "fetched": "2026-11-30T12:45:26Z",
+  "lastOk": "2026-11-30T12:45:26Z",
   "rows": [
    {
     "classes": [
@@ -257,8 +257,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-11-30T12:15:13Z",
-  "lastOk": "2026-11-30T12:15:13Z",
+  "fetched": "2026-11-30T12:45:26Z",
+  "lastOk": "2026-11-30T12:45:26Z",
   "rows": [
    {
     "cars": [
@@ -1901,10 +1901,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-11-30T12:20:00Z",
      "2026-11-30T14:20:00Z",
      "2026-11-30T16:20:00Z",
-     "2026-11-30T18:20:00Z"
+     "2026-11-30T18:20:00Z",
+     "2026-11-30T20:20:00Z"
     ],
     "title": "Open Wheel Championship",
     "track": "Yas Marina (Standing)",
@@ -1967,10 +1967,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-11-30T12:20:00Z",
      "2026-11-30T14:20:00Z",
      "2026-11-30T16:20:00Z",
-     "2026-11-30T18:20:00Z"
+     "2026-11-30T18:20:00Z",
+     "2026-11-30T20:20:00Z"
     ],
     "title": "Mazda Cup",
     "track": "Sachsenring LFM",
@@ -2266,8 +2266,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-11-30T10:54:50Z",
-  "fetched": "2026-11-30T11:44:45Z",
+  "feedUpdated": "2026-11-30T11:54:52Z",
+  "fetched": "2026-11-30T12:45:26Z",
   "series": [
    {
     "anchors": [
@@ -5766,7 +5766,7 @@
   "Circuit Zandvoort - Modern - Grand Prix": {
    "practiceMin": 5,
    "sec": 256,
-   "seen": "2026-11-30T11:44:45Z"
+   "seen": "2026-11-30T12:45:26Z"
   },
   "Circuit Zolder - Grand Prix": {
    "practiceMin": 5,
@@ -5787,6 +5787,11 @@
    "practiceMin": 10,
    "sec": 236,
    "seen": "2026-11-30T02:28:09Z"
+  },
+  "Road America - Grand Prix": {
+   "practiceMin": 5,
+   "sec": 256,
+   "seen": "2026-11-30T12:45:26Z"
   },
   "Salzburgring - Grand Prix": {
    "practiceMin": 5,
@@ -5831,7 +5836,7 @@
    "game": "acevo",
    "id": "acevo-fanatec-eifel-trophy-nurburgring-24h",
    "kind": "Championship",
-   "lastSeen": "2026-11-30T12:30:21Z",
+   "lastSeen": "2026-11-30T12:45:26Z",
    "starts": [
     "2026-11-27T16:30:00Z",
     "2026-11-27T17:30:00Z",
@@ -5911,7 +5916,7 @@
    "game": "acevo",
    "id": "acevo-flat-six-series-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-11-30T12:30:21Z",
+   "lastSeen": "2026-11-30T12:45:26Z",
    "starts": [
     "2026-11-30T11:50:00Z",
     "2026-11-30T12:30:00Z",
@@ -6012,7 +6017,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-watkins-glen-international-gp",
    "kind": "Championship",
-   "lastSeen": "2026-11-30T12:30:21Z",
+   "lastSeen": "2026-11-30T12:45:26Z",
    "starts": [
     "2026-11-30T12:10:00Z",
     "2026-11-30T12:50:00Z",
@@ -6111,11 +6116,12 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-kyalami-gp",
    "kind": "Championship",
-   "lastSeen": "2026-11-30T12:30:21Z",
+   "lastSeen": "2026-11-30T12:45:26Z",
    "starts": [
     "2026-11-30T12:15:00Z",
     "2026-11-30T12:45:00Z",
-    "2026-11-30T13:15:00Z"
+    "2026-11-30T13:15:00Z",
+    "2026-11-30T13:45:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Kyalami - GP",
@@ -6217,7 +6223,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Quick Race",
-   "lastSeen": "2026-11-30T12:30:21Z",
+   "lastSeen": "2026-11-30T12:45:26Z",
    "starts": [
     "2026-11-30T12:30:00Z",
     "2026-11-30T13:30:00Z",
@@ -6238,7 +6244,7 @@
    "game": "acevo",
    "id": "acevo-v6-cup-monza-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-11-30T12:30:21Z",
+   "lastSeen": "2026-11-30T12:45:26Z",
    "starts": [
     "2026-11-30T12:00:00Z",
     "2026-11-30T12:30:00Z",
@@ -6334,7 +6340,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-advanced-elms-super-60-daytona",
-   "lastSeen": "2026-11-30T12:30:21Z",
+   "lastSeen": "2026-11-30T12:45:26Z",
    "starts": [
     "2026-11-27T13:55:00Z",
     "2026-11-27T15:25:00Z",
@@ -6420,7 +6426,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-advanced-one-stint-sprint-spa-francorchamps",
-   "lastSeen": "2026-11-30T12:30:21Z",
+   "lastSeen": "2026-11-30T12:45:26Z",
    "starts": [
     "2026-11-27T13:25:00Z",
     "2026-11-27T14:55:00Z",
@@ -6498,7 +6504,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-advanced-wec-xperience-paul-ricard-2025",
-   "lastSeen": "2026-11-30T12:30:21Z",
+   "lastSeen": "2026-11-30T12:45:26Z",
    "starts": [
     "2026-11-27T12:55:00Z",
     "2026-11-27T14:25:00Z",
@@ -6565,7 +6571,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-beginner-lmgt3-fixed-le-mans",
-   "lastSeen": "2026-11-30T12:30:21Z",
+   "lastSeen": "2026-11-30T12:45:26Z",
    "starts": [
     "2026-11-27T13:00:00Z",
     "2026-11-27T13:45:00Z",
@@ -6705,9 +6711,8 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-beginner-lmp3-fixed-spa-francorchamps",
-   "lastSeen": "2026-11-30T12:30:21Z",
+   "lastSeen": "2026-11-30T12:45:26Z",
    "starts": [
-    "2026-11-27T12:45:00Z",
     "2026-11-27T13:30:00Z",
     "2026-11-27T14:15:00Z",
     "2026-11-27T15:00:00Z",
@@ -6834,7 +6839,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-beginner-logitech-mclaren-g-challenge-winter-q4-portimao-wec-2023",
-   "lastSeen": "2026-11-30T12:30:21Z",
+   "lastSeen": "2026-11-30T12:45:26Z",
    "starts": [
     "2026-11-27T13:15:00Z",
     "2026-11-27T14:00:00Z",
@@ -6966,7 +6971,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-intermediate-elms-sprint-trophy-sebring",
-   "lastSeen": "2026-11-30T12:30:21Z",
+   "lastSeen": "2026-11-30T12:45:26Z",
    "starts": [
     "2026-11-27T12:50:00Z",
     "2026-11-27T13:50:00Z",
@@ -7060,7 +7065,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-intermediate-lmgt3-sprint-cup-circuit-de-barcelona-catalunya",
-   "lastSeen": "2026-11-30T12:30:21Z",
+   "lastSeen": "2026-11-30T12:45:26Z",
    "starts": [
     "2026-11-27T13:10:00Z",
     "2026-11-27T14:10:00Z",
@@ -7162,7 +7167,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-intermediate-prototype-classic-laguna-seca",
-   "lastSeen": "2026-11-30T12:30:21Z",
+   "lastSeen": "2026-11-30T12:45:26Z",
    "starts": [
     "2026-11-27T13:30:00Z",
     "2026-11-27T14:30:00Z",
@@ -7439,17 +7444,17 @@
    "firstSeen": "2026-11-17T03:58:39Z",
    "game": "rr",
    "id": "rr-circuit-zandvoort-modern-grand-prix",
-   "lastSeen": "2026-11-30T11:44:45Z",
+   "lastSeen": "2026-11-30T12:45:26Z",
    "leadSec": 256,
    "pool": {
     "carIds": {
-     "7183": "2026-11-30T11:44:45Z"
+     "7183": "2026-11-30T12:45:26Z"
     },
     "cars": {
-     "AMG-Mercedes C-Klasse DTM": "2026-11-30T11:44:45Z"
+     "AMG-Mercedes C-Klasse DTM": "2026-11-30T12:45:26Z"
     },
     "classes": {
-     "C-Klasse DTM 2005": "2026-11-30T11:44:45Z"
+     "C-Klasse DTM 2005": "2026-11-30T12:45:26Z"
     }
    },
    "practiceMin": 5,
@@ -7465,7 +7470,8 @@
     "2026-11-29T17:00:00Z",
     "2026-11-29T19:00:00Z",
     "2026-11-29T21:00:00Z",
-    "2026-11-30T11:45:00Z"
+    "2026-11-30T11:45:00Z",
+    "2026-11-30T12:45:00Z"
    ],
    "title": "C-Klasse DTM 2005",
    "track": "Circuit Zandvoort - Modern - Grand Prix",
@@ -7509,7 +7515,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-11-27T12:45:00Z",
     "2026-11-27T13:45:00Z",
     "2026-11-27T14:45:00Z",
     "2026-11-27T17:45:00Z",
@@ -7909,6 +7914,42 @@
    "title": "DTM 1995",
    "track": "Norisring - Grand Prix",
    "trackId": 2517
+  },
+  "rr-road-america-grand-prix": {
+   "carIds": [
+    5051
+   ],
+   "cars": [
+    "Tatuus F4"
+   ],
+   "classes": [
+    "Tatuus F4 Cup"
+   ],
+   "durationMin": 15,
+   "firstSeen": "2026-11-30T12:45:26Z",
+   "game": "rr",
+   "id": "rr-road-america-grand-prix",
+   "lastSeen": "2026-11-30T12:45:26Z",
+   "leadSec": 256,
+   "pool": {
+    "carIds": {
+     "5051": "2026-11-30T12:45:26Z"
+    },
+    "cars": {
+     "Tatuus F4": "2026-11-30T12:45:26Z"
+    },
+    "classes": {
+     "Tatuus F4 Cup": "2026-11-30T12:45:26Z"
+    }
+   },
+   "practiceMin": 5,
+   "servers": 2,
+   "starts": [
+    "2026-11-30T12:30:00Z"
+   ],
+   "title": "Tatuus F4 Cup",
+   "track": "Road America - Grand Prix",
+   "trackId": 5275
   },
   "rr-salzburgring-grand-prix": {
    "carIds": [
@@ -8465,47 +8506,47 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-11-30T12:30:21Z",
+   "checked": "2026-11-30T12:45:26Z",
    "found": 6,
-   "lastOk": "2026-11-30T12:30:21Z",
+   "lastOk": "2026-11-30T12:45:26Z",
    "ok": true
   },
   "ams2": {
-   "checked": "2026-11-30T11:44:45Z",
+   "checked": "2026-11-30T12:45:26Z",
    "found": 6,
-   "lastOk": "2026-11-30T11:44:45Z",
+   "lastOk": "2026-11-30T12:45:26Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-11-30T12:15:13Z",
+   "checked": "2026-11-30T12:45:26Z",
    "found": 38,
-   "lastOk": "2026-11-30T12:15:13Z",
+   "lastOk": "2026-11-30T12:45:26Z",
    "ok": true
   },
   "lmu": {
-   "checked": "2026-11-30T12:30:21Z",
+   "checked": "2026-11-30T12:45:26Z",
    "found": 9,
-   "lastOk": "2026-11-30T12:30:21Z",
+   "lastOk": "2026-11-30T12:45:26Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-11-30T12:30:21Z",
-   "feedUpdated": "2026-11-30T10:54:50Z",
+   "checked": "2026-11-30T12:45:26Z",
+   "feedUpdated": "2026-11-30T11:54:52Z",
    "found": 7,
-   "lastOk": "2026-11-30T12:30:21Z",
+   "lastOk": "2026-11-30T12:45:26Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-11-30T12:15:13Z",
+    "checked": "2026-11-30T12:45:26Z",
     "found": 2,
     "leadSec": {
-     "Silverstone Circuit - 2001 - National": 256,
-     "Silverstone Circuit - Modern - Grand Prix": 256
+     "Circuit Zandvoort - Modern - Grand Prix": 256,
+     "Road America - Grand Prix": 256
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-11-30T12:30:21Z",
+ "updated": "2026-11-30T12:45:26Z",
  "version": 1
 }
