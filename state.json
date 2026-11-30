@@ -5836,7 +5836,7 @@
    "game": "acevo",
    "id": "acevo-fanatec-eifel-trophy-nurburgring-24h",
    "kind": "Championship",
-   "lastSeen": "2026-11-30T13:15:48Z",
+   "lastSeen": "2026-11-30T13:30:57Z",
    "starts": [
     "2026-11-27T16:30:00Z",
     "2026-11-27T17:30:00Z",
@@ -5916,7 +5916,7 @@
    "game": "acevo",
    "id": "acevo-flat-six-series-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-11-30T13:15:48Z",
+   "lastSeen": "2026-11-30T13:30:57Z",
    "starts": [
     "2026-11-30T11:50:00Z",
     "2026-11-30T12:30:00Z",
@@ -6018,12 +6018,13 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-watkins-glen-international-gp",
    "kind": "Championship",
-   "lastSeen": "2026-11-30T13:15:48Z",
+   "lastSeen": "2026-11-30T13:30:57Z",
    "starts": [
     "2026-11-30T12:10:00Z",
     "2026-11-30T12:50:00Z",
     "2026-11-30T13:30:00Z",
-    "2026-11-30T14:10:00Z"
+    "2026-11-30T14:10:00Z",
+    "2026-11-30T14:50:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Watkins Glen International - GP",
@@ -6118,7 +6119,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-kyalami-gp",
    "kind": "Championship",
-   "lastSeen": "2026-11-30T13:15:48Z",
+   "lastSeen": "2026-11-30T13:30:57Z",
    "starts": [
     "2026-11-30T12:15:00Z",
     "2026-11-30T12:45:00Z",
@@ -6226,11 +6227,12 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Quick Race",
-   "lastSeen": "2026-11-30T13:15:48Z",
+   "lastSeen": "2026-11-30T13:30:57Z",
    "starts": [
     "2026-11-30T12:30:00Z",
     "2026-11-30T13:30:00Z",
-    "2026-11-30T14:30:00Z"
+    "2026-11-30T14:30:00Z",
+    "2026-11-30T15:30:00Z"
    ],
    "title": "The Ring",
    "track": "Nurburgring - 24h",
@@ -6247,13 +6249,14 @@
    "game": "acevo",
    "id": "acevo-v6-cup-monza-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-11-30T13:15:48Z",
+   "lastSeen": "2026-11-30T13:30:57Z",
    "starts": [
     "2026-11-30T12:00:00Z",
     "2026-11-30T12:30:00Z",
     "2026-11-30T13:00:00Z",
     "2026-11-30T13:30:00Z",
-    "2026-11-30T14:00:00Z"
+    "2026-11-30T14:00:00Z",
+    "2026-11-30T14:30:00Z"
    ],
    "title": "V6 Cup",
    "track": "Monza - GP",
@@ -6344,7 +6347,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-advanced-elms-super-60-daytona",
-   "lastSeen": "2026-11-30T13:15:48Z",
+   "lastSeen": "2026-11-30T13:30:57Z",
    "starts": [
     "2026-11-27T13:55:00Z",
     "2026-11-27T15:25:00Z",
@@ -6430,9 +6433,8 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-advanced-one-stint-sprint-spa-francorchamps",
-   "lastSeen": "2026-11-30T13:15:48Z",
+   "lastSeen": "2026-11-30T13:30:57Z",
    "starts": [
-    "2026-11-27T13:25:00Z",
     "2026-11-27T14:55:00Z",
     "2026-11-27T16:25:00Z",
     "2026-11-27T17:55:00Z",
@@ -6508,7 +6510,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-advanced-wec-xperience-paul-ricard-2025",
-   "lastSeen": "2026-11-30T13:15:48Z",
+   "lastSeen": "2026-11-30T13:30:57Z",
    "starts": [
     "2026-11-27T14:25:00Z",
     "2026-11-27T15:55:00Z",
@@ -6574,7 +6576,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-beginner-lmgt3-fixed-le-mans",
-   "lastSeen": "2026-11-30T13:15:48Z",
+   "lastSeen": "2026-11-30T13:30:57Z",
    "starts": [
     "2026-11-27T13:45:00Z",
     "2026-11-27T14:30:00Z",
@@ -6713,9 +6715,8 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-beginner-lmp3-fixed-spa-francorchamps",
-   "lastSeen": "2026-11-30T13:15:48Z",
+   "lastSeen": "2026-11-30T13:30:57Z",
    "starts": [
-    "2026-11-27T13:30:00Z",
     "2026-11-27T14:15:00Z",
     "2026-11-27T15:00:00Z",
     "2026-11-27T15:45:00Z",
@@ -6841,7 +6842,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-beginner-logitech-mclaren-g-challenge-winter-q4-portimao-wec-2023",
-   "lastSeen": "2026-11-30T13:15:48Z",
+   "lastSeen": "2026-11-30T13:30:57Z",
    "starts": [
     "2026-11-27T14:00:00Z",
     "2026-11-27T14:45:00Z",
@@ -6972,7 +6973,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-intermediate-elms-sprint-trophy-sebring",
-   "lastSeen": "2026-11-30T13:15:48Z",
+   "lastSeen": "2026-11-30T13:30:57Z",
    "starts": [
     "2026-11-27T13:50:00Z",
     "2026-11-27T14:50:00Z",
@@ -7065,7 +7066,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-intermediate-lmgt3-sprint-cup-circuit-de-barcelona-catalunya",
-   "lastSeen": "2026-11-30T13:15:48Z",
+   "lastSeen": "2026-11-30T13:30:57Z",
    "starts": [
     "2026-11-27T14:10:00Z",
     "2026-11-27T15:10:00Z",
@@ -7166,9 +7167,8 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-intermediate-prototype-classic-laguna-seca",
-   "lastSeen": "2026-11-30T13:15:48Z",
+   "lastSeen": "2026-11-30T13:30:57Z",
    "starts": [
-    "2026-11-27T13:30:00Z",
     "2026-11-27T14:30:00Z",
     "2026-11-27T15:30:00Z",
     "2026-11-27T16:30:00Z",
@@ -8269,7 +8269,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-11-27T13:30:00Z",
     "2026-11-27T15:30:00Z",
     "2026-11-27T17:30:00Z",
     "2026-11-27T23:30:00Z",
@@ -8507,9 +8506,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-11-30T13:15:48Z",
+   "checked": "2026-11-30T13:30:57Z",
    "found": 6,
-   "lastOk": "2026-11-30T13:15:48Z",
+   "lastOk": "2026-11-30T13:30:57Z",
    "ok": true
   },
   "ams2": {
@@ -8525,16 +8524,16 @@
    "ok": true
   },
   "lmu": {
-   "checked": "2026-11-30T13:15:48Z",
+   "checked": "2026-11-30T13:30:57Z",
    "found": 9,
-   "lastOk": "2026-11-30T13:15:48Z",
+   "lastOk": "2026-11-30T13:30:57Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-11-30T13:15:48Z",
+   "checked": "2026-11-30T13:30:57Z",
    "feedUpdated": "2026-11-30T11:54:52Z",
    "found": 7,
-   "lastOk": "2026-11-30T13:15:48Z",
+   "lastOk": "2026-11-30T13:30:57Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-11-30T13:15:48Z",
@@ -8548,6 +8547,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-11-30T13:15:48Z",
+ "updated": "2026-11-30T13:30:57Z",
  "version": 1
 }
