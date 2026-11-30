@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-11-30T02:58:24Z",
-  "lastOk": "2026-11-30T02:58:24Z",
+  "fetched": "2026-11-30T03:59:01Z",
+  "lastOk": "2026-11-30T03:59:01Z",
   "rows": [
    {
     "classes": [
@@ -257,8 +257,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-11-30T03:28:46Z",
-  "lastOk": "2026-11-30T03:28:46Z",
+  "fetched": "2026-11-30T03:59:01Z",
+  "lastOk": "2026-11-30T03:59:01Z",
   "rows": [
    {
     "cars": [
@@ -2037,10 +2037,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-11-30T03:40:00Z",
      "2026-11-30T05:40:00Z",
      "2026-11-30T07:40:00Z",
-     "2026-11-30T09:40:00Z"
+     "2026-11-30T09:40:00Z",
+     "2026-11-30T11:40:00Z"
     ],
     "title": "TCR Cup",
     "track": "Adelaide Street Circuit LFM",
@@ -2098,10 +2098,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-11-30T03:40:00Z",
      "2026-11-30T05:40:00Z",
      "2026-11-30T07:40:00Z",
-     "2026-11-30T09:40:00Z"
+     "2026-11-30T09:40:00Z",
+     "2026-11-30T11:40:00Z"
     ],
     "title": "Daytona Prototypes",
     "track": "Misano LFM Rolling Start",
@@ -2266,8 +2266,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-11-30T02:54:35Z",
-  "fetched": "2026-11-30T02:58:24Z",
+  "feedUpdated": "2026-11-30T03:54:37Z",
+  "fetched": "2026-11-30T03:59:01Z",
   "series": [
    {
     "anchors": [
@@ -5771,7 +5771,7 @@
   "Circuit Zolder - Grand Prix": {
    "practiceMin": 5,
    "sec": 256,
-   "seen": "2026-11-30T02:58:24Z"
+   "seen": "2026-11-30T03:59:01Z"
   },
   "Guia Circuit - Grand Prix": {
    "practiceMin": 15,
@@ -5801,7 +5801,7 @@
   "Watkins Glen International - Grand Prix with Inner Loop": {
    "practiceMin": 5,
    "sec": 256,
-   "seen": "2026-11-30T02:58:24Z"
+   "seen": "2026-11-30T03:59:01Z"
   },
   "WeatherTech Raceway Laguna Seca - Modern - Grand Prix": {
    "practiceMin": 10,
@@ -5821,7 +5821,7 @@
    "game": "acevo",
    "id": "acevo-fanatec-eifel-trophy-nurburgring-24h",
    "kind": "Championship",
-   "lastSeen": "2026-11-30T03:43:55Z",
+   "lastSeen": "2026-11-30T03:59:01Z",
    "starts": [
     "2026-11-27T16:30:00Z",
     "2026-11-27T17:30:00Z",
@@ -5896,7 +5896,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-suzuka-gp",
    "kind": "Championship",
-   "lastSeen": "2026-11-30T03:43:55Z",
+   "lastSeen": "2026-11-30T03:59:01Z",
    "starts": [
     "2026-11-27T16:50:00Z",
     "2026-11-27T17:30:00Z",
@@ -5975,7 +5975,7 @@
    "game": "acevo",
    "id": "acevo-gt4-super-sprint-imola-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-11-30T03:43:55Z",
+   "lastSeen": "2026-11-30T03:59:01Z",
    "starts": [
     "2026-11-27T16:40:00Z",
     "2026-11-27T17:20:00Z",
@@ -6212,7 +6212,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-advanced-elms-super-60-daytona",
-   "lastSeen": "2026-11-30T03:43:55Z",
+   "lastSeen": "2026-11-30T03:59:01Z",
    "starts": [
     "2026-11-27T04:55:00Z",
     "2026-11-27T06:25:00Z",
@@ -6304,7 +6304,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-advanced-one-stint-sprint-spa-francorchamps",
-   "lastSeen": "2026-11-30T03:43:55Z",
+   "lastSeen": "2026-11-30T03:59:01Z",
    "starts": [
     "2026-11-27T04:25:00Z",
     "2026-11-27T05:55:00Z",
@@ -6388,9 +6388,8 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-advanced-wec-xperience-paul-ricard-2025",
-   "lastSeen": "2026-11-30T03:43:55Z",
+   "lastSeen": "2026-11-30T03:59:01Z",
    "starts": [
-    "2026-11-27T03:55:00Z",
     "2026-11-27T05:25:00Z",
     "2026-11-27T06:55:00Z",
     "2026-11-27T08:25:00Z",
@@ -6461,7 +6460,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-beginner-lmgt3-fixed-le-mans",
-   "lastSeen": "2026-11-30T03:43:55Z",
+   "lastSeen": "2026-11-30T03:59:01Z",
    "starts": [
     "2026-11-27T04:00:00Z",
     "2026-11-27T04:45:00Z",
@@ -6613,9 +6612,8 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-beginner-lmp3-fixed-spa-francorchamps",
-   "lastSeen": "2026-11-30T03:43:55Z",
+   "lastSeen": "2026-11-30T03:59:01Z",
    "starts": [
-    "2026-11-27T03:45:00Z",
     "2026-11-27T04:30:00Z",
     "2026-11-27T05:15:00Z",
     "2026-11-27T06:00:00Z",
@@ -6754,7 +6752,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-beginner-logitech-mclaren-g-challenge-winter-q4-portimao-wec-2023",
-   "lastSeen": "2026-11-30T03:43:55Z",
+   "lastSeen": "2026-11-30T03:59:01Z",
    "starts": [
     "2026-11-27T04:15:00Z",
     "2026-11-27T05:00:00Z",
@@ -6898,9 +6896,8 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-intermediate-elms-sprint-trophy-sebring",
-   "lastSeen": "2026-11-30T03:43:55Z",
+   "lastSeen": "2026-11-30T03:59:01Z",
    "starts": [
-    "2026-11-27T03:50:00Z",
     "2026-11-27T04:50:00Z",
     "2026-11-27T05:50:00Z",
     "2026-11-27T06:50:00Z",
@@ -7001,7 +6998,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-intermediate-lmgt3-sprint-cup-circuit-de-barcelona-catalunya",
-   "lastSeen": "2026-11-30T03:43:55Z",
+   "lastSeen": "2026-11-30T03:59:01Z",
    "starts": [
     "2026-11-27T04:10:00Z",
     "2026-11-27T05:10:00Z",
@@ -7112,7 +7109,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-intermediate-prototype-classic-laguna-seca",
-   "lastSeen": "2026-11-30T03:43:55Z",
+   "lastSeen": "2026-11-30T03:59:01Z",
    "starts": [
     "2026-11-27T04:30:00Z",
     "2026-11-27T05:30:00Z",
@@ -7487,27 +7484,26 @@
    "firstSeen": "2026-11-23T07:54:59Z",
    "game": "rr",
    "id": "rr-circuit-zolder-grand-prix",
-   "lastSeen": "2026-11-30T02:58:24Z",
+   "lastSeen": "2026-11-30T03:59:01Z",
    "leadSec": 256,
    "pool": {
     "carIds": {
-     "13265": "2026-11-30T02:58:24Z",
-     "13312": "2026-11-30T02:58:24Z",
-     "13323": "2026-11-30T02:58:24Z"
+     "13265": "2026-11-30T03:59:01Z",
+     "13312": "2026-11-30T03:59:01Z",
+     "13323": "2026-11-30T03:59:01Z"
     },
     "cars": {
-     "AMG-Mercedes CLK-DTM 2002": "2026-11-30T02:58:24Z",
-     "Abt-Audi TT-R": "2026-11-30T02:58:24Z",
-     "Opel Astra V8 Coup\u00e9": "2026-11-30T02:58:24Z"
+     "AMG-Mercedes CLK-DTM 2002": "2026-11-30T03:59:01Z",
+     "Abt-Audi TT-R": "2026-11-30T03:59:01Z",
+     "Opel Astra V8 Coup\u00e9": "2026-11-30T03:59:01Z"
     },
     "classes": {
-     "DTM 2002": "2026-11-30T02:58:24Z"
+     "DTM 2002": "2026-11-30T03:59:01Z"
     }
    },
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-11-27T03:45:00Z",
     "2026-11-27T04:45:00Z",
     "2026-11-27T05:45:00Z",
     "2026-11-27T06:45:00Z",
@@ -7540,7 +7536,8 @@
     "2026-11-29T20:45:00Z",
     "2026-11-29T21:45:00Z",
     "2026-11-30T01:45:00Z",
-    "2026-11-30T02:45:00Z"
+    "2026-11-30T02:45:00Z",
+    "2026-11-30T03:45:00Z"
    ],
    "title": "DTM 2002",
    "track": "Circuit Zolder - Grand Prix",
@@ -8131,58 +8128,58 @@
    "firstSeen": "2026-11-23T12:57:37Z",
    "game": "rr",
    "id": "rr-watkins-glen-international-grand-prix-with-inner-loop",
-   "lastSeen": "2026-11-30T02:58:24Z",
+   "lastSeen": "2026-11-30T03:59:01Z",
    "leadSec": 256,
    "pool": {
     "carIds": {
-     "11536": "2026-11-30T02:58:24Z",
-     "12090": "2026-11-30T02:58:24Z",
-     "12319": "2026-11-30T02:58:24Z",
-     "12405": "2026-11-29T20:21:45Z",
+     "11536": "2026-11-30T03:59:01Z",
+     "12090": "2026-11-30T03:59:01Z",
+     "12319": "2026-11-30T03:59:01Z",
+     "12405": "2026-11-30T03:59:01Z",
      "12771": "2026-11-29T20:21:45Z",
-     "12788": "2026-11-30T02:58:24Z",
-     "12790": "2026-11-29T20:21:45Z",
+     "12788": "2026-11-30T03:59:01Z",
+     "12790": "2026-11-30T03:59:01Z",
      "12795": "2026-11-30T02:58:24Z",
-     "13141": "2026-11-30T02:58:24Z",
+     "13141": "2026-11-30T03:59:01Z",
      "13150": "2026-11-29T20:21:45Z",
-     "13164": "2026-11-30T02:58:24Z",
+     "13164": "2026-11-30T03:59:01Z",
      "13172": "2026-11-29T20:21:45Z",
      "13174": "2026-11-30T01:57:45Z",
      "13190": "2026-11-30T02:58:24Z",
      "13572": "2026-11-30T02:58:24Z",
-     "13591": "2026-11-30T02:58:24Z",
-     "13594": "2026-11-30T02:58:24Z",
-     "13597": "2026-11-30T02:58:24Z",
+     "13591": "2026-11-30T03:59:01Z",
+     "13594": "2026-11-30T03:59:01Z",
+     "13597": "2026-11-30T03:59:01Z",
      "13603": "2026-11-30T02:58:24Z",
-     "13617": "2026-11-30T02:58:24Z",
+     "13617": "2026-11-30T03:59:01Z",
      "13620": "2026-11-29T20:21:45Z",
-     "9603": "2026-11-29T20:21:45Z"
+     "9603": "2026-11-30T03:59:01Z"
     },
     "cars": {
      "Aston Martin Vantage AMR GT3 EVO DTM": "2026-11-30T02:58:24Z",
-     "Audi R8 LMS GT3 EVO II": "2026-11-30T02:58:24Z",
-     "Audi R8 LMS GT3 EVO II DTM": "2026-11-30T02:58:24Z",
-     "BMW M4 GT3": "2026-11-30T02:58:24Z",
-     "BMW M4 GT3 DTM": "2026-11-29T20:21:45Z",
-     "BMW M4 GT3 EVO DTM": "2026-11-30T02:58:24Z",
-     "Ferrari 296 GT3": "2026-11-29T20:21:45Z",
-     "Ferrari 296 GT3 DTM": "2026-11-30T02:58:24Z",
-     "Ford Mustang GT3 EVO DTM": "2026-11-30T02:58:24Z",
+     "Audi R8 LMS GT3 EVO II": "2026-11-30T03:59:01Z",
+     "Audi R8 LMS GT3 EVO II DTM": "2026-11-30T03:59:01Z",
+     "BMW M4 GT3": "2026-11-30T03:59:01Z",
+     "BMW M4 GT3 DTM": "2026-11-30T03:59:01Z",
+     "BMW M4 GT3 EVO DTM": "2026-11-30T03:59:01Z",
+     "Ferrari 296 GT3": "2026-11-30T03:59:01Z",
+     "Ferrari 296 GT3 DTM": "2026-11-30T03:59:01Z",
+     "Ford Mustang GT3 EVO DTM": "2026-11-30T03:59:01Z",
      "Lamborghini Hurac\u00e1n GT3 EVO II": "2026-11-29T20:21:45Z",
      "Lamborghini Hurac\u00e1n GT3 EVO II DTM": "2026-11-30T02:58:24Z",
-     "Lamborghini Temerario GT3 DTM": "2026-11-30T02:58:24Z",
+     "Lamborghini Temerario GT3 DTM": "2026-11-30T03:59:01Z",
      "McLaren 720S GT3 EVO DTM": "2026-11-30T01:57:45Z",
-     "Mercedes-AMG GT3 2020": "2026-11-29T20:21:45Z",
-     "Mercedes-AMG GT3 2020 DTM": "2026-11-30T02:58:24Z",
-     "Porsche 911 GT3 R (992)": "2026-11-30T02:58:24Z",
+     "Mercedes-AMG GT3 2020": "2026-11-30T03:59:01Z",
+     "Mercedes-AMG GT3 2020 DTM": "2026-11-30T03:59:01Z",
+     "Porsche 911 GT3 R (992)": "2026-11-30T03:59:01Z",
      "Porsche 911 GT3 R (992) DTM": "2026-11-29T20:21:45Z",
      "Porsche 911 GT3 R (992.2) DTM": "2026-11-30T02:58:24Z"
     },
     "classes": {
-     "DTM 2024": "2026-11-30T02:58:24Z",
-     "DTM 2025": "2026-11-30T02:58:24Z",
-     "DTM 2026": "2026-11-30T02:58:24Z",
-     "GTR 3": "2026-11-30T02:58:24Z"
+     "DTM 2024": "2026-11-30T03:59:01Z",
+     "DTM 2025": "2026-11-30T03:59:01Z",
+     "DTM 2026": "2026-11-30T03:59:01Z",
+     "GTR 3": "2026-11-30T03:59:01Z"
     }
    },
    "practiceMin": 5,
@@ -8235,7 +8232,8 @@
     "2026-11-29T19:00:00Z",
     "2026-11-29T20:00:00Z",
     "2026-11-30T02:00:00Z",
-    "2026-11-30T03:00:00Z"
+    "2026-11-30T03:00:00Z",
+    "2026-11-30T04:00:00Z"
    ],
    "title": "DTM 2024 + DTM 2025 + DTM 2026 + GTR 3",
    "track": "Watkins Glen International - Grand Prix with Inner Loop",
@@ -8376,47 +8374,47 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-11-30T03:43:55Z",
+   "checked": "2026-11-30T03:59:01Z",
    "found": 3,
-   "lastOk": "2026-11-30T03:43:55Z",
+   "lastOk": "2026-11-30T03:59:01Z",
    "ok": true
   },
   "ams2": {
-   "checked": "2026-11-30T02:58:24Z",
+   "checked": "2026-11-30T03:59:01Z",
    "found": 6,
-   "lastOk": "2026-11-30T02:58:24Z",
+   "lastOk": "2026-11-30T03:59:01Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-11-30T03:28:46Z",
+   "checked": "2026-11-30T03:59:01Z",
    "found": 38,
-   "lastOk": "2026-11-30T03:28:46Z",
+   "lastOk": "2026-11-30T03:59:01Z",
    "ok": true
   },
   "lmu": {
-   "checked": "2026-11-30T03:43:55Z",
+   "checked": "2026-11-30T03:59:01Z",
    "found": 9,
-   "lastOk": "2026-11-30T03:43:55Z",
+   "lastOk": "2026-11-30T03:59:01Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-11-30T03:54:00Z",
-   "feedUpdated": "2026-11-30T02:54:35Z",
+   "checked": "2026-11-30T03:59:01Z",
+   "feedUpdated": "2026-11-30T03:54:37Z",
    "found": 7,
-   "lastOk": "2026-11-30T03:54:00Z",
+   "lastOk": "2026-11-30T03:59:01Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-11-30T03:28:46Z",
+    "checked": "2026-11-30T03:59:01Z",
     "found": 2,
     "leadSec": {
-     "Salzburgring - Grand Prix": 256,
-     "Twin Ring Motegi - Road Course": 256
+     "Circuit Zolder - Grand Prix": 256,
+     "Watkins Glen International - Grand Prix with Inner Loop": 256
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-11-30T03:54:00Z",
+ "updated": "2026-11-30T03:59:01Z",
  "version": 1
 }
