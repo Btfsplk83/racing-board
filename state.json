@@ -5834,7 +5834,7 @@
    "game": "acevo",
    "id": "acevo-fanatec-eifel-trophy-nurburgring-24h",
    "kind": "Championship",
-   "lastSeen": "2026-12-01T06:55:08Z",
+   "lastSeen": "2026-12-01T07:10:20Z",
    "starts": [
     "2026-11-28T07:30:00Z",
     "2026-11-28T08:30:00Z",
@@ -5901,7 +5901,7 @@
    "game": "acevo",
    "id": "acevo-flat-six-series-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-01T06:55:08Z",
+   "lastSeen": "2026-12-01T07:10:20Z",
    "starts": [
     "2026-11-30T11:50:00Z",
     "2026-11-30T12:30:00Z",
@@ -5998,7 +5998,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-watkins-glen-international-gp",
    "kind": "Championship",
-   "lastSeen": "2026-12-01T06:55:08Z",
+   "lastSeen": "2026-12-01T07:10:20Z",
    "starts": [
     "2026-11-30T12:10:00Z",
     "2026-11-30T12:50:00Z",
@@ -6097,7 +6097,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-kyalami-gp",
    "kind": "Championship",
-   "lastSeen": "2026-12-01T06:55:08Z",
+   "lastSeen": "2026-12-01T07:10:20Z",
    "starts": [
     "2026-11-30T12:15:00Z",
     "2026-11-30T12:45:00Z",
@@ -6201,7 +6201,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-01T06:55:08Z",
+   "lastSeen": "2026-12-01T07:10:20Z",
    "starts": [
     "2026-11-30T12:30:00Z",
     "2026-11-30T13:30:00Z",
@@ -6233,7 +6233,7 @@
    "game": "acevo",
    "id": "acevo-v6-cup-monza-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-01T06:55:08Z",
+   "lastSeen": "2026-12-01T07:10:20Z",
    "starts": [
     "2026-11-30T12:00:00Z",
     "2026-11-30T12:30:00Z",
@@ -6329,7 +6329,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-advanced-elms-super-60-daytona",
-   "lastSeen": "2026-12-01T06:55:08Z",
+   "lastSeen": "2026-12-01T07:10:20Z",
    "starts": [
     "2026-11-28T07:55:00Z",
     "2026-11-28T09:25:00Z",
@@ -6409,7 +6409,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-advanced-one-stint-sprint-spa-francorchamps",
-   "lastSeen": "2026-12-01T06:55:08Z",
+   "lastSeen": "2026-12-01T07:10:20Z",
    "starts": [
     "2026-11-28T07:25:00Z",
     "2026-11-28T08:55:00Z",
@@ -6481,7 +6481,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-advanced-wec-xperience-paul-ricard-2025",
-   "lastSeen": "2026-12-01T06:55:08Z",
+   "lastSeen": "2026-12-01T07:10:20Z",
    "starts": [
     "2026-11-28T08:25:00Z",
     "2026-11-28T09:55:00Z",
@@ -6541,9 +6541,8 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-beginner-lmgt3-fixed-le-mans",
-   "lastSeen": "2026-12-01T06:55:08Z",
+   "lastSeen": "2026-12-01T07:10:20Z",
    "starts": [
-    "2026-11-28T07:00:00Z",
     "2026-11-28T07:45:00Z",
     "2026-11-28T08:30:00Z",
     "2026-11-28T09:15:00Z",
@@ -6670,7 +6669,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-beginner-lmp3-fixed-spa-francorchamps",
-   "lastSeen": "2026-12-01T06:55:08Z",
+   "lastSeen": "2026-12-01T07:10:20Z",
    "starts": [
     "2026-11-28T07:30:00Z",
     "2026-11-28T08:15:00Z",
@@ -6786,7 +6785,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-beginner-logitech-mclaren-g-challenge-winter-q4-portimao-wec-2023",
-   "lastSeen": "2026-12-01T06:55:08Z",
+   "lastSeen": "2026-12-01T07:10:20Z",
    "starts": [
     "2026-11-28T07:15:00Z",
     "2026-11-28T08:00:00Z",
@@ -6906,7 +6905,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-intermediate-elms-sprint-trophy-sebring",
-   "lastSeen": "2026-12-01T06:55:08Z",
+   "lastSeen": "2026-12-01T07:10:20Z",
    "starts": [
     "2026-11-28T07:50:00Z",
     "2026-11-28T08:50:00Z",
@@ -6990,9 +6989,8 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-intermediate-lmgt3-sprint-cup-circuit-de-barcelona-catalunya",
-   "lastSeen": "2026-12-01T06:55:08Z",
+   "lastSeen": "2026-12-01T07:10:20Z",
    "starts": [
-    "2026-11-28T07:10:00Z",
     "2026-11-28T08:10:00Z",
     "2026-11-28T09:10:00Z",
     "2026-11-28T10:10:00Z",
@@ -7083,7 +7081,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-intermediate-prototype-classic-laguna-seca",
-   "lastSeen": "2026-12-01T06:55:08Z",
+   "lastSeen": "2026-12-01T07:10:20Z",
    "starts": [
     "2026-11-28T07:30:00Z",
     "2026-11-28T08:30:00Z",
@@ -7997,7 +7995,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-11-28T07:00:00Z",
     "2026-11-28T08:00:00Z",
     "2026-11-28T09:00:00Z",
     "2026-11-28T13:00:00Z",
@@ -8088,9 +8085,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-01T06:55:08Z",
+   "checked": "2026-12-01T07:10:20Z",
    "found": 6,
-   "lastOk": "2026-12-01T06:55:08Z",
+   "lastOk": "2026-12-01T07:10:20Z",
    "ok": true
   },
   "ams2": {
@@ -8106,16 +8103,16 @@
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-01T06:55:08Z",
+   "checked": "2026-12-01T07:10:20Z",
    "found": 9,
-   "lastOk": "2026-12-01T06:55:08Z",
+   "lastOk": "2026-12-01T07:10:20Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-01T07:00:17Z",
+   "checked": "2026-12-01T07:10:20Z",
    "feedUpdated": "2026-12-01T05:55:28Z",
    "found": 7,
-   "lastOk": "2026-12-01T07:00:17Z",
+   "lastOk": "2026-12-01T07:10:20Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-01T06:55:08Z",
@@ -8128,6 +8125,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-01T07:00:17Z",
+ "updated": "2026-12-01T07:10:20Z",
  "version": 1
 }
