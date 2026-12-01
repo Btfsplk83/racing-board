@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-12-01T21:18:42Z",
-  "lastOk": "2026-12-01T21:18:42Z",
+  "fetched": "2026-12-01T22:19:25Z",
+  "lastOk": "2026-12-01T22:19:25Z",
   "rows": [
    {
     "classes": [
@@ -257,8 +257,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-01T21:49:08Z",
-  "lastOk": "2026-12-01T21:49:08Z",
+  "fetched": "2026-12-01T22:19:25Z",
+  "lastOk": "2026-12-01T22:19:25Z",
   "rows": [
    {
     "cars": [
@@ -291,10 +291,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-01T22:15:00Z",
      "2026-12-01T23:00:00Z",
      "2026-12-01T23:45:00Z",
-     "2026-12-02T11:00:00Z"
+     "2026-12-02T11:00:00Z",
+     "2026-12-02T11:45:00Z"
     ],
     "title": "Daily Tin Top",
     "track": "Jerez Moto",
@@ -2262,8 +2262,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-12-01T20:55:58Z",
-  "fetched": "2026-12-01T21:18:42Z",
+  "feedUpdated": "2026-12-01T21:56:00Z",
+  "fetched": "2026-12-01T22:19:25Z",
   "series": [
    {
     "anchors": [
@@ -5782,7 +5782,7 @@
   "N\u00fcrburgring - Nordschleife - NLS": {
    "practiceMin": 10,
    "sec": 256,
-   "seen": "2026-12-01T02:21:31Z"
+   "seen": "2026-12-01T22:19:25Z"
   },
   "Road America - Grand Prix": {
    "practiceMin": 5,
@@ -5797,12 +5797,12 @@
   "Silverstone Circuit - 2001 - National": {
    "practiceMin": 5,
    "sec": 256,
-   "seen": "2026-12-01T21:18:42Z"
+   "seen": "2026-12-01T22:19:25Z"
   },
   "Silverstone Circuit - Modern - Grand Prix": {
    "practiceMin": 5,
    "sec": 249,
-   "seen": "2026-12-01T21:18:42Z"
+   "seen": "2026-12-01T22:19:25Z"
   },
   "Twin Ring Motegi - Road Course": {
    "practiceMin": 5,
@@ -5832,7 +5832,7 @@
    "game": "acevo",
    "id": "acevo-fanatec-eifel-trophy-nurburgring-24h",
    "kind": "Championship",
-   "lastSeen": "2026-12-01T22:04:19Z",
+   "lastSeen": "2026-12-01T22:19:25Z",
    "starts": [
     "2026-11-28T22:30:00Z",
     "2026-11-28T23:30:00Z",
@@ -5885,7 +5885,7 @@
    "game": "acevo",
    "id": "acevo-flat-six-series-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-01T22:04:19Z",
+   "lastSeen": "2026-12-01T22:19:25Z",
    "starts": [
     "2026-11-30T11:50:00Z",
     "2026-11-30T12:30:00Z",
@@ -5921,7 +5921,6 @@
    "kind": "Championship",
    "lastSeen": "2026-11-30T07:31:18Z",
    "starts": [
-    "2026-11-28T22:10:00Z",
     "2026-11-28T22:50:00Z",
     "2026-11-28T23:30:00Z",
     "2026-11-29T00:10:00Z",
@@ -5970,7 +5969,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-watkins-glen-international-gp",
    "kind": "Championship",
-   "lastSeen": "2026-12-01T22:04:19Z",
+   "lastSeen": "2026-12-01T22:19:25Z",
    "starts": [
     "2026-11-30T12:10:00Z",
     "2026-11-30T12:50:00Z",
@@ -5987,7 +5986,8 @@
     "2026-12-01T10:10:00Z",
     "2026-12-01T21:30:00Z",
     "2026-12-01T22:10:00Z",
-    "2026-12-01T22:50:00Z"
+    "2026-12-01T22:50:00Z",
+    "2026-12-01T23:30:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Watkins Glen International - GP",
@@ -6053,7 +6053,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-kyalami-gp",
    "kind": "Championship",
-   "lastSeen": "2026-12-01T22:04:19Z",
+   "lastSeen": "2026-12-01T22:19:25Z",
    "starts": [
     "2026-11-30T12:15:00Z",
     "2026-11-30T12:45:00Z",
@@ -6072,7 +6072,8 @@
     "2026-12-01T10:45:00Z",
     "2026-12-01T21:45:00Z",
     "2026-12-01T22:15:00Z",
-    "2026-12-01T22:45:00Z"
+    "2026-12-01T22:45:00Z",
+    "2026-12-01T23:15:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Kyalami - GP",
@@ -6091,7 +6092,6 @@
    "kind": "Championship",
    "lastSeen": "2026-11-29T22:22:58Z",
    "starts": [
-    "2026-11-28T22:15:00Z",
     "2026-11-28T22:45:00Z",
     "2026-11-28T23:15:00Z",
     "2026-11-28T23:45:00Z",
@@ -6142,7 +6142,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-01T22:04:19Z",
+   "lastSeen": "2026-12-01T22:19:25Z",
    "starts": [
     "2026-11-30T12:30:00Z",
     "2026-11-30T13:30:00Z",
@@ -6178,7 +6178,7 @@
    "game": "acevo",
    "id": "acevo-v6-cup-monza-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-01T22:04:19Z",
+   "lastSeen": "2026-12-01T22:19:25Z",
    "starts": [
     "2026-11-30T12:00:00Z",
     "2026-11-30T12:30:00Z",
@@ -6307,7 +6307,7 @@
    "firstSeen": "2026-12-01T21:18:42Z",
    "game": "lmu",
    "id": "lmu-advanced-elms-super-60-fuji-wec-2023",
-   "lastSeen": "2026-12-01T22:04:19Z",
+   "lastSeen": "2026-12-01T22:19:25Z",
    "starts": [
     "2026-12-01T22:25:00Z",
     "2026-12-01T23:55:00Z"
@@ -6343,7 +6343,7 @@
    "firstSeen": "2026-12-01T21:18:42Z",
    "game": "lmu",
    "id": "lmu-advanced-one-stint-sprint-interlagos-2024",
-   "lastSeen": "2026-12-01T22:04:19Z",
+   "lastSeen": "2026-12-01T22:19:25Z",
    "starts": [
     "2026-12-01T21:55:00Z",
     "2026-12-01T23:25:00Z"
@@ -6469,7 +6469,7 @@
    "firstSeen": "2026-12-01T21:18:42Z",
    "game": "lmu",
    "id": "lmu-advanced-wec-xperience-silverstone-2025",
-   "lastSeen": "2026-12-01T22:04:19Z",
+   "lastSeen": "2026-12-01T22:19:25Z",
    "starts": [
     "2026-12-01T21:25:00Z",
     "2026-12-01T22:55:00Z"
@@ -6483,7 +6483,7 @@
    "firstSeen": "2026-12-01T21:18:42Z",
    "game": "lmu",
    "id": "lmu-beginner-lmgt3-fixed-fuji-wec-2023",
-   "lastSeen": "2026-12-01T22:04:19Z",
+   "lastSeen": "2026-12-01T22:19:25Z",
    "starts": [
     "2026-12-01T21:30:00Z",
     "2026-12-01T22:15:00Z",
@@ -6607,7 +6607,7 @@
    "firstSeen": "2026-12-01T21:18:42Z",
    "game": "lmu",
    "id": "lmu-beginner-lmp3-fixed-sebring",
-   "lastSeen": "2026-12-01T22:04:19Z",
+   "lastSeen": "2026-12-01T22:19:25Z",
    "starts": [
     "2026-12-01T22:00:00Z",
     "2026-12-01T22:45:00Z",
@@ -6718,9 +6718,8 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-beginner-logitech-mclaren-g-challenge-winter-q4-portimao-wec-2023",
-   "lastSeen": "2026-12-01T22:04:19Z",
+   "lastSeen": "2026-12-01T22:19:25Z",
    "starts": [
-    "2026-11-28T22:15:00Z",
     "2026-11-28T23:00:00Z",
     "2026-11-28T23:45:00Z",
     "2026-11-29T00:30:00Z",
@@ -6810,7 +6809,7 @@
    "firstSeen": "2026-12-01T21:18:42Z",
    "game": "lmu",
    "id": "lmu-intermediate-elms-sprint-trophy-imola",
-   "lastSeen": "2026-12-01T22:04:19Z",
+   "lastSeen": "2026-12-01T22:19:25Z",
    "starts": [
     "2026-12-01T21:50:00Z",
     "2026-12-01T22:50:00Z",
@@ -6907,7 +6906,6 @@
    "id": "lmu-intermediate-lmgt3-sprint-cup-circuit-de-barcelona-catalunya",
    "lastSeen": "2026-12-01T07:55:54Z",
    "starts": [
-    "2026-11-28T22:10:00Z",
     "2026-11-28T23:10:00Z",
     "2026-11-29T01:10:00Z",
     "2026-11-29T02:10:00Z",
@@ -6972,7 +6970,7 @@
    "firstSeen": "2026-12-01T21:18:42Z",
    "game": "lmu",
    "id": "lmu-intermediate-lmgt3-sprint-cup-paul-ricard-2025",
-   "lastSeen": "2026-12-01T22:04:19Z",
+   "lastSeen": "2026-12-01T22:19:25Z",
    "starts": [
     "2026-12-01T22:10:00Z",
     "2026-12-01T23:10:00Z"
@@ -7066,7 +7064,7 @@
    "firstSeen": "2026-12-01T21:18:42Z",
    "game": "lmu",
    "id": "lmu-intermediate-prototype-classic-road-atlanta-2026",
-   "lastSeen": "2026-12-01T22:04:19Z",
+   "lastSeen": "2026-12-01T22:19:25Z",
    "starts": [
     "2026-12-01T21:30:00Z",
     "2026-12-01T22:30:00Z",
@@ -7377,10 +7375,15 @@
   },
   "rr-n-rburgring-nordschleife-nls": {
    "carIds": [
-    7847,
+    7036,
     7853,
+    7856,
     7859,
+    9234,
+    9252,
     9467,
+    10371,
+    10397,
     11318,
     11320,
     11323,
@@ -7388,56 +7391,71 @@
     11328
    ],
    "cars": [
-    "Audi RS 3 LMS",
+    "Alfa Romeo Giulietta TCR",
     "Audi RS 3 LMS 2021",
     "CUPRA Leon Competici\u00f3n",
     "Honda Civic TCR",
+    "Hyundai Elantra TCR 2021",
     "Hyundai Elantra TCR 2022",
+    "Hyundai i30 N TCR",
     "Lynk & Co 03 TCR",
+    "Peugeot 308 TCR",
     "Renault M\u00e9gane RS TCR",
     "Volkswagen Golf GTI TCR"
    ],
    "classes": [
+    "WTCR 2018",
     "WTCR 2019",
     "WTCR 2020",
+    "WTCR 2021",
     "WTCR 2022"
    ],
    "durationMin": null,
    "firstSeen": "2026-11-17T02:29:47Z",
    "game": "rr",
    "id": "rr-n-rburgring-nordschleife-nls",
-   "lastSeen": "2026-12-01T02:21:31Z",
+   "lastSeen": "2026-12-01T22:19:25Z",
    "leadSec": 256,
    "pool": {
     "carIds": {
-     "11318": "2026-12-01T02:21:31Z",
-     "11320": "2026-12-01T02:21:31Z",
-     "11323": "2026-12-01T02:21:31Z",
-     "11325": "2026-12-01T02:21:31Z",
-     "11328": "2026-12-01T02:21:31Z",
-     "7847": "2026-12-01T02:21:31Z",
-     "7853": "2026-12-01T02:21:31Z",
-     "7859": "2026-12-01T02:21:31Z",
-     "9467": "2026-12-01T02:21:31Z"
+     "10371": "2026-12-01T22:19:25Z",
+     "10397": "2026-12-01T22:19:25Z",
+     "11318": "2026-12-01T22:19:25Z",
+     "11320": "2026-12-01T22:19:25Z",
+     "11323": "2026-12-01T22:19:25Z",
+     "11325": "2026-12-01T22:19:25Z",
+     "11328": "2026-12-01T22:19:25Z",
+     "7036": "2026-12-01T22:19:25Z",
+     "7853": "2026-12-01T22:19:25Z",
+     "7856": "2026-12-01T22:19:25Z",
+     "7859": "2026-12-01T22:19:25Z",
+     "9234": "2026-12-01T22:19:25Z",
+     "9252": "2026-12-01T22:19:25Z",
+     "9467": "2026-12-01T22:19:25Z"
     },
     "cars": {
-     "Audi RS 3 LMS": "2026-12-01T02:21:31Z",
-     "Audi RS 3 LMS 2021": "2026-12-01T02:21:31Z",
-     "CUPRA Leon Competici\u00f3n": "2026-12-01T02:21:31Z",
-     "Honda Civic TCR": "2026-12-01T02:21:31Z",
-     "Hyundai Elantra TCR 2022": "2026-12-01T02:21:31Z",
-     "Lynk & Co 03 TCR": "2026-12-01T02:21:31Z",
-     "Renault M\u00e9gane RS TCR": "2026-12-01T02:21:31Z",
-     "Volkswagen Golf GTI TCR": "2026-12-01T02:21:31Z"
+     "Alfa Romeo Giulietta TCR": "2026-12-01T22:19:25Z",
+     "Audi RS 3 LMS 2021": "2026-12-01T22:19:25Z",
+     "CUPRA Leon Competici\u00f3n": "2026-12-01T22:19:25Z",
+     "Honda Civic TCR": "2026-12-01T22:19:25Z",
+     "Hyundai Elantra TCR 2021": "2026-12-01T22:19:25Z",
+     "Hyundai Elantra TCR 2022": "2026-12-01T22:19:25Z",
+     "Hyundai i30 N TCR": "2026-12-01T22:19:25Z",
+     "Lynk & Co 03 TCR": "2026-12-01T22:19:25Z",
+     "Peugeot 308 TCR": "2026-12-01T22:19:25Z",
+     "Renault M\u00e9gane RS TCR": "2026-12-01T22:19:25Z",
+     "Volkswagen Golf GTI TCR": "2026-12-01T22:19:25Z"
     },
     "classes": {
-     "WTCR 2019": "2026-12-01T02:21:31Z",
-     "WTCR 2020": "2026-12-01T02:21:31Z",
-     "WTCR 2022": "2026-12-01T02:21:31Z"
+     "WTCR 2018": "2026-12-01T22:19:25Z",
+     "WTCR 2019": "2026-12-01T22:19:25Z",
+     "WTCR 2020": "2026-12-01T22:19:25Z",
+     "WTCR 2021": "2026-12-01T22:19:25Z",
+     "WTCR 2022": "2026-12-01T22:19:25Z"
     }
    },
    "practiceMin": 10,
-   "servers": 1,
+   "servers": 2,
    "starts": [
     "2026-11-29T02:00:00Z",
     "2026-11-29T11:00:00Z",
@@ -7445,9 +7463,10 @@
     "2026-11-29T20:00:00Z",
     "2026-11-29T22:00:00Z",
     "2026-11-30T02:00:00Z",
-    "2026-12-01T02:00:00Z"
+    "2026-12-01T02:00:00Z",
+    "2026-12-01T22:00:00Z"
    ],
-   "title": "WTCR 2019 + WTCR 2020 + WTCR 2022",
+   "title": "WTCR 2018 + WTCR 2019 + WTCR 2020 + WTCR 2021 + WTCR 2022",
    "track": "N\u00fcrburgring - Nordschleife - NLS",
    "trackId": 2812
   },
@@ -7554,7 +7573,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-11-28T22:15:00Z",
     "2026-11-28T23:15:00Z",
     "2026-11-29T00:15:00Z",
     "2026-11-29T01:15:00Z",
@@ -7614,39 +7632,39 @@
    "firstSeen": "2026-11-30T07:31:18Z",
    "game": "rr",
    "id": "rr-silverstone-circuit-2001-national",
-   "lastSeen": "2026-12-01T21:18:42Z",
+   "lastSeen": "2026-12-01T22:19:25Z",
    "leadSec": 256,
    "pool": {
     "carIds": {
-     "12556": "2026-12-01T21:18:42Z",
-     "12561": "2026-12-01T21:18:42Z",
-     "12652": "2026-12-01T21:18:42Z",
-     "12829": "2026-12-01T21:18:42Z",
-     "13049": "2026-12-01T21:18:42Z",
-     "13065": "2026-12-01T21:18:42Z",
-     "13183": "2026-12-01T21:18:42Z",
-     "13539": "2026-12-01T21:18:42Z",
-     "13548": "2026-12-01T21:18:42Z",
-     "8645": "2026-12-01T21:18:42Z"
+     "12556": "2026-12-01T22:19:25Z",
+     "12561": "2026-12-01T22:19:25Z",
+     "12652": "2026-12-01T22:19:25Z",
+     "12829": "2026-12-01T22:19:25Z",
+     "13049": "2026-12-01T22:19:25Z",
+     "13065": "2026-12-01T22:19:25Z",
+     "13183": "2026-12-01T22:19:25Z",
+     "13539": "2026-12-01T22:19:25Z",
+     "13548": "2026-12-01T22:19:25Z",
+     "8645": "2026-12-01T22:19:25Z"
     },
     "cars": {
-     "Alfa Romeo 156 Super Touring": "2026-12-01T21:18:42Z",
-     "Audi A4 Super Touring 1995": "2026-12-01T21:18:42Z",
-     "BMW 320i E36 Super Touring": "2026-12-01T21:18:42Z",
-     "Ford Mondeo Super Touring": "2026-12-01T21:18:42Z",
-     "Honda Accord Super Touring": "2026-12-01T21:18:42Z",
-     "Opel Vectra Super Touring": "2026-12-01T21:18:42Z",
-     "Peugeot 406 Super Touring 1998": "2026-12-01T21:18:42Z",
-     "Renault Laguna Super Touring": "2026-12-01T21:18:42Z",
-     "Volvo 850 Super Touring": "2026-12-01T21:18:42Z",
-     "Volvo S40 Super Touring": "2026-12-01T21:18:42Z"
+     "Alfa Romeo 156 Super Touring": "2026-12-01T22:19:25Z",
+     "Audi A4 Super Touring 1995": "2026-12-01T22:19:25Z",
+     "BMW 320i E36 Super Touring": "2026-12-01T22:19:25Z",
+     "Ford Mondeo Super Touring": "2026-12-01T22:19:25Z",
+     "Honda Accord Super Touring": "2026-12-01T22:19:25Z",
+     "Opel Vectra Super Touring": "2026-12-01T22:19:25Z",
+     "Peugeot 406 Super Touring 1998": "2026-12-01T22:19:25Z",
+     "Renault Laguna Super Touring": "2026-12-01T22:19:25Z",
+     "Volvo 850 Super Touring": "2026-12-01T22:19:25Z",
+     "Volvo S40 Super Touring": "2026-12-01T22:19:25Z"
     },
     "classes": {
-     "Super Touring": "2026-12-01T21:18:42Z"
+     "Super Touring": "2026-12-01T22:19:25Z"
     }
    },
    "practiceMin": 5,
-   "servers": 4,
+   "servers": 3,
    "starts": [
     "2026-11-30T07:15:00Z",
     "2026-11-30T12:15:00Z",
@@ -7661,7 +7679,8 @@
     "2026-12-01T05:15:00Z",
     "2026-12-01T06:15:00Z",
     "2026-12-01T07:15:00Z",
-    "2026-12-01T21:15:00Z"
+    "2026-12-01T21:15:00Z",
+    "2026-12-01T22:15:00Z"
    ],
    "title": "Super Touring",
    "track": "Silverstone Circuit - 2001 - National",
@@ -7671,10 +7690,20 @@
    "carIds": [
     9603,
     11536,
+    12090,
     12319,
+    12405,
+    12771,
     12790,
+    12792,
+    12800,
+    12807,
+    13141,
     13150,
+    13164,
+    13172,
     13174,
+    13190,
     13572,
     13591,
     13594,
@@ -7686,14 +7715,19 @@
    "cars": [
     "Aston Martin Vantage AMR GT3 EVO DTM",
     "Audi R8 LMS GT3 EVO II",
+    "Audi R8 LMS GT3 EVO II DTM",
     "BMW M4 GT3",
     "BMW M4 GT3 DTM",
     "BMW M4 GT3 EVO DTM",
+    "Ferrari 296 GT3",
+    "Ferrari 296 GT3 DTM",
     "Ford Mustang GT3 EVO DTM",
+    "Lamborghini Hurac\u00e1n GT3 EVO II",
     "Lamborghini Temerario GT3 DTM",
     "McLaren 720S GT3 EVO DTM",
     "Mercedes-AMG GT3 2020",
     "Mercedes-AMG GT3 2020 DTM",
+    "Porsche 911 GT3 R (992)",
     "Porsche 911 GT3 R (992) DTM",
     "Porsche 911 GT3 R (992.2) DTM"
    ],
@@ -7707,47 +7741,62 @@
    "firstSeen": "2026-11-30T07:00:55Z",
    "game": "rr",
    "id": "rr-silverstone-circuit-modern-grand-prix",
-   "lastSeen": "2026-12-01T21:18:42Z",
+   "lastSeen": "2026-12-01T22:19:25Z",
    "leadSec": 249,
    "pool": {
     "carIds": {
-     "11536": "2026-12-01T21:18:42Z",
+     "11536": "2026-12-01T22:19:25Z",
+     "12090": "2026-12-01T22:19:25Z",
      "12319": "2026-12-01T21:18:42Z",
-     "12790": "2026-12-01T21:18:42Z",
-     "13150": "2026-12-01T21:18:42Z",
+     "12405": "2026-12-01T22:19:25Z",
+     "12771": "2026-12-01T22:19:25Z",
+     "12790": "2026-12-01T22:19:25Z",
+     "12792": "2026-12-01T22:19:25Z",
+     "12800": "2026-12-01T22:19:25Z",
+     "12807": "2026-12-01T22:19:25Z",
+     "13141": "2026-12-01T22:19:25Z",
+     "13150": "2026-12-01T22:19:25Z",
+     "13164": "2026-12-01T22:19:25Z",
+     "13172": "2026-12-01T22:19:25Z",
      "13174": "2026-12-01T21:18:42Z",
-     "13572": "2026-12-01T21:18:42Z",
-     "13591": "2026-12-01T21:18:42Z",
-     "13594": "2026-12-01T21:18:42Z",
-     "13597": "2026-12-01T21:18:42Z",
-     "13603": "2026-12-01T21:18:42Z",
-     "13617": "2026-12-01T21:18:42Z",
+     "13190": "2026-12-01T22:19:25Z",
+     "13572": "2026-12-01T22:19:25Z",
+     "13591": "2026-12-01T22:19:25Z",
+     "13594": "2026-12-01T22:19:25Z",
+     "13597": "2026-12-01T22:19:25Z",
+     "13603": "2026-12-01T22:19:25Z",
+     "13617": "2026-12-01T22:19:25Z",
      "13620": "2026-12-01T21:18:42Z",
-     "9603": "2026-12-01T21:18:42Z"
+     "9603": "2026-12-01T22:19:25Z"
     },
     "cars": {
-     "Aston Martin Vantage AMR GT3 EVO DTM": "2026-12-01T21:18:42Z",
+     "Aston Martin Vantage AMR GT3 EVO DTM": "2026-12-01T22:19:25Z",
      "Audi R8 LMS GT3 EVO II": "2026-12-01T21:18:42Z",
-     "BMW M4 GT3": "2026-12-01T21:18:42Z",
-     "BMW M4 GT3 DTM": "2026-12-01T21:18:42Z",
-     "BMW M4 GT3 EVO DTM": "2026-12-01T21:18:42Z",
-     "Ford Mustang GT3 EVO DTM": "2026-12-01T21:18:42Z",
-     "Lamborghini Temerario GT3 DTM": "2026-12-01T21:18:42Z",
+     "Audi R8 LMS GT3 EVO II DTM": "2026-12-01T22:19:25Z",
+     "BMW M4 GT3": "2026-12-01T22:19:25Z",
+     "BMW M4 GT3 DTM": "2026-12-01T22:19:25Z",
+     "BMW M4 GT3 EVO DTM": "2026-12-01T22:19:25Z",
+     "Ferrari 296 GT3": "2026-12-01T22:19:25Z",
+     "Ferrari 296 GT3 DTM": "2026-12-01T22:19:25Z",
+     "Ford Mustang GT3 EVO DTM": "2026-12-01T22:19:25Z",
+     "Lamborghini Hurac\u00e1n GT3 EVO II": "2026-12-01T22:19:25Z",
+     "Lamborghini Temerario GT3 DTM": "2026-12-01T22:19:25Z",
      "McLaren 720S GT3 EVO DTM": "2026-12-01T21:18:42Z",
-     "Mercedes-AMG GT3 2020": "2026-12-01T21:18:42Z",
-     "Mercedes-AMG GT3 2020 DTM": "2026-12-01T21:18:42Z",
-     "Porsche 911 GT3 R (992) DTM": "2026-12-01T21:18:42Z",
-     "Porsche 911 GT3 R (992.2) DTM": "2026-12-01T21:18:42Z"
+     "Mercedes-AMG GT3 2020": "2026-12-01T22:19:25Z",
+     "Mercedes-AMG GT3 2020 DTM": "2026-12-01T22:19:25Z",
+     "Porsche 911 GT3 R (992)": "2026-12-01T22:19:25Z",
+     "Porsche 911 GT3 R (992) DTM": "2026-12-01T22:19:25Z",
+     "Porsche 911 GT3 R (992.2) DTM": "2026-12-01T22:19:25Z"
     },
     "classes": {
-     "DTM 2024": "2026-12-01T21:18:42Z",
-     "DTM 2025": "2026-12-01T21:18:42Z",
-     "DTM 2026": "2026-12-01T21:18:42Z",
-     "GTR 3": "2026-12-01T21:18:42Z"
+     "DTM 2024": "2026-12-01T22:19:25Z",
+     "DTM 2025": "2026-12-01T22:19:25Z",
+     "DTM 2026": "2026-12-01T22:19:25Z",
+     "GTR 3": "2026-12-01T22:19:25Z"
     }
    },
    "practiceMin": 5,
-   "servers": 1,
+   "servers": 4,
    "starts": [
     "2026-11-30T07:00:00Z",
     "2026-11-30T12:00:00Z",
@@ -7757,7 +7806,8 @@
     "2026-11-30T16:00:00Z",
     "2026-11-30T17:00:00Z",
     "2026-12-01T02:00:00Z",
-    "2026-12-01T21:00:00Z"
+    "2026-12-01T21:00:00Z",
+    "2026-12-01T22:00:00Z"
    ],
    "title": "DTM 2024 + DTM 2025 + DTM 2026 + GTR 3",
    "track": "Silverstone Circuit - Modern - Grand Prix",
@@ -7994,47 +8044,48 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-01T22:04:19Z",
+   "checked": "2026-12-01T22:19:25Z",
    "found": 6,
-   "lastOk": "2026-12-01T22:04:19Z",
+   "lastOk": "2026-12-01T22:19:25Z",
    "ok": true
   },
   "ams2": {
-   "checked": "2026-12-01T21:18:42Z",
+   "checked": "2026-12-01T22:19:25Z",
    "found": 6,
-   "lastOk": "2026-12-01T21:18:42Z",
+   "lastOk": "2026-12-01T22:19:25Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-01T21:49:08Z",
+   "checked": "2026-12-01T22:19:25Z",
    "found": 38,
-   "lastOk": "2026-12-01T21:49:08Z",
+   "lastOk": "2026-12-01T22:19:25Z",
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-01T22:04:19Z",
+   "checked": "2026-12-01T22:19:25Z",
    "found": 9,
-   "lastOk": "2026-12-01T22:04:19Z",
+   "lastOk": "2026-12-01T22:19:25Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-01T22:14:23Z",
-   "feedUpdated": "2026-12-01T20:55:58Z",
+   "checked": "2026-12-01T22:19:25Z",
+   "feedUpdated": "2026-12-01T21:56:00Z",
    "found": 7,
-   "lastOk": "2026-12-01T22:14:23Z",
+   "lastOk": "2026-12-01T22:19:25Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-01T21:49:08Z",
-    "found": 2,
+    "checked": "2026-12-01T22:19:25Z",
+    "found": 3,
     "leadSec": {
-     "Circuit Zandvoort - Modern - Grand Prix": 256,
-     "WeatherTech Raceway Laguna Seca - Modern - Grand Prix": 256
+     "N\u00fcrburgring - Nordschleife - NLS": 256,
+     "Silverstone Circuit - 2001 - National": 256,
+     "Silverstone Circuit - Modern - Grand Prix": 249
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-01T22:14:23Z",
+ "updated": "2026-12-01T22:19:25Z",
  "version": 1
 }
