@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-12-01T06:24:38Z",
-  "lastOk": "2026-12-01T06:24:38Z",
+  "fetched": "2026-12-01T07:25:26Z",
+  "lastOk": "2026-12-01T07:25:26Z",
   "rows": [
    {
     "classes": [
@@ -257,8 +257,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-01T06:55:08Z",
-  "lastOk": "2026-12-01T06:55:08Z",
+  "fetched": "2026-12-01T07:25:26Z",
+  "lastOk": "2026-12-01T07:25:26Z",
   "rows": [
    {
     "cars": [
@@ -1399,10 +1399,10 @@
     "license": "Rookie, SR F",
     "source": "lfm",
     "starts": [
-     "2026-12-01T07:00:00Z",
      "2026-12-01T09:00:00Z",
      "2026-12-01T11:00:00Z",
-     "2026-12-01T13:00:00Z"
+     "2026-12-01T13:00:00Z",
+     "2026-12-01T15:00:00Z"
     ],
     "title": "GT3 Sprint Cup [BETA]",
     "track": "Brands Hatch / GP",
@@ -1662,10 +1662,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-01T07:00:00Z",
      "2026-12-01T09:00:00Z",
      "2026-12-01T11:00:00Z",
-     "2026-12-01T13:00:00Z"
+     "2026-12-01T13:00:00Z",
+     "2026-12-01T15:00:00Z"
     ],
     "title": "Daily Dash",
     "track": "Mont-Tremblant",
@@ -1796,10 +1796,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-01T07:00:00Z",
      "2026-12-01T09:00:00Z",
      "2026-12-01T11:00:00Z",
-     "2026-12-01T13:00:00Z"
+     "2026-12-01T13:00:00Z",
+     "2026-12-01T15:00:00Z"
     ],
     "title": "Supra Cup",
     "track": "Estoril LFM",
@@ -2264,8 +2264,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-12-01T05:55:28Z",
-  "fetched": "2026-12-01T06:24:38Z",
+  "feedUpdated": "2026-12-01T06:55:30Z",
+  "fetched": "2026-12-01T07:25:26Z",
   "series": [
    {
     "anchors": [
@@ -5799,7 +5799,7 @@
   "Silverstone Circuit - 2001 - National": {
    "practiceMin": 5,
    "sec": 256,
-   "seen": "2026-12-01T06:24:38Z"
+   "seen": "2026-12-01T07:25:26Z"
   },
   "Silverstone Circuit - Modern - Grand Prix": {
    "practiceMin": 5,
@@ -5834,7 +5834,7 @@
    "game": "acevo",
    "id": "acevo-fanatec-eifel-trophy-nurburgring-24h",
    "kind": "Championship",
-   "lastSeen": "2026-12-01T07:10:20Z",
+   "lastSeen": "2026-12-01T07:25:26Z",
    "starts": [
     "2026-11-28T07:30:00Z",
     "2026-11-28T08:30:00Z",
@@ -5901,7 +5901,7 @@
    "game": "acevo",
    "id": "acevo-flat-six-series-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-01T07:10:20Z",
+   "lastSeen": "2026-12-01T07:25:26Z",
    "starts": [
     "2026-11-30T11:50:00Z",
     "2026-11-30T12:30:00Z",
@@ -5998,7 +5998,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-watkins-glen-international-gp",
    "kind": "Championship",
-   "lastSeen": "2026-12-01T07:10:20Z",
+   "lastSeen": "2026-12-01T07:25:26Z",
    "starts": [
     "2026-11-30T12:10:00Z",
     "2026-11-30T12:50:00Z",
@@ -6097,7 +6097,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-kyalami-gp",
    "kind": "Championship",
-   "lastSeen": "2026-12-01T07:10:20Z",
+   "lastSeen": "2026-12-01T07:25:26Z",
    "starts": [
     "2026-11-30T12:15:00Z",
     "2026-11-30T12:45:00Z",
@@ -6201,7 +6201,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-01T07:10:20Z",
+   "lastSeen": "2026-12-01T07:25:26Z",
    "starts": [
     "2026-11-30T12:30:00Z",
     "2026-11-30T13:30:00Z",
@@ -6233,7 +6233,7 @@
    "game": "acevo",
    "id": "acevo-v6-cup-monza-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-01T07:10:20Z",
+   "lastSeen": "2026-12-01T07:25:26Z",
    "starts": [
     "2026-11-30T12:00:00Z",
     "2026-11-30T12:30:00Z",
@@ -6329,7 +6329,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-advanced-elms-super-60-daytona",
-   "lastSeen": "2026-12-01T07:10:20Z",
+   "lastSeen": "2026-12-01T07:25:26Z",
    "starts": [
     "2026-11-28T07:55:00Z",
     "2026-11-28T09:25:00Z",
@@ -6409,9 +6409,8 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-advanced-one-stint-sprint-spa-francorchamps",
-   "lastSeen": "2026-12-01T07:10:20Z",
+   "lastSeen": "2026-12-01T07:25:26Z",
    "starts": [
-    "2026-11-28T07:25:00Z",
     "2026-11-28T08:55:00Z",
     "2026-11-28T10:25:00Z",
     "2026-11-28T11:55:00Z",
@@ -6481,7 +6480,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-advanced-wec-xperience-paul-ricard-2025",
-   "lastSeen": "2026-12-01T07:10:20Z",
+   "lastSeen": "2026-12-01T07:25:26Z",
    "starts": [
     "2026-11-28T08:25:00Z",
     "2026-11-28T09:55:00Z",
@@ -6541,7 +6540,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-beginner-lmgt3-fixed-le-mans",
-   "lastSeen": "2026-12-01T07:10:20Z",
+   "lastSeen": "2026-12-01T07:25:26Z",
    "starts": [
     "2026-11-28T07:45:00Z",
     "2026-11-28T08:30:00Z",
@@ -6669,7 +6668,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-beginner-lmp3-fixed-spa-francorchamps",
-   "lastSeen": "2026-12-01T07:10:20Z",
+   "lastSeen": "2026-12-01T07:25:26Z",
    "starts": [
     "2026-11-28T07:30:00Z",
     "2026-11-28T08:15:00Z",
@@ -6785,9 +6784,8 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-beginner-logitech-mclaren-g-challenge-winter-q4-portimao-wec-2023",
-   "lastSeen": "2026-12-01T07:10:20Z",
+   "lastSeen": "2026-12-01T07:25:26Z",
    "starts": [
-    "2026-11-28T07:15:00Z",
     "2026-11-28T08:00:00Z",
     "2026-11-28T08:45:00Z",
     "2026-11-28T09:30:00Z",
@@ -6905,7 +6903,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-intermediate-elms-sprint-trophy-sebring",
-   "lastSeen": "2026-12-01T07:10:20Z",
+   "lastSeen": "2026-12-01T07:25:26Z",
    "starts": [
     "2026-11-28T07:50:00Z",
     "2026-11-28T08:50:00Z",
@@ -6989,7 +6987,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-intermediate-lmgt3-sprint-cup-circuit-de-barcelona-catalunya",
-   "lastSeen": "2026-12-01T07:10:20Z",
+   "lastSeen": "2026-12-01T07:25:26Z",
    "starts": [
     "2026-11-28T08:10:00Z",
     "2026-11-28T09:10:00Z",
@@ -7081,7 +7079,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-intermediate-prototype-classic-laguna-seca",
-   "lastSeen": "2026-12-01T07:10:20Z",
+   "lastSeen": "2026-12-01T07:25:26Z",
    "starts": [
     "2026-11-28T07:30:00Z",
     "2026-11-28T08:30:00Z",
@@ -7718,13 +7716,13 @@
    "firstSeen": "2026-11-30T07:31:18Z",
    "game": "rr",
    "id": "rr-silverstone-circuit-2001-national",
-   "lastSeen": "2026-12-01T06:24:38Z",
+   "lastSeen": "2026-12-01T07:25:26Z",
    "leadSec": 256,
    "pool": {
     "carIds": {
-     "12556": "2026-12-01T05:23:51Z",
-     "12652": "2026-12-01T06:24:38Z",
-     "12829": "2026-12-01T06:24:38Z",
+     "12556": "2026-12-01T07:25:26Z",
+     "12652": "2026-12-01T07:25:26Z",
+     "12829": "2026-12-01T07:25:26Z",
      "13049": "2026-12-01T03:22:20Z",
      "13065": "2026-12-01T05:23:51Z",
      "13183": "2026-12-01T05:23:51Z",
@@ -7733,16 +7731,16 @@
     },
     "cars": {
      "Alfa Romeo 156 Super Touring": "2026-12-01T03:22:20Z",
-     "BMW 320i E36 Super Touring": "2026-12-01T05:23:51Z",
+     "BMW 320i E36 Super Touring": "2026-12-01T07:25:26Z",
      "Ford Mondeo Super Touring": "2026-12-01T05:23:51Z",
      "Honda Accord Super Touring": "2026-12-01T04:23:05Z",
      "Opel Vectra Super Touring": "2026-12-01T05:23:51Z",
      "Renault Laguna Super Touring": "2026-12-01T05:23:51Z",
-     "Volvo 850 Super Touring": "2026-12-01T06:24:38Z",
-     "Volvo S40 Super Touring": "2026-12-01T06:24:38Z"
+     "Volvo 850 Super Touring": "2026-12-01T07:25:26Z",
+     "Volvo S40 Super Touring": "2026-12-01T07:25:26Z"
     },
     "classes": {
-     "Super Touring": "2026-12-01T06:24:38Z"
+     "Super Touring": "2026-12-01T07:25:26Z"
     }
    },
    "practiceMin": 5,
@@ -7759,7 +7757,8 @@
     "2026-12-01T03:15:00Z",
     "2026-12-01T04:15:00Z",
     "2026-12-01T05:15:00Z",
-    "2026-12-01T06:15:00Z"
+    "2026-12-01T06:15:00Z",
+    "2026-12-01T07:15:00Z"
    ],
    "title": "Super Touring",
    "track": "Silverstone Circuit - 2001 - National",
@@ -8085,46 +8084,46 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-01T07:10:20Z",
+   "checked": "2026-12-01T07:25:26Z",
    "found": 6,
-   "lastOk": "2026-12-01T07:10:20Z",
+   "lastOk": "2026-12-01T07:25:26Z",
    "ok": true
   },
   "ams2": {
-   "checked": "2026-12-01T06:24:38Z",
+   "checked": "2026-12-01T07:25:26Z",
    "found": 6,
-   "lastOk": "2026-12-01T06:24:38Z",
+   "lastOk": "2026-12-01T07:25:26Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-01T06:55:08Z",
+   "checked": "2026-12-01T07:25:26Z",
    "found": 38,
-   "lastOk": "2026-12-01T06:55:08Z",
+   "lastOk": "2026-12-01T07:25:26Z",
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-01T07:10:20Z",
+   "checked": "2026-12-01T07:25:26Z",
    "found": 9,
-   "lastOk": "2026-12-01T07:10:20Z",
+   "lastOk": "2026-12-01T07:25:26Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-01T07:15:23Z",
-   "feedUpdated": "2026-12-01T05:55:28Z",
+   "checked": "2026-12-01T07:25:26Z",
+   "feedUpdated": "2026-12-01T06:55:30Z",
    "found": 7,
-   "lastOk": "2026-12-01T07:15:23Z",
+   "lastOk": "2026-12-01T07:25:26Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-01T06:55:08Z",
+    "checked": "2026-12-01T07:25:26Z",
     "found": 1,
     "leadSec": {
-     "Circuit Zandvoort - Modern - Grand Prix": 256
+     "Silverstone Circuit - 2001 - National": 256
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-01T07:15:23Z",
+ "updated": "2026-12-01T07:25:26Z",
  "version": 1
 }
