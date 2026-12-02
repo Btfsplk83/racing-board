@@ -444,7 +444,7 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
   <h2 class="seclbl">Sources</h2>
   <ul class="srclist">
     <li><b>LMU:</b> racecontrol.gg, checked every 15 min and right after the Tuesday reset.</li>
-    <li><b>RaceRoom:</b> ranked timetable on r3e-leaderboards.info, checked hourly. Live ranked servers are checked every 30 min, and every 5 min if the timetable is down. Times shown are when servers open, a few minutes before the race slot.</li>
+    <li><b>RaceRoom:</b> ranked timetable on r3e-leaderboards.info, checked hourly. Live ranked servers are checked every 30 min, and every 5 min if the timetable is down. Times shown are when joining closes, 5 min before the race slot.</li>
     <li><b>AC Evo:</b> acevo.gg daily races, checked every 15 min.</li>
     <li><b>LFM:</b> official AMS2, RaceRoom, AC Evo and Assetto Corsa series on lowfuelmotorsport.com, checked every 30 min. LFM lists the next few races of each series for this week's track. The LFM chip hides or shows them all. AMS2 and AC races lock by the DLC LFM lists for the track and cars. Free AC mods don't lock a race.</li>
     <li><b>Chill Apex:</b> league calendar on JustRace, checked hourly. Shows races and hot lap windows up to 15 days ahead.</li>
@@ -560,11 +560,12 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
     return d;
   }
   /* RaceRoom ranked servers open about 4 min before the slot whatever the practice length (seen 236-256 s with 5, 10
-     and 15 min practice), and joining closes when practice ends. Seen 2026-11-30: practice ended 1:08 to 2:00 after
-     a 5-min-practice slot, so open + practiceMin is a safe close. RaceRoom times on the page are server-open times. */
-  function openLead(s){return s.game==="rr"&&s.practiceMin>1?4*6e4:0}
-  function joinMs(s){return openLead(s)?s.practiceMin*6e4:0}
-  function runMs(s){return s.durationMin?(s.durationMin+(openLead(s)?s.practiceMin+2:0))*6e4:0}
+     and 15 min practice), already split into grids, so joining closes before they appear. Seen 2026-12-02: the
+     21:30 UTC servers spawned at 21:25:44 with 0 players, and the game already showed joining closed by about 21:27.
+     RaceRoom times on the page are join deadlines: 5 min before the slot. The race itself still ends at
+     slot + practiceMin + durationMin - 2 min (practice ends 1-2 min after the slot). */
+  function joinLead(s){return s.game==="rr"&&s.practiceMin>1?5*6e4:0}
+  function runMs(s){return s.durationMin?s.durationMin*6e4+(joinLead(s)?joinLead(s)+(s.practiceMin-2)*6e4:0):0}
   /* League events (one start each) show this far ahead. */
   var EVENT_DAYS=15;
   /* NEXT shows full cards for starts this close; later ones as one-line rows. */
@@ -574,7 +575,7 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
   function upcoming(s,now){
     var nowT=now.getTime(),horizon=nowT+(s.event?EVENT_DAYS:1)*864e5,limit=s.game==="lmu"?Math.min(horizon,nextLmuReset(now).getTime()):horizon;
     var until=Date.parse(s.until);if(!isNaN(until))limit=Math.min(limit,until);
-    var lead=openLead(s);
+    var lead=joinLead(s);
     var seen=(s.starts||[]).map(function(x){return Date.parse(x)-lead}).filter(function(t){return !isNaN(t)}).sort(function(a,b){return a-b});
     var out=seen.filter(function(t){return t>nowT&&t<limit});
     var iv=s.intervalMin*6e4;
@@ -596,14 +597,7 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
       for(var q=a+Math.ceil((lo-a)/iv)*iv;q<=nowT;q+=iv)if(q>lo&&q>=seen[0])addPast(q);
     }
     if(running)addPast(running);
-    /* RaceRoom: a server that opened recently can still be joined until practice ends. */
-    var joinBy=null,jw=joinMs(s);
-    if(jw&&seen.length){
-      var j=seen.filter(function(t){return t<=nowT}).pop();
-      if(iv&&j!=null)j+=Math.floor((nowT-j)/iv)*iv;
-      if(j!=null&&j<limit&&nowT<j+jw)joinBy=j+jw;
-    }
-    return {next:out.sort(function(a,b){return a-b}),running:running,past:past.sort(function(a,b){return a-b}),joinBy:joinBy};
+    return {next:out.sort(function(a,b){return a-b}),running:running,past:past.sort(function(a,b){return a-b})};
   }
 
   /* Ownership. own[g][id] is true for ticked packs and everything they include; via[g][id] marks the included ones. */
@@ -917,14 +911,13 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
       /* RaceRoom combo seen once: no repeat interval yet, so show when it last ran (within 12 h). */
       var lastRan=null;
       if(!live&&!any&&s.game==="rr"&&!s.intervalMin){
-        (s.starts||[]).forEach(function(x){var t=Date.parse(x)-openLead(s);if(t<=now.getTime()&&t>now.getTime()-432e5&&(!lastRan||t>lastRan))lastRan=t});
+        (s.starts||[]).forEach(function(x){var t=Date.parse(x)-joinLead(s);if(t<=now.getTime()&&t>now.getTime()-432e5&&(!lastRan||t>lastRan))lastRan=t});
       }
       /* A locked hot lap window that is open now has no later start but still belongs in Events, under Locked. */
-      var join=acc.ok&&u.joinBy?u.joinBy:null;
-      if(!live&&!join&&!any&&!lastRan&&!(ev&&u.running))return;
+      if(!live&&!any&&!lastRan&&!(ev&&u.running))return;
       if(p.favOnly&&!fav)return;
       if(!acc.ok&&p.hideLocked&&!(p.favOnly&&fav))return;
-      items.push({s:s,key:raceKey(s),u:u,fav:fav,locked:acc.ok?null:acc,live:live,join:join,started:live?u.running:null,
+      items.push({s:s,key:raceKey(s),u:u,fav:fav,locked:acc.ok?null:acc,live:live,started:live?u.running:null,
         t:u.next[0],next:u.next.slice(1),lastRan:lastRan,state:acc.ok?(live?"running":"upcoming"):"locked"});
     });
     items.sort(function(a,b){return STATE_RANK[a.state]-STATE_RANK[b.state]||(b.fav?1:0)-(a.fav?1:0)||sortT(a)-sortT(b)});
@@ -1084,14 +1077,14 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
   }
   function fillDetail(det,x){
     var s=x.s;
-    det.appendChild(el("div","dlabel",s.hotlap?"Window opens":s.event?(x.u.next.length>1?"Next starts":"Start"):openLead(s)?"Server opens, next 24 hours":"Start times, next 24 hours"));
+    det.appendChild(el("div","dlabel",s.hotlap?"Window opens":s.event?(x.u.next.length>1?"Next starts":"Start"):joinLead(s)?"Join by, next 24 hours":"Start times, next 24 hours"));
     if(x.u.next.length||x.u.running)det.appendChild(timeGrid([],x.u.running,x.u.next,!!s.event));
     else det.appendChild(el("p","note",s.event?"No upcoming start known.":"No more starts in the next 24 hours."));
     var f=el("div","facts");
     if(s.game==="lmu")fact(f,"Tier",s.tier);
     if(s.league)fact(f,"League",s.league+(s.round?", round "+s.round:""));
     if(s.eventName&&s.eventName!==s.track)fact(f,"Event",s.eventName);
-    if(openLead(s))fact(f,"Joining","Servers open at the times shown, about 4 min before the race slot. Joining closes when practice ends, "+s.practiceMin+" min after the open.");
+    if(joinLead(s))fact(f,"Joining","Join before the times shown. That is 5 min before the race slot, about a minute before the servers open.");
     if(s.hotlap)fact(f,"Closes",fmtAt(Date.parse(s.until)));
     else if(s.format)fact(f,"Sessions",s.format);
     else fact(f,"Race length",s.durationMin?s.durationMin+" min":"");
@@ -1147,20 +1140,18 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
     m.appendChild(titleRow(s,x.key));
     m.appendChild(el("div","track",s.track));
     var mr=metaRow(s);if(mr)m.appendChild(mr);
-    var then=(x.join&&x.t?[x.t]:[]).concat(x.next).slice(0,3).map(fmtTime);
+    var then=x.next.slice(0,3).map(fmtTime);
     if(then.length)m.appendChild(el("div","then num","Then "+then.join(", ")));
     var w=el("div","when");
     var box=el("div","cdbox");
     var seenOnce=!x.t&&!x.live&&x.lastRan;
-    var lbl=x.locked?"":x.join?"Join closes in":x.hero?"Next RaceRoom race":x.live?(s.hotlap?"":"Running"):seenOnce?"Last ran":openLead(s)?"Opens in":"Starts in";
+    var lbl=x.locked?"":x.hero?(joinLead(s)?"Join closes in":"Next RaceRoom race"):x.live?(s.hotlap?"":"Running"):seenOnce?"Last ran":joinLead(s)?"Join closes in":"Starts in";
     if(lbl)box.appendChild(el("div","cdlbl",lbl));
-    var cdT=x.join||x.t;
-    var cd=el("div",cdT&&!x.locked?"cd num":"cd word",x.locked?"Locked":seenOnce?fmtTime(x.lastRan):(cdT?"":s.hotlap?"Open":"Running"));box.appendChild(cd);
+    var cd=el("div",x.t&&!x.locked?"cd num":"cd word",x.locked?"Locked":seenOnce?fmtTime(x.lastRan):(x.t?"":s.hotlap?"Open":"Running"));box.appendChild(cd);
     w.appendChild(box);
-    if(x.join)w.appendChild(el("div","at num","Server open, closes "+fmtTime(x.join)));
-    else if(x.t)w.appendChild(el("div","at num",(x.live?"Next ":"")+fmtAt(x.t)));
+    if(x.t)w.appendChild(el("div","at num",(x.live?"Next ":"")+fmtAt(x.t)));
     else if(seenOnce)w.appendChild(el("div","at",(x.locked?"Last ran "+fmtTime(x.lastRan)+". ":"")+"Next time not known yet"));
-    if(x.live&&!x.join)w.appendChild(el("div","livetag num",s.hotlap?"Open until "+fmtAt(Date.parse(s.until)):"Running since "+fmtTime(x.started)));
+    if(x.live)w.appendChild(el("div","livetag num",s.hotlap?"Open until "+fmtAt(Date.parse(s.until)):"Running since "+fmtTime(x.started)));
     head.appendChild(m);head.appendChild(w);
     head.onclick=function(e){
       if(e.target.closest&&e.target.closest("button"))return;
@@ -1182,7 +1173,7 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
     lockSeen[x.key]=!!x.locked;runSeen[x.key]=!!x.live;
     enter(li,x.key);
     if(x.key===openKey)syncCard(li);
-    rows.push({box:x.locked?null:box,cd:x.locked?null:cd,t:cdT||0,e:endOf(x),hero:!!x.hero});
+    rows.push({box:x.locked?null:box,cd:x.locked?null:cd,t:x.t||0,e:endOf(x),hero:!!x.hero});
     return li;
   }
   /* One-line row for races more than SOON away. Same detail as a card when opened. */
@@ -1283,9 +1274,8 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
     var items=collect(now,false,false);
     if(!items.length){list.appendChild(el("li","empty",emptyMsg()));return}
     var hero=null;
-    /* The hero is a RaceRoom race you can join right now (closing soonest), else the next one to open. */
-    items.forEach(function(x){if(x.join&&(!hero||!hero.join||x.join<hero.join))hero=x});
-    if(!hero)items.forEach(function(x){if(x.s.game==="rr"&&!x.s.event&&!x.locked&&x.t&&(!hero||x.t<hero.t))hero=x});
+    /* The hero is the next RaceRoom race you can still join. */
+    items.forEach(function(x){if(x.s.game==="rr"&&!x.s.event&&!x.locked&&x.t&&(!hero||x.t<hero.t))hero=x});
     if(hero)hero.hero=true;
     /* Running, seen-once, and starts within SOON get full cards. Later ones become one-line rows under day headings,
        and locked races go last as one-line rows (except in favorites-only, where they keep their card). */
@@ -1293,16 +1283,13 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
     var soon=[],later=[],locked=[],running=[];
     items.forEach(function(x){
       if(x.locked&&!(p.favOnly&&x.fav)){x.compact=true;x.day=-1;locked.push(x);return}
-      if(x.hero||x.join){soon.push(x);return}
+      if(x.hero){soon.push(x);return}
       /* Running races were missed: one-line rows that show the next start. */
       if(x.live){x.compact=true;x.day=0;running.push(x);return}
       if(!x.t||x.t-nowT<=SOON){soon.push(x);return}
       var d=new Date(x.t);d=new Date(d.getFullYear(),d.getMonth(),d.getDate()).getTime();
       x.compact=true;x.day=Math.round((d-today)/864e5);later.push(x);
     });
-    /* Hero first, then other races you can still join (closing soonest), then the rest in their order. */
-    var jr=function(x){return x.hero?0:x.join?1:2};
-    soon.sort(function(a,b){return jr(a)-jr(b)||(jr(a)===1?a.join-b.join:0)});
     soon.forEach(function(x){list.appendChild(buildCard(x))});
     if(running.length){
       running.sort(function(a,b){return (a.t||8e15)-(b.t||8e15)});
