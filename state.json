@@ -5791,7 +5791,7 @@
    "game": "acevo",
    "id": "acevo-fanatec-eifel-trophy-nurburgring-24h",
    "kind": "Championship",
-   "lastSeen": "2026-12-04T23:16:51Z",
+   "lastSeen": "2026-12-04T23:37:32Z",
    "starts": [
     "2026-12-05T14:00:00Z",
     "2026-12-05T19:00:00Z"
@@ -5811,7 +5811,7 @@
    "game": "acevo",
    "id": "acevo-flat-six-series-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-04T23:16:51Z",
+   "lastSeen": "2026-12-04T23:37:32Z",
    "starts": [
     "2026-12-01T23:50:00Z",
     "2026-12-02T00:30:00Z",
@@ -5889,7 +5889,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-watkins-glen-international-gp",
    "kind": "Championship",
-   "lastSeen": "2026-12-04T23:16:51Z",
+   "lastSeen": "2026-12-04T23:37:32Z",
    "starts": [
     "2026-12-02T00:10:00Z",
     "2026-12-02T00:50:00Z",
@@ -5934,7 +5934,8 @@
     "2026-12-04T22:10:00Z",
     "2026-12-04T22:50:00Z",
     "2026-12-04T23:30:00Z",
-    "2026-12-05T00:10:00Z"
+    "2026-12-05T00:10:00Z",
+    "2026-12-05T00:50:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Watkins Glen International - GP",
@@ -5968,7 +5969,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-kyalami-gp",
    "kind": "Championship",
-   "lastSeen": "2026-12-04T23:16:51Z",
+   "lastSeen": "2026-12-04T23:37:32Z",
    "starts": [
     "2026-12-01T23:45:00Z",
     "2026-12-02T10:15:00Z",
@@ -6051,7 +6052,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-04T23:16:51Z",
+   "lastSeen": "2026-12-04T23:37:32Z",
    "starts": [
     "2026-12-02T00:30:00Z",
     "2026-12-02T01:30:00Z",
@@ -6084,7 +6085,8 @@
     "2026-12-04T21:30:00Z",
     "2026-12-04T22:30:00Z",
     "2026-12-04T23:30:00Z",
-    "2026-12-05T00:30:00Z"
+    "2026-12-05T00:30:00Z",
+    "2026-12-05T01:30:00Z"
    ],
    "title": "The Ring",
    "track": "Nurburgring - 24h",
@@ -6101,7 +6103,7 @@
    "game": "acevo",
    "id": "acevo-v6-cup-monza-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-04T23:16:51Z",
+   "lastSeen": "2026-12-04T23:37:32Z",
    "starts": [
     "2026-12-02T00:00:00Z",
     "2026-12-02T00:30:00Z",
@@ -6153,7 +6155,8 @@
     "2026-12-04T22:30:00Z",
     "2026-12-04T23:00:00Z",
     "2026-12-04T23:30:00Z",
-    "2026-12-05T00:00:00Z"
+    "2026-12-05T00:00:00Z",
+    "2026-12-05T00:30:00Z"
    ],
    "title": "V6 Cup",
    "track": "Monza - GP",
@@ -7928,10 +7931,10 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-04T23:31:59Z",
-   "error": "The read operation timed out",
-   "lastOk": "2026-12-04T23:16:51Z",
-   "ok": false
+   "checked": "2026-12-04T23:37:32Z",
+   "found": 6,
+   "lastOk": "2026-12-04T23:37:32Z",
+   "ok": true
   },
   "ams2": {
    "checked": "2026-12-04T22:46:29Z",
@@ -7952,10 +7955,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-04T23:31:59Z",
+   "checked": "2026-12-04T23:37:32Z",
    "feedUpdated": "2026-12-04T21:58:19Z",
    "found": 7,
-   "lastOk": "2026-12-04T23:31:59Z",
+   "lastOk": "2026-12-04T23:37:32Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-04T23:16:51Z",
@@ -7969,6 +7972,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-04T23:31:59Z",
+ "updated": "2026-12-04T23:37:32Z",
  "version": 1
 }
