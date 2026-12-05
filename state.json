@@ -8086,10 +8086,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-05T12:21:12Z",
+   "checked": "2026-12-05T12:31:16Z",
    "feedUpdated": "2026-12-05T11:58:45Z",
    "found": 7,
-   "lastOk": "2026-12-05T12:21:12Z",
+   "lastOk": "2026-12-05T12:31:16Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-05T12:05:51Z",
@@ -8103,6 +8103,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-05T12:21:12Z",
+ "updated": "2026-12-05T12:31:16Z",
  "version": 1
 }
