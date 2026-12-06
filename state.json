@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-12-06T06:41:14Z",
-  "lastOk": "2026-12-06T06:41:14Z",
+  "fetched": "2026-12-06T07:41:57Z",
+  "lastOk": "2026-12-06T07:41:57Z",
   "rows": [
    {
     "classes": [
@@ -224,8 +224,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-06T07:11:41Z",
-  "lastOk": "2026-12-06T07:11:41Z",
+  "fetched": "2026-12-06T07:41:57Z",
+  "lastOk": "2026-12-06T07:41:57Z",
   "rows": [
    {
     "cars": [
@@ -1982,10 +1982,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-06T07:40:00Z",
      "2026-12-06T09:40:00Z",
      "2026-12-06T11:40:00Z",
-     "2026-12-06T13:40:00Z"
+     "2026-12-06T13:40:00Z",
+     "2026-12-06T15:40:00Z"
     ],
     "title": "TCR Cup",
     "track": "Adelaide Street Circuit LFM",
@@ -2043,10 +2043,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-06T07:40:00Z",
      "2026-12-06T09:40:00Z",
      "2026-12-06T11:40:00Z",
-     "2026-12-06T13:40:00Z"
+     "2026-12-06T13:40:00Z",
+     "2026-12-06T15:40:00Z"
     ],
     "title": "Daytona Prototypes",
     "track": "Misano LFM Rolling Start",
@@ -2211,8 +2211,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-12-06T05:59:20Z",
-  "fetched": "2026-12-06T06:41:14Z",
+  "feedUpdated": "2026-12-06T06:59:22Z",
+  "fetched": "2026-12-06T07:41:57Z",
   "series": [
    {
     "anchors": [
@@ -5776,7 +5776,7 @@
   "WeatherTech Raceway Laguna Seca - Modern - Grand Prix": {
    "practiceMin": 5,
    "sec": 256,
-   "seen": "2026-12-06T05:40:31Z"
+   "seen": "2026-12-06T07:41:57Z"
   }
  },
  "series": {
@@ -5791,7 +5791,7 @@
    "game": "acevo",
    "id": "acevo-fanatec-eifel-trophy-nurburgring-24h",
    "kind": "Championship",
-   "lastSeen": "2026-12-06T07:26:51Z",
+   "lastSeen": "2026-12-06T07:41:57Z",
    "starts": [
     "2026-12-05T14:00:00Z",
     "2026-12-05T19:00:00Z",
@@ -5813,7 +5813,7 @@
    "game": "acevo",
    "id": "acevo-flat-six-series-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-06T07:26:51Z",
+   "lastSeen": "2026-12-06T07:41:57Z",
    "starts": [
     "2026-12-03T19:50:00Z",
     "2026-12-03T20:30:00Z",
@@ -5897,7 +5897,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-watkins-glen-international-gp",
    "kind": "Championship",
-   "lastSeen": "2026-12-06T07:26:51Z",
+   "lastSeen": "2026-12-06T07:41:57Z",
    "starts": [
     "2026-12-03T20:10:00Z",
     "2026-12-03T20:50:00Z",
@@ -5988,7 +5988,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-kyalami-gp",
    "kind": "Championship",
-   "lastSeen": "2026-12-06T07:26:51Z",
+   "lastSeen": "2026-12-06T07:41:57Z",
    "starts": [
     "2026-12-03T19:45:00Z",
     "2026-12-03T20:15:00Z",
@@ -6078,7 +6078,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-06T07:26:51Z",
+   "lastSeen": "2026-12-06T07:41:57Z",
    "starts": [
     "2026-12-03T20:30:00Z",
     "2026-12-03T21:30:00Z",
@@ -6128,7 +6128,8 @@
     "2026-12-06T05:30:00Z",
     "2026-12-06T06:30:00Z",
     "2026-12-06T07:30:00Z",
-    "2026-12-06T08:30:00Z"
+    "2026-12-06T08:30:00Z",
+    "2026-12-06T09:30:00Z"
    ],
    "title": "The Ring",
    "track": "Nurburgring - 24h",
@@ -6145,7 +6146,7 @@
    "game": "acevo",
    "id": "acevo-v6-cup-monza-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-06T07:26:51Z",
+   "lastSeen": "2026-12-06T07:41:57Z",
    "starts": [
     "2026-12-03T20:00:00Z",
     "2026-12-03T20:30:00Z",
@@ -6245,7 +6246,7 @@
    "firstSeen": "2026-12-01T21:18:42Z",
    "game": "lmu",
    "id": "lmu-advanced-elms-super-60-fuji-wec-2023",
-   "lastSeen": "2026-12-06T07:26:51Z",
+   "lastSeen": "2026-12-06T07:41:57Z",
    "starts": [
     "2026-12-03T20:55:00Z",
     "2026-12-03T22:25:00Z",
@@ -6308,7 +6309,7 @@
    "firstSeen": "2026-12-01T21:18:42Z",
    "game": "lmu",
    "id": "lmu-advanced-one-stint-sprint-interlagos-2024",
-   "lastSeen": "2026-12-06T07:26:51Z",
+   "lastSeen": "2026-12-06T07:41:57Z",
    "starts": [
     "2026-12-03T20:25:00Z",
     "2026-12-03T21:55:00Z",
@@ -6393,7 +6394,7 @@
    "firstSeen": "2026-12-01T21:18:42Z",
    "game": "lmu",
    "id": "lmu-advanced-wec-xperience-silverstone-2025",
-   "lastSeen": "2026-12-06T07:26:51Z",
+   "lastSeen": "2026-12-06T07:41:57Z",
    "starts": [
     "2026-12-03T19:55:00Z",
     "2026-12-03T21:25:00Z",
@@ -6453,7 +6454,7 @@
    "firstSeen": "2026-12-01T21:18:42Z",
    "game": "lmu",
    "id": "lmu-beginner-lmgt3-fixed-fuji-wec-2023",
-   "lastSeen": "2026-12-06T07:26:51Z",
+   "lastSeen": "2026-12-06T07:41:57Z",
    "starts": [
     "2026-12-03T20:00:00Z",
     "2026-12-03T20:45:00Z",
@@ -6575,7 +6576,7 @@
    "firstSeen": "2026-12-01T21:18:42Z",
    "game": "lmu",
    "id": "lmu-beginner-lmp3-fixed-sebring",
-   "lastSeen": "2026-12-06T07:26:51Z",
+   "lastSeen": "2026-12-06T07:41:57Z",
    "starts": [
     "2026-12-03T19:45:00Z",
     "2026-12-03T20:30:00Z",
@@ -6697,7 +6698,7 @@
    "firstSeen": "2026-11-24T11:00:32Z",
    "game": "lmu",
    "id": "lmu-beginner-logitech-mclaren-g-challenge-winter-q4-portimao-wec-2023",
-   "lastSeen": "2026-12-06T07:26:51Z",
+   "lastSeen": "2026-12-06T07:41:57Z",
    "starts": [
     "2026-12-03T20:15:00Z",
     "2026-12-03T21:00:00Z",
@@ -6807,7 +6808,7 @@
    "firstSeen": "2026-12-01T21:18:42Z",
    "game": "lmu",
    "id": "lmu-intermediate-elms-sprint-trophy-imola",
-   "lastSeen": "2026-12-06T07:26:51Z",
+   "lastSeen": "2026-12-06T07:41:57Z",
    "starts": [
     "2026-12-03T19:50:00Z",
     "2026-12-03T20:50:00Z",
@@ -6918,7 +6919,7 @@
    "firstSeen": "2026-12-01T21:18:42Z",
    "game": "lmu",
    "id": "lmu-intermediate-lmgt3-sprint-cup-paul-ricard-2025",
-   "lastSeen": "2026-12-06T07:26:51Z",
+   "lastSeen": "2026-12-06T07:41:57Z",
    "starts": [
     "2026-12-03T20:10:00Z",
     "2026-12-03T21:10:00Z",
@@ -7014,7 +7015,7 @@
    "firstSeen": "2026-12-01T21:18:42Z",
    "game": "lmu",
    "id": "lmu-intermediate-prototype-classic-road-atlanta-2026",
-   "lastSeen": "2026-12-06T07:26:51Z",
+   "lastSeen": "2026-12-06T07:41:57Z",
    "starts": [
     "2026-12-03T20:30:00Z",
     "2026-12-03T21:30:00Z",
@@ -8219,21 +8220,21 @@
    "firstSeen": "2026-11-27T22:01:41Z",
    "game": "rr",
    "id": "rr-weathertech-raceway-laguna-seca-modern-grand-prix",
-   "lastSeen": "2026-12-06T05:40:31Z",
+   "lastSeen": "2026-12-06T07:41:57Z",
    "leadSec": 256,
    "pool": {
     "carIds": {
-     "13394": "2026-12-06T05:40:31Z"
+     "13394": "2026-12-06T07:41:57Z"
     },
     "cars": {
-     "Alpine A110 Cup": "2026-12-06T05:40:31Z"
+     "Alpine A110 Cup": "2026-12-06T07:41:57Z"
     },
     "classes": {
-     "Alpine A110 Cup": "2026-12-06T05:40:31Z"
+     "Alpine A110 Cup": "2026-12-06T07:41:57Z"
     }
    },
    "practiceMin": 5,
-   "servers": 3,
+   "servers": 2,
    "starts": [
     "2026-12-03T19:30:00Z",
     "2026-12-03T21:30:00Z",
@@ -8254,7 +8255,8 @@
     "2026-12-05T23:30:00Z",
     "2026-12-06T01:30:00Z",
     "2026-12-06T03:30:00Z",
-    "2026-12-06T05:30:00Z"
+    "2026-12-06T05:30:00Z",
+    "2026-12-06T07:30:00Z"
    ],
    "title": "Alpine A110 Cup",
    "track": "WeatherTech Raceway Laguna Seca - Modern - Grand Prix",
@@ -8263,46 +8265,46 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-06T07:26:51Z",
+   "checked": "2026-12-06T07:41:57Z",
    "found": 6,
-   "lastOk": "2026-12-06T07:26:51Z",
+   "lastOk": "2026-12-06T07:41:57Z",
    "ok": true
   },
   "ams2": {
-   "checked": "2026-12-06T06:41:14Z",
+   "checked": "2026-12-06T07:41:57Z",
    "found": 6,
-   "lastOk": "2026-12-06T06:41:14Z",
+   "lastOk": "2026-12-06T07:41:57Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-06T07:11:41Z",
+   "checked": "2026-12-06T07:41:57Z",
    "found": 38,
-   "lastOk": "2026-12-06T07:11:41Z",
+   "lastOk": "2026-12-06T07:41:57Z",
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-06T07:26:51Z",
+   "checked": "2026-12-06T07:41:57Z",
    "found": 9,
-   "lastOk": "2026-12-06T07:26:51Z",
+   "lastOk": "2026-12-06T07:41:57Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-06T07:31:54Z",
-   "feedUpdated": "2026-12-06T05:59:20Z",
+   "checked": "2026-12-06T07:41:57Z",
+   "feedUpdated": "2026-12-06T06:59:22Z",
    "found": 7,
-   "lastOk": "2026-12-06T07:31:54Z",
+   "lastOk": "2026-12-06T07:41:57Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-06T07:11:41Z",
+    "checked": "2026-12-06T07:41:57Z",
     "found": 1,
     "leadSec": {
-     "Silverstone Circuit - Modern - Grand Prix": 256
+     "WeatherTech Raceway Laguna Seca - Modern - Grand Prix": 256
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-06T07:31:54Z",
+ "updated": "2026-12-06T07:41:57Z",
  "version": 1
 }
