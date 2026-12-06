@@ -5806,7 +5806,7 @@
    "game": "acevo",
    "id": "acevo-flat-six-series-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-06T21:50:41Z",
+   "lastSeen": "2026-12-06T22:05:48Z",
    "starts": [
     "2026-12-03T22:30:00Z",
     "2026-12-03T23:10:00Z",
@@ -5900,7 +5900,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-watkins-glen-international-gp",
    "kind": "Championship",
-   "lastSeen": "2026-12-06T21:50:41Z",
+   "lastSeen": "2026-12-06T22:05:48Z",
    "starts": [
     "2026-12-03T22:10:00Z",
     "2026-12-03T22:50:00Z",
@@ -6003,7 +6003,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-kyalami-gp",
    "kind": "Championship",
-   "lastSeen": "2026-12-06T21:50:41Z",
+   "lastSeen": "2026-12-06T22:05:48Z",
    "starts": [
     "2026-12-03T22:15:00Z",
     "2026-12-03T22:45:00Z",
@@ -6106,7 +6106,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-06T21:50:41Z",
+   "lastSeen": "2026-12-06T22:05:48Z",
    "starts": [
     "2026-12-03T22:30:00Z",
     "2026-12-03T23:30:00Z",
@@ -6183,7 +6183,7 @@
    "game": "acevo",
    "id": "acevo-v6-cup-monza-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-06T21:50:41Z",
+   "lastSeen": "2026-12-06T22:05:48Z",
    "starts": [
     "2026-12-03T22:30:00Z",
     "2026-12-03T23:00:00Z",
@@ -6256,7 +6256,8 @@
     "2026-12-06T21:00:00Z",
     "2026-12-06T21:30:00Z",
     "2026-12-06T22:00:00Z",
-    "2026-12-06T22:30:00Z"
+    "2026-12-06T22:30:00Z",
+    "2026-12-06T23:00:00Z"
    ],
    "title": "V6 Cup",
    "track": "Monza - GP",
@@ -8281,9 +8282,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-06T21:50:41Z",
+   "checked": "2026-12-06T22:05:48Z",
    "found": 5,
-   "lastOk": "2026-12-06T21:50:41Z",
+   "lastOk": "2026-12-06T22:05:48Z",
    "ok": true
   },
   "ams2": {
@@ -8305,10 +8306,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-06T22:00:45Z",
+   "checked": "2026-12-06T22:05:48Z",
    "feedUpdated": "2026-12-06T20:59:49Z",
    "found": 7,
-   "lastOk": "2026-12-06T22:00:45Z",
+   "lastOk": "2026-12-06T22:05:48Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-06T21:40:25Z",
@@ -8324,6 +8325,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-06T22:00:45Z",
+ "updated": "2026-12-06T22:05:48Z",
  "version": 1
 }
