@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-12-06T22:41:09Z",
-  "lastOk": "2026-12-06T22:41:09Z",
+  "fetched": "2026-12-06T23:41:52Z",
+  "lastOk": "2026-12-06T23:41:52Z",
   "rows": [
    {
     "classes": [
@@ -224,8 +224,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-06T23:11:35Z",
-  "lastOk": "2026-12-06T23:11:35Z",
+  "fetched": "2026-12-06T23:41:52Z",
+  "lastOk": "2026-12-06T23:41:52Z",
   "rows": [
    {
     "cars": [
@@ -1983,10 +1983,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-06T23:40:00Z",
      "2026-12-07T01:40:00Z",
      "2026-12-07T03:40:00Z",
-     "2026-12-07T05:40:00Z"
+     "2026-12-07T05:40:00Z",
+     "2026-12-07T07:40:00Z"
     ],
     "title": "TCR Cup",
     "track": "Sepang",
@@ -2043,10 +2043,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-06T23:40:00Z",
      "2026-12-07T01:40:00Z",
      "2026-12-07T03:40:00Z",
-     "2026-12-07T05:40:00Z"
+     "2026-12-07T05:40:00Z",
+     "2026-12-07T07:40:00Z"
     ],
     "title": "Daytona Prototypes",
     "track": "Spa Francorchamps (Rolling)",
@@ -2211,8 +2211,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-12-06T21:59:50Z",
-  "fetched": "2026-12-06T22:41:09Z",
+  "feedUpdated": "2026-12-06T22:59:52Z",
+  "fetched": "2026-12-06T23:41:52Z",
   "series": [
    {
     "anchors": [
@@ -5711,7 +5711,7 @@
   "Circuit Zandvoort - Modern - Grand Prix": {
    "practiceMin": 5,
    "sec": 256,
-   "seen": "2026-12-06T15:04:51Z"
+   "seen": "2026-12-06T23:41:52Z"
   },
   "Circuit Zolder - Grand Prix": {
    "practiceMin": 5,
@@ -5776,7 +5776,7 @@
   "WeatherTech Raceway Laguna Seca - Modern - Grand Prix": {
    "practiceMin": 5,
    "sec": 256,
-   "seen": "2026-12-06T21:40:25Z"
+   "seen": "2026-12-06T23:41:52Z"
   }
  },
  "series": {
@@ -7250,17 +7250,17 @@
    "firstSeen": "2026-11-17T03:58:39Z",
    "game": "rr",
    "id": "rr-circuit-zandvoort-modern-grand-prix",
-   "lastSeen": "2026-12-06T15:04:51Z",
+   "lastSeen": "2026-12-06T23:41:52Z",
    "leadSec": 256,
    "pool": {
     "carIds": {
-     "7183": "2026-12-06T15:04:51Z"
+     "7183": "2026-12-06T23:41:52Z"
     },
     "cars": {
-     "AMG-Mercedes C-Klasse DTM": "2026-12-06T15:04:51Z"
+     "AMG-Mercedes C-Klasse DTM": "2026-12-06T23:41:52Z"
     },
     "classes": {
-     "C-Klasse DTM 2005": "2026-12-06T15:04:51Z"
+     "C-Klasse DTM 2005": "2026-12-06T23:41:52Z"
     }
    },
    "practiceMin": 5,
@@ -7287,7 +7287,8 @@
     "2026-12-06T06:45:00Z",
     "2026-12-06T11:45:00Z",
     "2026-12-06T13:45:00Z",
-    "2026-12-06T14:45:00Z"
+    "2026-12-06T14:45:00Z",
+    "2026-12-06T23:45:00Z"
    ],
    "title": "C-Klasse DTM 2005",
    "track": "Circuit Zandvoort - Modern - Grand Prix",
@@ -8248,21 +8249,21 @@
    "firstSeen": "2026-11-27T22:01:41Z",
    "game": "rr",
    "id": "rr-weathertech-raceway-laguna-seca-modern-grand-prix",
-   "lastSeen": "2026-12-06T21:40:25Z",
+   "lastSeen": "2026-12-06T23:41:52Z",
    "leadSec": 256,
    "pool": {
     "carIds": {
-     "13394": "2026-12-06T21:40:25Z"
+     "13394": "2026-12-06T23:41:52Z"
     },
     "cars": {
-     "Alpine A110 Cup": "2026-12-06T21:40:25Z"
+     "Alpine A110 Cup": "2026-12-06T23:41:52Z"
     },
     "classes": {
-     "Alpine A110 Cup": "2026-12-06T21:40:25Z"
+     "Alpine A110 Cup": "2026-12-06T23:41:52Z"
     }
    },
    "practiceMin": 5,
-   "servers": 6,
+   "servers": 5,
    "starts": [
     "2026-12-04T11:30:00Z",
     "2026-12-04T13:30:00Z",
@@ -8285,7 +8286,8 @@
     "2026-12-06T13:30:00Z",
     "2026-12-06T15:30:00Z",
     "2026-12-06T17:30:00Z",
-    "2026-12-06T21:30:00Z"
+    "2026-12-06T21:30:00Z",
+    "2026-12-06T23:30:00Z"
    ],
    "title": "Alpine A110 Cup",
    "track": "WeatherTech Raceway Laguna Seca - Modern - Grand Prix",
@@ -8300,15 +8302,15 @@
    "ok": true
   },
   "ams2": {
-   "checked": "2026-12-06T22:41:09Z",
+   "checked": "2026-12-06T23:41:52Z",
    "found": 6,
-   "lastOk": "2026-12-06T22:41:09Z",
+   "lastOk": "2026-12-06T23:41:52Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-06T23:11:35Z",
+   "checked": "2026-12-06T23:41:52Z",
    "found": 38,
-   "lastOk": "2026-12-06T23:11:35Z",
+   "lastOk": "2026-12-06T23:41:52Z",
    "ok": true
   },
   "lmu": {
@@ -8318,23 +8320,23 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-06T23:36:50Z",
-   "feedUpdated": "2026-12-06T21:59:50Z",
+   "checked": "2026-12-06T23:41:52Z",
+   "feedUpdated": "2026-12-06T22:59:52Z",
    "found": 7,
-   "lastOk": "2026-12-06T23:36:50Z",
+   "lastOk": "2026-12-06T23:41:52Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-06T23:11:35Z",
+    "checked": "2026-12-06T23:41:52Z",
     "found": 2,
     "leadSec": {
-     "Silverstone Circuit - 2001 - National": 256,
-     "Silverstone Circuit - Modern - Grand Prix": 256
+     "Circuit Zandvoort - Modern - Grand Prix": 256,
+     "WeatherTech Raceway Laguna Seca - Modern - Grand Prix": 256
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-06T23:36:50Z",
+ "updated": "2026-12-06T23:41:52Z",
  "version": 1
 }
