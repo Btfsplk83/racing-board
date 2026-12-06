@@ -5791,7 +5791,7 @@
    "game": "acevo",
    "id": "acevo-fanatec-eifel-trophy-nurburgring-24h",
    "kind": "Championship",
-   "lastSeen": "2026-12-06T00:08:43Z",
+   "lastSeen": "2026-12-06T00:23:54Z",
    "starts": [
     "2026-12-05T14:00:00Z",
     "2026-12-05T19:00:00Z",
@@ -5813,7 +5813,7 @@
    "game": "acevo",
    "id": "acevo-flat-six-series-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-06T00:08:43Z",
+   "lastSeen": "2026-12-06T00:23:54Z",
    "starts": [
     "2026-12-03T19:50:00Z",
     "2026-12-03T20:30:00Z",
@@ -5896,9 +5896,8 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-watkins-glen-international-gp",
    "kind": "Championship",
-   "lastSeen": "2026-12-06T00:08:43Z",
+   "lastSeen": "2026-12-06T00:23:54Z",
    "starts": [
-    "2026-12-03T00:10:00Z",
     "2026-12-03T20:10:00Z",
     "2026-12-03T20:50:00Z",
     "2026-12-03T21:30:00Z",
@@ -5949,7 +5948,8 @@
     "2026-12-05T22:50:00Z",
     "2026-12-05T23:30:00Z",
     "2026-12-06T00:10:00Z",
-    "2026-12-06T00:50:00Z"
+    "2026-12-06T00:50:00Z",
+    "2026-12-06T01:30:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Watkins Glen International - GP",
@@ -5983,7 +5983,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-kyalami-gp",
    "kind": "Championship",
-   "lastSeen": "2026-12-06T00:08:43Z",
+   "lastSeen": "2026-12-06T00:23:54Z",
    "starts": [
     "2026-12-03T19:45:00Z",
     "2026-12-03T20:15:00Z",
@@ -6073,7 +6073,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-06T00:08:43Z",
+   "lastSeen": "2026-12-06T00:23:54Z",
    "starts": [
     "2026-12-03T00:30:00Z",
     "2026-12-03T20:30:00Z",
@@ -6134,7 +6134,7 @@
    "game": "acevo",
    "id": "acevo-v6-cup-monza-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-06T00:08:43Z",
+   "lastSeen": "2026-12-06T00:23:54Z",
    "starts": [
     "2026-12-03T20:00:00Z",
     "2026-12-03T20:30:00Z",
@@ -8013,9 +8013,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-06T00:08:43Z",
+   "checked": "2026-12-06T00:23:54Z",
    "found": 6,
-   "lastOk": "2026-12-06T00:08:43Z",
+   "lastOk": "2026-12-06T00:23:54Z",
    "ok": true
   },
   "ams2": {
@@ -8031,16 +8031,16 @@
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-06T00:18:52Z",
+   "checked": "2026-12-06T00:23:54Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-05T23:53:37Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-06T00:18:52Z",
+   "checked": "2026-12-06T00:23:54Z",
    "feedUpdated": "2026-12-05T22:59:07Z",
    "found": 7,
-   "lastOk": "2026-12-06T00:18:52Z",
+   "lastOk": "2026-12-06T00:23:54Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-06T00:08:43Z",
@@ -8056,6 +8056,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-06T00:18:52Z",
+ "updated": "2026-12-06T00:23:54Z",
  "version": 1
 }
