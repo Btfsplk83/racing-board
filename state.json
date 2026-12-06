@@ -5791,7 +5791,7 @@
    "game": "acevo",
    "id": "acevo-fanatec-eifel-trophy-nurburgring-24h",
    "kind": "Championship",
-   "lastSeen": "2026-12-06T01:09:24Z",
+   "lastSeen": "2026-12-06T01:24:33Z",
    "starts": [
     "2026-12-05T14:00:00Z",
     "2026-12-05T19:00:00Z",
@@ -5813,7 +5813,7 @@
    "game": "acevo",
    "id": "acevo-flat-six-series-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-06T01:09:24Z",
+   "lastSeen": "2026-12-06T01:24:33Z",
    "starts": [
     "2026-12-03T19:50:00Z",
     "2026-12-03T20:30:00Z",
@@ -5897,7 +5897,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-watkins-glen-international-gp",
    "kind": "Championship",
-   "lastSeen": "2026-12-06T01:09:24Z",
+   "lastSeen": "2026-12-06T01:24:33Z",
    "starts": [
     "2026-12-03T20:10:00Z",
     "2026-12-03T20:50:00Z",
@@ -5985,7 +5985,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-kyalami-gp",
    "kind": "Championship",
-   "lastSeen": "2026-12-06T01:09:24Z",
+   "lastSeen": "2026-12-06T01:24:33Z",
    "starts": [
     "2026-12-03T19:45:00Z",
     "2026-12-03T20:15:00Z",
@@ -6075,7 +6075,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-06T01:09:24Z",
+   "lastSeen": "2026-12-06T01:24:33Z",
    "starts": [
     "2026-12-03T20:30:00Z",
     "2026-12-03T21:30:00Z",
@@ -6136,7 +6136,7 @@
    "game": "acevo",
    "id": "acevo-v6-cup-monza-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-06T01:09:24Z",
+   "lastSeen": "2026-12-06T01:24:33Z",
    "starts": [
     "2026-12-03T20:00:00Z",
     "2026-12-03T20:30:00Z",
@@ -8227,9 +8227,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-06T01:09:24Z",
+   "checked": "2026-12-06T01:24:33Z",
    "found": 6,
-   "lastOk": "2026-12-06T01:09:24Z",
+   "lastOk": "2026-12-06T01:24:33Z",
    "ok": true
   },
   "ams2": {
@@ -8251,10 +8251,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-06T01:19:31Z",
+   "checked": "2026-12-06T01:29:34Z",
    "feedUpdated": "2026-12-05T23:59:08Z",
    "found": 7,
-   "lastOk": "2026-12-06T01:19:31Z",
+   "lastOk": "2026-12-06T01:29:34Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-06T01:09:24Z",
@@ -8271,6 +8271,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-06T01:19:31Z",
+ "updated": "2026-12-06T01:29:34Z",
  "version": 1
 }
