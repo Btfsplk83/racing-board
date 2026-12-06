@@ -5813,7 +5813,7 @@
    "game": "acevo",
    "id": "acevo-flat-six-series-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-06T22:36:07Z",
+   "lastSeen": "2026-12-06T22:51:26Z",
    "starts": [
     "2026-12-03T23:10:00Z",
     "2026-12-03T23:50:00Z",
@@ -5907,9 +5907,8 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-watkins-glen-international-gp",
    "kind": "Championship",
-   "lastSeen": "2026-12-06T22:36:07Z",
+   "lastSeen": "2026-12-06T22:51:26Z",
    "starts": [
-    "2026-12-03T22:50:00Z",
     "2026-12-03T23:30:00Z",
     "2026-12-04T00:10:00Z",
     "2026-12-04T00:50:00Z",
@@ -5976,7 +5975,8 @@
     "2026-12-06T21:30:00Z",
     "2026-12-06T22:10:00Z",
     "2026-12-06T22:50:00Z",
-    "2026-12-06T23:30:00Z"
+    "2026-12-06T23:30:00Z",
+    "2026-12-07T00:10:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Watkins Glen International - GP",
@@ -6010,7 +6010,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-kyalami-gp",
    "kind": "Championship",
-   "lastSeen": "2026-12-06T22:36:07Z",
+   "lastSeen": "2026-12-06T22:51:26Z",
    "starts": [
     "2026-12-03T23:15:00Z",
     "2026-12-03T23:45:00Z",
@@ -6078,7 +6078,8 @@
     "2026-12-06T21:45:00Z",
     "2026-12-06T22:15:00Z",
     "2026-12-06T22:45:00Z",
-    "2026-12-06T23:15:00Z"
+    "2026-12-06T23:15:00Z",
+    "2026-12-06T23:45:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Kyalami - GP",
@@ -6112,7 +6113,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-06T22:36:07Z",
+   "lastSeen": "2026-12-06T22:51:26Z",
    "starts": [
     "2026-12-03T23:30:00Z",
     "2026-12-04T00:30:00Z",
@@ -6189,7 +6190,7 @@
    "game": "acevo",
    "id": "acevo-v6-cup-monza-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-06T22:36:07Z",
+   "lastSeen": "2026-12-06T22:51:26Z",
    "starts": [
     "2026-12-03T23:00:00Z",
     "2026-12-03T23:30:00Z",
@@ -6847,7 +6848,6 @@
    "id": "lmu-intermediate-elms-sprint-trophy-imola",
    "lastSeen": "2026-12-06T22:46:23Z",
    "starts": [
-    "2026-12-03T22:50:00Z",
     "2026-12-03T23:50:00Z",
     "2026-12-04T00:50:00Z",
     "2026-12-04T01:50:00Z",
@@ -8301,9 +8301,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-06T22:36:07Z",
+   "checked": "2026-12-06T22:51:26Z",
    "found": 5,
-   "lastOk": "2026-12-06T22:36:07Z",
+   "lastOk": "2026-12-06T22:51:26Z",
    "ok": true
   },
   "ams2": {
@@ -8325,10 +8325,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-06T22:46:23Z",
+   "checked": "2026-12-06T22:51:26Z",
    "feedUpdated": "2026-12-06T21:59:50Z",
    "found": 7,
-   "lastOk": "2026-12-06T22:46:23Z",
+   "lastOk": "2026-12-06T22:51:26Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-06T22:41:09Z",
@@ -8341,6 +8341,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-06T22:46:23Z",
+ "updated": "2026-12-06T22:51:26Z",
  "version": 1
 }
