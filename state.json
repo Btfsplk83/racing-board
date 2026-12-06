@@ -6011,7 +6011,6 @@
    "kind": "Championship",
    "lastSeen": "2026-12-06T23:06:33Z",
    "starts": [
-    "2026-12-03T23:15:00Z",
     "2026-12-03T23:45:00Z",
     "2026-12-04T10:15:00Z",
     "2026-12-04T10:45:00Z",
@@ -6302,7 +6301,7 @@
    "firstSeen": "2026-12-01T21:18:42Z",
    "game": "lmu",
    "id": "lmu-advanced-elms-super-60-fuji-wec-2023",
-   "lastSeen": "2026-12-06T23:01:30Z",
+   "lastSeen": "2026-12-06T23:16:40Z",
    "starts": [
     "2026-12-03T23:55:00Z",
     "2026-12-04T01:25:00Z",
@@ -6363,7 +6362,7 @@
    "firstSeen": "2026-12-01T21:18:42Z",
    "game": "lmu",
    "id": "lmu-advanced-one-stint-sprint-interlagos-2024",
-   "lastSeen": "2026-12-06T23:01:30Z",
+   "lastSeen": "2026-12-06T23:16:40Z",
    "starts": [
     "2026-12-03T23:25:00Z",
     "2026-12-04T00:55:00Z",
@@ -6503,7 +6502,7 @@
    "firstSeen": "2026-12-01T21:18:42Z",
    "game": "lmu",
    "id": "lmu-beginner-lmgt3-fixed-fuji-wec-2023",
-   "lastSeen": "2026-12-06T23:01:30Z",
+   "lastSeen": "2026-12-06T23:16:40Z",
    "starts": [
     "2026-12-03T23:45:00Z",
     "2026-12-04T01:15:00Z",
@@ -6620,7 +6619,7 @@
    "firstSeen": "2026-12-01T21:18:42Z",
    "game": "lmu",
    "id": "lmu-beginner-lmp3-fixed-sebring",
-   "lastSeen": "2026-12-06T23:01:30Z",
+   "lastSeen": "2026-12-06T23:16:40Z",
    "starts": [
     "2026-12-03T23:30:00Z",
     "2026-12-04T01:00:00Z",
@@ -6739,7 +6738,6 @@
    "id": "lmu-beginner-logitech-mclaren-g-challenge-winter-q4-portimao-wec-2023",
    "lastSeen": "2026-12-06T23:01:30Z",
    "starts": [
-    "2026-12-03T23:15:00Z",
     "2026-12-04T00:45:00Z",
     "2026-12-04T01:30:00Z",
     "2026-12-04T02:15:00Z",
@@ -6843,7 +6841,7 @@
    "firstSeen": "2026-12-01T21:18:42Z",
    "game": "lmu",
    "id": "lmu-intermediate-elms-sprint-trophy-imola",
-   "lastSeen": "2026-12-06T23:01:30Z",
+   "lastSeen": "2026-12-06T23:16:40Z",
    "starts": [
     "2026-12-03T23:50:00Z",
     "2026-12-04T00:50:00Z",
@@ -7042,7 +7040,7 @@
    "firstSeen": "2026-12-01T21:18:42Z",
    "game": "lmu",
    "id": "lmu-intermediate-prototype-classic-road-atlanta-2026",
-   "lastSeen": "2026-12-06T23:01:30Z",
+   "lastSeen": "2026-12-06T23:16:40Z",
    "starts": [
     "2026-12-03T23:30:00Z",
     "2026-12-04T01:30:00Z",
@@ -8316,16 +8314,16 @@
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-06T23:01:30Z",
-   "found": 8,
-   "lastOk": "2026-12-06T23:01:30Z",
+   "checked": "2026-12-06T23:16:40Z",
+   "found": 6,
+   "lastOk": "2026-12-06T23:16:40Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-06T23:11:35Z",
+   "checked": "2026-12-06T23:16:40Z",
    "feedUpdated": "2026-12-06T21:59:50Z",
    "found": 7,
-   "lastOk": "2026-12-06T23:11:35Z",
+   "lastOk": "2026-12-06T23:16:40Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-06T23:11:35Z",
@@ -8339,6 +8337,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-06T23:11:35Z",
+ "updated": "2026-12-06T23:16:40Z",
  "version": 1
 }
