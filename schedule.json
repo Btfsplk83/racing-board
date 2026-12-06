@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-05T23:58:40Z",
+ "updated": "2026-12-06T00:03:42Z",
  "sources": {
   "acevo": {
    "checked": "2026-12-05T23:53:37Z",
@@ -31,8 +31,8 @@
    "via": "feed",
    "found": 7,
    "feedUpdated": "2026-12-05T22:59:07Z",
-   "checked": "2026-12-05T23:58:40Z",
-   "lastOk": "2026-12-05T23:58:40Z",
+   "checked": "2026-12-06T00:03:42Z",
+   "lastOk": "2026-12-06T00:03:42Z",
    "serverCheck": {
     "checked": "2026-12-05T23:38:21Z",
     "found": 1,
@@ -623,7 +623,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-daily-dash-ac",
    "week": 8,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Mont-Tremblant",
@@ -686,7 +686,7 @@
    "url": "https://lowfuelmotorsport.com/series/ac-dp-s24",
    "week": 8,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Misano LFM Rolling Start",
@@ -778,7 +778,7 @@
    "url": "https://lowfuelmotorsport.com/series/ac-green-hell-s24",
    "week": 9,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Nordschleife 24h LFM",
@@ -843,7 +843,7 @@
    "url": "https://lowfuelmotorsport.com/series/ac-mazda-cup-s24",
    "week": 8,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Sachsenring LFM",
@@ -902,7 +902,7 @@
    "url": "https://lowfuelmotorsport.com/series/ac-f4-s24",
    "week": 8,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Yas Marina (Standing)",
@@ -953,7 +953,7 @@
    "url": "https://lowfuelmotorsport.com/series/ac-pcup-s24",
    "week": 9,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Sepang",
@@ -1036,7 +1036,7 @@
    "url": "https://lowfuelmotorsport.com/series/ac-scs-s24",
    "week": 8,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Misano LFM Rolling Start",
@@ -1096,7 +1096,7 @@
    "url": "https://lowfuelmotorsport.com/series/ac-st-s24",
    "week": 9,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Bathurst",
@@ -1149,7 +1149,7 @@
    "url": "https://lowfuelmotorsport.com/series/ac-gt4supra-s24",
    "week": 8,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Estoril LFM",
@@ -1221,7 +1221,7 @@
    "url": "https://lowfuelmotorsport.com/series/ac-tcr-s24",
    "week": 8,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Adelaide Street Circuit LFM",
@@ -1273,7 +1273,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-trabant-cup",
    "week": 9,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Okayama GP",
@@ -1413,7 +1413,7 @@
    "url": "https://lowfuelmotorsport.com/series/acevo-gt3-sprint-s24",
    "week": 8,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z"
+   "lastSeen": "2026-12-06T00:03:42Z"
   },
   {
    "cars": [
@@ -1446,7 +1446,7 @@
    "url": "https://lowfuelmotorsport.com/series/acevo-gt4tcx-sprint-s24",
    "week": 8,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z"
+   "lastSeen": "2026-12-06T00:03:42Z"
   },
   {
    "cars": [
@@ -1483,7 +1483,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-acevo-nos",
    "week": 9,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z"
+   "lastSeen": "2026-12-06T00:03:42Z"
   },
   {
    "cars": [
@@ -1512,7 +1512,7 @@
    "url": "https://lowfuelmotorsport.com/series/acevo-Pcup-sprint-s24",
    "week": 9,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z"
+   "lastSeen": "2026-12-06T00:03:42Z"
   },
   {
    "game": "acevo",
@@ -1584,7 +1584,7 @@
    "url": "https://lowfuelmotorsport.com/series/acevo-toss-s24",
    "week": 9,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z"
+   "lastSeen": "2026-12-06T00:03:42Z"
   },
   {
    "game": "acevo",
@@ -1673,7 +1673,7 @@
    "track": "Circuit des 24 Heures du Mans",
    "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Circuit des 24 Heures du Mans",
@@ -1709,7 +1709,7 @@
    "track": "Montreal",
    "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Montreal",
@@ -1743,7 +1743,7 @@
    "track": "Spa-Francorchamps 2022",
    "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Spa-Francorchamps 2022",
@@ -1781,7 +1781,7 @@
    "track": "Silverstone Historic 1991",
    "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Silverstone Historic 1991",
@@ -1828,7 +1828,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-daily-tin-top",
    "week": 8,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Jerez Moto",
@@ -1869,7 +1869,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-ams2-formulav10gen2",
    "week": 9,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Monza Historic 2005",
@@ -1911,7 +1911,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-ams2-formulav10gen2-sprint",
    "week": 9,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Monza Historic 2005",
@@ -1953,7 +1953,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-ams2-f-trainer",
    "week": 8,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Jacarepagu\u00e1 Historic 2012 Short",
@@ -1997,7 +1997,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-ams2-gt1-endu",
    "week": 9,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Donington GP",
@@ -2044,7 +2044,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-ams2-gt1-sprint",
    "week": 9,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Donington GP",
@@ -2091,7 +2091,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-gt3-endu-ams2",
    "week": 9,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Spa-Francorchamps 2022",
@@ -2148,7 +2148,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-gt3-sprint-ams2",
    "week": 9,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Spa-Francorchamps 2022",
@@ -2205,7 +2205,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-gt3-lmp2-endu-ams2",
    "week": 8,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Watkins Glen GP (Inner Loop)",
@@ -2264,7 +2264,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-gt3-lmp2-sprint-ams2",
    "week": 9,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Spa-Francorchamps 2022",
@@ -2329,7 +2329,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-ams2nordschleife",
    "week": 5,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Nordschleife 24 Hour 2025",
@@ -2378,7 +2378,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-ams-brazil",
    "week": 5,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Velo Citt\u00e0",
@@ -2412,7 +2412,7 @@
    "track": "Kyalami Historic 1976",
    "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Kyalami Historic 1976",
@@ -2447,7 +2447,7 @@
    "until": "2026-12-18T13:30:00Z",
    "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "access": {
     "track": {
      "name": "Kyalami Historic 1976",
@@ -2721,7 +2721,6 @@
    },
    "intervalMin": 45,
    "starts": [
-    "2026-12-05T12:00:00Z",
     "2026-12-05T12:45:00Z",
     "2026-12-05T13:30:00Z",
     "2026-12-05T14:15:00Z",
@@ -2882,18 +2881,6 @@
    ],
    "intervalMin": 120,
    "starts": [
-    "2026-12-04T23:30:00Z",
-    "2026-12-05T01:30:00Z",
-    "2026-12-05T03:30:00Z",
-    "2026-12-05T05:30:00Z",
-    "2026-12-05T07:30:00Z",
-    "2026-12-05T09:30:00Z",
-    "2026-12-05T11:30:00Z",
-    "2026-12-05T13:30:00Z",
-    "2026-12-05T15:30:00Z",
-    "2026-12-05T17:30:00Z",
-    "2026-12-05T19:30:00Z",
-    "2026-12-05T21:30:00Z",
     "2026-12-05T23:30:00Z",
     "2026-12-06T01:30:00Z",
     "2026-12-06T03:30:00Z",
@@ -2906,10 +2893,13 @@
     "2026-12-06T17:30:00Z",
     "2026-12-06T19:30:00Z",
     "2026-12-06T21:30:00Z",
-    "2026-12-06T23:30:00Z"
+    "2026-12-06T23:30:00Z",
+    "2026-12-07T01:30:00Z",
+    "2026-12-07T03:30:00Z",
+    "2026-12-07T05:30:00Z"
    ],
    "until": "2026-12-07T07:00:00Z",
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "free": true,
    "access": {
     "track": {
@@ -2929,6 +2919,49 @@
   },
   {
    "game": "rr",
+   "id": "rr-sepang-international-circuit-grand-prix",
+   "title": "Alpine A110 Cup",
+   "track": "Sepang International Circuit - Grand Prix",
+   "durationMin": 15,
+   "practiceMin": 5,
+   "classes": [
+    "Alpine A110 Cup"
+   ],
+   "cars": [
+    "Alpine A110 Cup"
+   ],
+   "intervalMin": 120,
+   "starts": [
+    "2026-12-07T07:30:00Z",
+    "2026-12-07T09:30:00Z",
+    "2026-12-07T11:30:00Z",
+    "2026-12-07T13:30:00Z",
+    "2026-12-07T15:30:00Z",
+    "2026-12-07T17:30:00Z",
+    "2026-12-07T19:30:00Z",
+    "2026-12-07T21:30:00Z",
+    "2026-12-07T23:30:00Z"
+   ],
+   "until": "2026-12-14T07:00:00Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
+   "free": true,
+   "access": {
+    "track": {
+     "name": "Sepang International Circuit",
+     "free": true,
+     "packs": []
+    },
+    "cars": {
+     "free": true,
+     "packs": [],
+     "classes": [
+      "Alpine A110 Cup"
+     ]
+    }
+   }
+  },
+  {
+   "game": "rr",
    "id": "rr-circuit-zandvoort-modern-grand-prix",
    "title": "DTM All-Stars",
    "track": "Circuit Zandvoort - Modern - Grand Prix",
@@ -2942,30 +2975,6 @@
    ],
    "intervalMin": 60,
    "starts": [
-    "2026-12-04T22:45:00Z",
-    "2026-12-04T23:45:00Z",
-    "2026-12-05T00:45:00Z",
-    "2026-12-05T01:45:00Z",
-    "2026-12-05T02:45:00Z",
-    "2026-12-05T03:45:00Z",
-    "2026-12-05T04:45:00Z",
-    "2026-12-05T05:45:00Z",
-    "2026-12-05T06:45:00Z",
-    "2026-12-05T07:45:00Z",
-    "2026-12-05T08:45:00Z",
-    "2026-12-05T09:45:00Z",
-    "2026-12-05T10:45:00Z",
-    "2026-12-05T11:45:00Z",
-    "2026-12-05T12:45:00Z",
-    "2026-12-05T13:45:00Z",
-    "2026-12-05T14:45:00Z",
-    "2026-12-05T15:45:00Z",
-    "2026-12-05T16:45:00Z",
-    "2026-12-05T17:45:00Z",
-    "2026-12-05T18:45:00Z",
-    "2026-12-05T19:45:00Z",
-    "2026-12-05T20:45:00Z",
-    "2026-12-05T21:45:00Z",
     "2026-12-05T22:45:00Z",
     "2026-12-05T23:45:00Z",
     "2026-12-06T00:45:00Z",
@@ -2991,10 +3000,17 @@
     "2026-12-06T20:45:00Z",
     "2026-12-06T21:45:00Z",
     "2026-12-06T22:45:00Z",
-    "2026-12-06T23:45:00Z"
+    "2026-12-06T23:45:00Z",
+    "2026-12-07T00:45:00Z",
+    "2026-12-07T01:45:00Z",
+    "2026-12-07T02:45:00Z",
+    "2026-12-07T03:45:00Z",
+    "2026-12-07T04:45:00Z",
+    "2026-12-07T05:45:00Z",
+    "2026-12-07T06:45:00Z"
    ],
    "until": "2026-12-07T07:00:00Z",
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "free": false,
    "access": {
     "track": {
@@ -3012,6 +3028,79 @@
      ],
      "classes": [
       "C-Klasse DTM 2005"
+     ]
+    },
+    "unsure": true
+   }
+  },
+  {
+   "game": "rr",
+   "id": "rr-motorsport-arena-oschersleben-motorsport-arena-oschersleben-grand-prix",
+   "title": "DTM All-Stars",
+   "track": "Motorsport Arena Oschersleben - Motorsport Arena Oschersleben - Grand Prix",
+   "durationMin": 15,
+   "practiceMin": 5,
+   "classes": [
+    "DTM 2013",
+    "DTM 2014",
+    "DTM 2015",
+    "DTM 2016"
+   ],
+   "cars": [
+    "Audi RS 5 DTM",
+    "Audi RS 5 DTM 2014",
+    "Audi RS 5 DTM 2015",
+    "Audi RS 5 DTM 2016",
+    "BMW M3 DTM ",
+    "BMW M4 DTM",
+    "BMW M4 DTM 2015",
+    "BMW M4 DTM 2016",
+    "DTM Mercedes AMG C Coupe 14",
+    "DTM Mercedes AMG C-Coup\u00e9",
+    "Mercedes-AMG C 63 DTM 2016",
+    "Mercedes-AMG C63 DTM"
+   ],
+   "intervalMin": 60,
+   "starts": [
+    "2026-12-07T07:45:00Z",
+    "2026-12-07T08:45:00Z",
+    "2026-12-07T09:45:00Z",
+    "2026-12-07T10:45:00Z",
+    "2026-12-07T11:45:00Z",
+    "2026-12-07T12:45:00Z",
+    "2026-12-07T13:45:00Z",
+    "2026-12-07T14:45:00Z",
+    "2026-12-07T15:45:00Z",
+    "2026-12-07T16:45:00Z",
+    "2026-12-07T17:45:00Z",
+    "2026-12-07T18:45:00Z",
+    "2026-12-07T19:45:00Z",
+    "2026-12-07T20:45:00Z",
+    "2026-12-07T21:45:00Z",
+    "2026-12-07T22:45:00Z",
+    "2026-12-07T23:45:00Z"
+   ],
+   "until": "2026-12-14T07:00:00Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
+   "free": false,
+   "access": {
+    "track": {
+     "name": "Motorsport Arena Oschersleben - Motorsport Arena Oschersleben",
+     "free": false,
+     "packs": [
+      "online-racing-pack-s1-2026"
+     ]
+    },
+    "cars": {
+     "free": false,
+     "packs": [
+      "online-racing-pack-s1-2026"
+     ],
+     "classes": [
+      "DTM 2013",
+      "DTM 2014",
+      "DTM 2015",
+      "DTM 2016"
      ]
     },
     "unsure": true
@@ -3062,7 +3151,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-r3e-nos-sprint",
    "week": 9,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z"
+   "lastSeen": "2026-12-06T00:03:42Z"
   },
   {
    "cars": [
@@ -3107,7 +3196,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-r3e-nos-sprint-plus",
    "week": 9,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z"
+   "lastSeen": "2026-12-06T00:03:42Z"
   },
   {
    "cars": [
@@ -3154,7 +3243,7 @@
    "url": "https://lowfuelmotorsport.com/series/r3e-endurance-cup",
    "week": 4,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z"
+   "lastSeen": "2026-12-06T00:03:42Z"
   },
   {
    "cars": [
@@ -3200,7 +3289,7 @@
    "url": "https://lowfuelmotorsport.com/series/r3e-gt3-sprint-s24",
    "week": 9,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z"
+   "lastSeen": "2026-12-06T00:03:42Z"
   },
   {
    "game": "rr",
@@ -3262,30 +3351,6 @@
    ],
    "intervalMin": 60,
    "starts": [
-    "2026-12-04T22:00:00Z",
-    "2026-12-04T23:00:00Z",
-    "2026-12-05T00:00:00Z",
-    "2026-12-05T01:00:00Z",
-    "2026-12-05T02:00:00Z",
-    "2026-12-05T03:00:00Z",
-    "2026-12-05T04:00:00Z",
-    "2026-12-05T05:00:00Z",
-    "2026-12-05T06:00:00Z",
-    "2026-12-05T07:00:00Z",
-    "2026-12-05T08:00:00Z",
-    "2026-12-05T09:00:00Z",
-    "2026-12-05T10:00:00Z",
-    "2026-12-05T11:00:00Z",
-    "2026-12-05T12:00:00Z",
-    "2026-12-05T13:00:00Z",
-    "2026-12-05T14:00:00Z",
-    "2026-12-05T15:00:00Z",
-    "2026-12-05T16:00:00Z",
-    "2026-12-05T17:00:00Z",
-    "2026-12-05T18:00:00Z",
-    "2026-12-05T19:00:00Z",
-    "2026-12-05T20:00:00Z",
-    "2026-12-05T21:00:00Z",
     "2026-12-05T22:00:00Z",
     "2026-12-05T23:00:00Z",
     "2026-12-06T00:00:00Z",
@@ -3311,10 +3376,17 @@
     "2026-12-06T20:00:00Z",
     "2026-12-06T21:00:00Z",
     "2026-12-06T22:00:00Z",
-    "2026-12-06T23:00:00Z"
+    "2026-12-06T23:00:00Z",
+    "2026-12-07T00:00:00Z",
+    "2026-12-07T01:00:00Z",
+    "2026-12-07T02:00:00Z",
+    "2026-12-07T03:00:00Z",
+    "2026-12-07T04:00:00Z",
+    "2026-12-07T05:00:00Z",
+    "2026-12-07T06:00:00Z"
    ],
    "until": "2026-12-07T07:00:00Z",
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "free": false,
    "access": {
     "track": {
@@ -3338,6 +3410,110 @@
      ]
     },
     "unsure": true
+   }
+  },
+  {
+   "game": "rr",
+   "id": "rr-road-america-grand-prix-gt3-sprint-series",
+   "title": "GT3 Sprint Series",
+   "track": "Road America - Grand Prix",
+   "durationMin": 15,
+   "practiceMin": 5,
+   "classes": [
+    "DTM 2024",
+    "DTM 2025",
+    "DTM 2026",
+    "GTR 3"
+   ],
+   "cars": [
+    "Aston Martin Vantage AMR GT3 EVO DTM",
+    "Audi R8 LMS",
+    "Audi R8 LMS GT3 EVO",
+    "Audi R8 LMS GT3 EVO II",
+    "Audi R8 LMS GT3 EVO II DTM",
+    "Audi R8 LMS Ultra",
+    "BMW Alpina B6 GT3",
+    "BMW M4 GT3",
+    "BMW M4 GT3 DTM",
+    "BMW M4 GT3 EVO DTM",
+    "BMW M6 GT3",
+    "BMW Z4 GT3",
+    "Bentley Continental GT3",
+    "Bentley Continental GT3 EVO",
+    "Callaway Corvette C7 GT3-R",
+    "Chevrolet Camaro GT3",
+    "Chevrolet Corvette Z06.R GT3",
+    "Ferrari 296 GT3",
+    "Ferrari 296 GT3 DTM",
+    "Ferrari 488 GT3 EVO 2020",
+    "Ford GT GT3",
+    "Ford Mustang GT3",
+    "Ford Mustang GT3 EVO DTM",
+    "Lamborghini Hurac\u00e1n GT3 EVO II",
+    "Lamborghini Hurac\u00e1n GT3 EVO II DTM",
+    "Lamborghini Temerario GT3 DTM",
+    "McLaren 650S GT3",
+    "McLaren 720S GT3",
+    "McLaren 720S GT3 EVO DTM",
+    "McLaren MP4-12C GT3",
+    "Mercedes AMG GT3",
+    "Mercedes-AMG GT3 2020",
+    "Mercedes-AMG GT3 2020 DTM",
+    "Mercedes-Benz SLS AMG GT3",
+    "Nissan GT-R GT3",
+    "P4-5 Competizione GT3",
+    "Porsche 911 GT3 R",
+    "Porsche 911 GT3 R (2019)",
+    "Porsche 911 GT3 R (992)",
+    "Porsche 911 GT3 R (992) DTM",
+    "Porsche 911 GT3 R (992.2)",
+    "Porsche 911 GT3 R (992.2) DTM",
+    "RUF RT12R GTR3"
+   ],
+   "intervalMin": 60,
+   "starts": [
+    "2026-12-07T07:00:00Z",
+    "2026-12-07T08:00:00Z",
+    "2026-12-07T09:00:00Z",
+    "2026-12-07T10:00:00Z",
+    "2026-12-07T11:00:00Z",
+    "2026-12-07T12:00:00Z",
+    "2026-12-07T13:00:00Z",
+    "2026-12-07T14:00:00Z",
+    "2026-12-07T15:00:00Z",
+    "2026-12-07T16:00:00Z",
+    "2026-12-07T17:00:00Z",
+    "2026-12-07T18:00:00Z",
+    "2026-12-07T19:00:00Z",
+    "2026-12-07T20:00:00Z",
+    "2026-12-07T21:00:00Z",
+    "2026-12-07T22:00:00Z",
+    "2026-12-07T23:00:00Z"
+   ],
+   "until": "2026-12-14T07:00:00Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
+   "free": false,
+   "access": {
+    "track": {
+     "name": "Road America",
+     "free": false,
+     "packs": [
+      "online-racing-pack-s1-2026"
+     ]
+    },
+    "cars": {
+     "free": false,
+     "packs": [
+      "dtm-2026-car-pack",
+      "online-racing-pack-s1-2026"
+     ],
+     "classes": [
+      "DTM 2024",
+      "DTM 2025",
+      "DTM 2026",
+      "GTR 3"
+     ]
+    }
    }
   },
   {
@@ -3382,11 +3558,11 @@
    "url": "https://lowfuelmotorsport.com/series/gt4-r3e-s24",
    "week": 9,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z"
+   "lastSeen": "2026-12-06T00:03:42Z"
   },
   {
    "game": "rr",
-   "id": "rr-n-rburgring-nordschleife-nls",
+   "id": "rr-n-rburgring-nordschleife-nls-nordschleife-trophy",
    "title": "Nordschleife Trophy",
    "track": "N\u00fcrburgring - Nordschleife - NLS",
    "durationMin": 0,
@@ -3416,20 +3592,16 @@
    ],
    "intervalMin": null,
    "starts": [
-    "2026-12-04T22:00:00Z",
-    "2026-12-05T02:00:00Z",
-    "2026-12-05T11:00:00Z",
-    "2026-12-05T18:00:00Z",
-    "2026-12-05T20:00:00Z",
     "2026-12-05T22:00:00Z",
     "2026-12-06T02:00:00Z",
     "2026-12-06T11:00:00Z",
     "2026-12-06T18:00:00Z",
     "2026-12-06T20:00:00Z",
-    "2026-12-06T22:00:00Z"
+    "2026-12-06T22:00:00Z",
+    "2026-12-07T02:00:00Z"
    ],
    "until": "2026-12-07T07:00:00Z",
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "free": false,
    "access": {
     "track": {
@@ -3452,6 +3624,52 @@
       "WTCR 2020",
       "WTCR 2021",
       "WTCR 2022"
+     ]
+    }
+   }
+  },
+  {
+   "game": "rr",
+   "id": "rr-n-rburgring-nordschleife-nls-nordschleife-trophy",
+   "title": "Nordschleife Trophy",
+   "track": "N\u00fcrburgring - Nordschleife - NLS",
+   "durationMin": 0,
+   "practiceMin": 10,
+   "classes": [
+    "Porsche Carrera Cup Deutschland 2023",
+    "Porsche Carrera Cup North America 2024"
+   ],
+   "cars": [
+    "Porsche 911 GT3 Cup (992)"
+   ],
+   "intervalMin": null,
+   "starts": [
+    "2026-12-07T11:00:00Z",
+    "2026-12-07T18:00:00Z",
+    "2026-12-07T20:00:00Z",
+    "2026-12-07T22:00:00Z"
+   ],
+   "until": "2026-12-14T07:00:00Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
+   "free": false,
+   "access": {
+    "track": {
+     "name": "N\u00fcrburgring - Nordschleife",
+     "free": false,
+     "packs": [
+      "online-racing-pack-s1-2026",
+      "rstc-pack-2026",
+      "alpine-sim-racing-pack-2026"
+     ]
+    },
+    "cars": {
+     "free": false,
+     "packs": [
+      "online-racing-pack-s1-2026"
+     ],
+     "classes": [
+      "Porsche Carrera Cup Deutschland 2023",
+      "Porsche Carrera Cup North America 2024"
      ]
     }
    }
@@ -3494,7 +3712,7 @@
    "url": "https://lowfuelmotorsport.com/series/r3e-openwheel-s24",
    "week": 9,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z"
+   "lastSeen": "2026-12-06T00:03:42Z"
   },
   {
    "cars": [
@@ -3537,7 +3755,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-r3e-nos-sprint-retro",
    "week": 8,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z"
+   "lastSeen": "2026-12-06T00:03:42Z"
   },
   {
    "cars": [
@@ -3578,7 +3796,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-r3e-nos-sprint-plus-retro",
    "week": 8,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z"
+   "lastSeen": "2026-12-06T00:03:42Z"
   },
   {
    "cars": [
@@ -3629,7 +3847,7 @@
    "url": "https://lowfuelmotorsport.com/series/r3e-retro-endurance-cup",
    "week": 4,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z"
+   "lastSeen": "2026-12-06T00:03:42Z"
   },
   {
    "game": "rr",
@@ -3655,30 +3873,6 @@
    ],
    "intervalMin": 60,
    "starts": [
-    "2026-12-04T22:15:00Z",
-    "2026-12-04T23:15:00Z",
-    "2026-12-05T00:15:00Z",
-    "2026-12-05T01:15:00Z",
-    "2026-12-05T02:15:00Z",
-    "2026-12-05T03:15:00Z",
-    "2026-12-05T04:15:00Z",
-    "2026-12-05T05:15:00Z",
-    "2026-12-05T06:15:00Z",
-    "2026-12-05T07:15:00Z",
-    "2026-12-05T08:15:00Z",
-    "2026-12-05T09:15:00Z",
-    "2026-12-05T10:15:00Z",
-    "2026-12-05T11:15:00Z",
-    "2026-12-05T12:15:00Z",
-    "2026-12-05T13:15:00Z",
-    "2026-12-05T14:15:00Z",
-    "2026-12-05T15:15:00Z",
-    "2026-12-05T16:15:00Z",
-    "2026-12-05T17:15:00Z",
-    "2026-12-05T18:15:00Z",
-    "2026-12-05T19:15:00Z",
-    "2026-12-05T20:15:00Z",
-    "2026-12-05T21:15:00Z",
     "2026-12-05T22:15:00Z",
     "2026-12-05T23:15:00Z",
     "2026-12-06T00:15:00Z",
@@ -3704,10 +3898,17 @@
     "2026-12-06T20:15:00Z",
     "2026-12-06T21:15:00Z",
     "2026-12-06T22:15:00Z",
-    "2026-12-06T23:15:00Z"
+    "2026-12-06T23:15:00Z",
+    "2026-12-07T00:15:00Z",
+    "2026-12-07T01:15:00Z",
+    "2026-12-07T02:15:00Z",
+    "2026-12-07T03:15:00Z",
+    "2026-12-07T04:15:00Z",
+    "2026-12-07T05:15:00Z",
+    "2026-12-07T06:15:00Z"
    ],
    "until": "2026-12-07T07:00:00Z",
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "free": false,
    "access": {
     "track": {
@@ -3732,7 +3933,72 @@
   },
   {
    "game": "rr",
-   "id": "rr-road-america-grand-prix",
+   "id": "rr-aut-dromo-internazionale-enzo-e-dino-ferrari-grand-prix",
+   "title": "Super Touring",
+   "track": "Aut\u00f3dromo Internazionale Enzo e Dino Ferrari - Grand Prix",
+   "durationMin": 15,
+   "practiceMin": 5,
+   "classes": [
+    "Super Touring"
+   ],
+   "cars": [
+    "Alfa Romeo 156 Super Touring",
+    "Audi A4 Super Touring 1995",
+    "BMW 320i E36 Super Touring",
+    "Ford Mondeo Super Touring",
+    "Honda Accord Super Touring",
+    "Opel Vectra Super Touring",
+    "Peugeot 406 Super Touring 1998",
+    "Renault Laguna Super Touring",
+    "Volvo 850 Super Touring",
+    "Volvo S40 Super Touring"
+   ],
+   "intervalMin": 60,
+   "starts": [
+    "2026-12-07T07:15:00Z",
+    "2026-12-07T08:15:00Z",
+    "2026-12-07T09:15:00Z",
+    "2026-12-07T10:15:00Z",
+    "2026-12-07T11:15:00Z",
+    "2026-12-07T12:15:00Z",
+    "2026-12-07T13:15:00Z",
+    "2026-12-07T14:15:00Z",
+    "2026-12-07T15:15:00Z",
+    "2026-12-07T16:15:00Z",
+    "2026-12-07T17:15:00Z",
+    "2026-12-07T18:15:00Z",
+    "2026-12-07T19:15:00Z",
+    "2026-12-07T20:15:00Z",
+    "2026-12-07T21:15:00Z",
+    "2026-12-07T22:15:00Z",
+    "2026-12-07T23:15:00Z"
+   ],
+   "until": "2026-12-14T07:00:00Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
+   "free": false,
+   "access": {
+    "track": {
+     "name": "Aut\u00f3dromo Internazionale Enzo e Dino Ferrari",
+     "free": false,
+     "packs": [
+      "online-racing-pack-s1-2026"
+     ]
+    },
+    "cars": {
+     "free": false,
+     "packs": [
+      "online-racing-pack-s1-2026",
+      "rstc-pack-2026"
+     ],
+     "classes": [
+      "Super Touring"
+     ]
+    }
+   }
+  },
+  {
+   "game": "rr",
+   "id": "rr-road-america-grand-prix-tatuus-f4",
    "title": "Tatuus F4",
    "track": "Road America - Grand Prix",
    "durationMin": 15,
@@ -3745,18 +4011,6 @@
    ],
    "intervalMin": 120,
    "starts": [
-    "2026-12-04T22:30:00Z",
-    "2026-12-05T00:30:00Z",
-    "2026-12-05T02:30:00Z",
-    "2026-12-05T04:30:00Z",
-    "2026-12-05T06:30:00Z",
-    "2026-12-05T08:30:00Z",
-    "2026-12-05T10:30:00Z",
-    "2026-12-05T12:30:00Z",
-    "2026-12-05T14:30:00Z",
-    "2026-12-05T16:30:00Z",
-    "2026-12-05T18:30:00Z",
-    "2026-12-05T20:30:00Z",
     "2026-12-05T22:30:00Z",
     "2026-12-06T00:30:00Z",
     "2026-12-06T02:30:00Z",
@@ -3769,14 +4023,64 @@
     "2026-12-06T16:30:00Z",
     "2026-12-06T18:30:00Z",
     "2026-12-06T20:30:00Z",
-    "2026-12-06T22:30:00Z"
+    "2026-12-06T22:30:00Z",
+    "2026-12-07T00:30:00Z",
+    "2026-12-07T02:30:00Z",
+    "2026-12-07T04:30:00Z",
+    "2026-12-07T06:30:00Z"
    ],
    "until": "2026-12-07T07:00:00Z",
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "free": false,
    "access": {
     "track": {
      "name": "Road America",
+     "free": false,
+     "packs": [
+      "online-racing-pack-s1-2026"
+     ]
+    },
+    "cars": {
+     "free": false,
+     "packs": [
+      "online-racing-pack-s1-2026"
+     ],
+     "classes": [
+      "Tatuus F4 Cup"
+     ]
+    }
+   }
+  },
+  {
+   "game": "rr",
+   "id": "rr-red-bull-ring-spielberg-grand-prix-circuit",
+   "title": "Tatuus F4",
+   "track": "Red Bull Ring Spielberg - Grand Prix Circuit",
+   "durationMin": 15,
+   "practiceMin": 5,
+   "classes": [
+    "Tatuus F4 Cup"
+   ],
+   "cars": [
+    "Tatuus F4"
+   ],
+   "intervalMin": 120,
+   "starts": [
+    "2026-12-07T08:30:00Z",
+    "2026-12-07T10:30:00Z",
+    "2026-12-07T12:30:00Z",
+    "2026-12-07T14:30:00Z",
+    "2026-12-07T16:30:00Z",
+    "2026-12-07T18:30:00Z",
+    "2026-12-07T20:30:00Z",
+    "2026-12-07T22:30:00Z"
+   ],
+   "until": "2026-12-14T07:00:00Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
+   "free": false,
+   "access": {
+    "track": {
+     "name": "Red Bull Ring Spielberg",
      "free": false,
      "packs": [
       "online-racing-pack-s1-2026"
@@ -3825,19 +4129,15 @@
    ],
    "intervalMin": null,
    "starts": [
-    "2026-12-05T01:00:00Z",
-    "2026-12-05T08:00:00Z",
-    "2026-12-05T17:00:00Z",
-    "2026-12-05T19:00:00Z",
-    "2026-12-05T21:00:00Z",
     "2026-12-06T01:00:00Z",
     "2026-12-06T08:00:00Z",
     "2026-12-06T17:00:00Z",
     "2026-12-06T19:00:00Z",
-    "2026-12-06T21:00:00Z"
+    "2026-12-06T21:00:00Z",
+    "2026-12-07T01:00:00Z"
    ],
    "until": "2026-12-07T07:00:00Z",
-   "lastSeen": "2026-12-05T23:58:40Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
    "free": false,
    "access": {
     "track": {
@@ -3858,6 +4158,52 @@
       "WTCR 2020",
       "WTCR 2021",
       "WTCR 2022"
+     ]
+    }
+   }
+  },
+  {
+   "game": "rr",
+   "id": "rr-mid-ohio-sports-car-course-chicane",
+   "title": "Touring Car Series",
+   "track": "Mid-Ohio Sports Car Course - Chicane",
+   "durationMin": 30,
+   "practiceMin": 5,
+   "classes": [
+    "WTCC 2013"
+   ],
+   "cars": [
+    "BMW E90 320 TC",
+    "Chevrolet Cruze WTCC",
+    "Honda Civic WTCC",
+    "Lada Granta WTCC",
+    "SEAT Le\u00f3n WTCC"
+   ],
+   "intervalMin": null,
+   "starts": [
+    "2026-12-07T08:00:00Z",
+    "2026-12-07T17:00:00Z",
+    "2026-12-07T19:00:00Z",
+    "2026-12-07T21:00:00Z"
+   ],
+   "until": "2026-12-14T07:00:00Z",
+   "lastSeen": "2026-12-06T00:03:42Z",
+   "free": false,
+   "access": {
+    "track": {
+     "name": "Mid-Ohio Sports Car Course",
+     "free": false,
+     "packs": [
+      "online-racing-pack-s1-2026"
+     ]
+    },
+    "cars": {
+     "free": false,
+     "packs": [
+      "online-racing-pack-s1-2026"
+     ],
+     "classes": [
+      "WTCC 2013"
      ]
     }
    }
@@ -3905,7 +4251,7 @@
    "url": "https://lowfuelmotorsport.com/series/stw-s24",
    "week": 9,
    "event": true,
-   "lastSeen": "2026-12-05T23:58:40Z"
+   "lastSeen": "2026-12-06T00:03:42Z"
   }
  ]
 }
