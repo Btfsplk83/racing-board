@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-12-06T21:40:25Z",
-  "lastOk": "2026-12-06T21:40:25Z",
+  "fetched": "2026-12-06T22:41:09Z",
+  "lastOk": "2026-12-06T22:41:09Z",
   "rows": [
    {
     "classes": [
@@ -224,8 +224,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-06T22:10:51Z",
-  "lastOk": "2026-12-06T22:10:51Z",
+  "fetched": "2026-12-06T22:41:09Z",
+  "lastOk": "2026-12-06T22:41:09Z",
   "rows": [
    {
     "cars": [
@@ -253,17 +253,20 @@
      "track": {
       "dlc": [],
       "free": true,
-      "name": "Jerez Moto"
+      "name": "Bathurst 2020"
      }
     },
     "source": "lfm",
     "starts": [
-     "2026-12-06T22:15:00Z"
+     "2026-12-06T23:00:00Z",
+     "2026-12-06T23:45:00Z",
+     "2026-12-07T11:00:00Z",
+     "2026-12-07T11:45:00Z"
     ],
     "title": "Daily Tin Top",
-    "track": "Jerez Moto",
+    "track": "Bathurst 2020",
     "url": "https://lowfuelmotorsport.com/series/s24-daily-tin-top",
-    "week": 8
+    "week": 9
    },
    {
     "cars": [
@@ -374,7 +377,7 @@
      "track": {
       "dlc": [],
       "free": true,
-      "name": "Jacarepagu\u00e1 Historic 2012 Short"
+      "name": "Goi\u00e2nia Short"
      }
     },
     "source": "lfm",
@@ -385,7 +388,7 @@
      "2026-12-08T20:00:00Z"
     ],
     "title": "Formula Trainer",
-    "track": "Jacarepagu\u00e1 Historic 2012 Short",
+    "track": "Goi\u00e2nia Short",
     "url": "https://lowfuelmotorsport.com/series/s24-ams2-f-trainer",
     "week": 9
    },
@@ -1416,7 +1419,7 @@
      "2026-12-13T21:15:00Z"
     ],
     "title": "GT4/TCX Sprint Series [BETA]",
-    "track": "Imola / GP",
+    "track": "Red Bull Ring / GP",
     "url": "https://lowfuelmotorsport.com/series/acevo-gt4tcx-sprint-s24",
     "week": 9
    },
@@ -1820,7 +1823,8 @@
       "name": "LFM Livery script for AC Replays v1.5"
      },
      {
-      "name": "Yas Marina LFM"
+      "name": "Okayama",
+      "url": "https://www.overtake.gg/downloads/okayama-international-circuit.15846/"
      }
     ],
     "durationMin": 32,
@@ -1840,17 +1844,20 @@
      "track": {
       "dlc": [],
       "free": true,
-      "name": "Yas Marina (Standing)"
+      "name": "Okayama GP"
      }
     },
     "source": "lfm",
     "starts": [
-     "2026-12-06T22:20:00Z"
+     "2026-12-07T00:20:00Z",
+     "2026-12-07T02:20:00Z",
+     "2026-12-07T04:20:00Z",
+     "2026-12-07T06:20:00Z"
     ],
     "title": "Open Wheel Championship",
-    "track": "Yas Marina (Standing)",
+    "track": "Okayama GP",
     "url": "https://lowfuelmotorsport.com/series/ac-f4-s24",
-    "week": 8
+    "week": 9
    },
    {
     "cars": [
@@ -1876,8 +1883,7 @@
       "url": "https://store.steampowered.com/app/467980/Assetto_corsa__Japanese_Pack/"
      },
      {
-      "name": "Sachsenring",
-      "url": "https://www.overtake.gg/downloads/sachsenring-2022.41511/"
+      "name": "Interlagos LFM"
      }
     ],
     "durationMin": 30,
@@ -1903,17 +1909,20 @@
      "track": {
       "dlc": [],
       "free": true,
-      "name": "Sachsenring LFM"
+      "name": "Interlagos LFM"
      }
     },
     "source": "lfm",
     "starts": [
-     "2026-12-06T22:20:00Z"
+     "2026-12-07T00:20:00Z",
+     "2026-12-07T02:20:00Z",
+     "2026-12-07T04:20:00Z",
+     "2026-12-07T06:20:00Z"
     ],
     "title": "Mazda Cup",
-    "track": "Sachsenring LFM",
+    "track": "Interlagos LFM",
     "url": "https://lowfuelmotorsport.com/series/ac-mazda-cup-s24",
-    "week": 8
+    "week": 9
    },
    {
     "cars": [
@@ -2202,8 +2211,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-12-06T20:59:49Z",
-  "fetched": "2026-12-06T21:40:25Z",
+  "feedUpdated": "2026-12-06T21:59:50Z",
+  "fetched": "2026-12-06T22:41:09Z",
   "series": [
    {
     "anchors": [
@@ -5737,7 +5746,7 @@
   "Road America - Grand Prix": {
    "practiceMin": 5,
    "sec": 256,
-   "seen": "2026-12-06T20:37:55Z"
+   "seen": "2026-12-06T22:41:09Z"
   },
   "Salzburgring - Grand Prix": {
    "practiceMin": 5,
@@ -7716,17 +7725,17 @@
    "firstSeen": "2026-11-30T12:45:26Z",
    "game": "rr",
    "id": "rr-road-america-grand-prix",
-   "lastSeen": "2026-12-06T20:37:55Z",
+   "lastSeen": "2026-12-06T22:41:09Z",
    "leadSec": 256,
    "pool": {
     "carIds": {
-     "5051": "2026-12-06T20:37:55Z"
+     "5051": "2026-12-06T22:41:09Z"
     },
     "cars": {
-     "Tatuus F4": "2026-12-06T20:37:55Z"
+     "Tatuus F4": "2026-12-06T22:41:09Z"
     },
     "classes": {
-     "Tatuus F4 Cup": "2026-12-06T20:37:55Z"
+     "Tatuus F4 Cup": "2026-12-06T22:41:09Z"
     }
    },
    "practiceMin": 5,
@@ -7754,7 +7763,8 @@
     "2026-12-06T12:30:00Z",
     "2026-12-06T14:30:00Z",
     "2026-12-06T16:30:00Z",
-    "2026-12-06T20:30:00Z"
+    "2026-12-06T20:30:00Z",
+    "2026-12-06T22:30:00Z"
    ],
    "title": "Tatuus F4 Cup",
    "track": "Road America - Grand Prix",
@@ -8300,15 +8310,15 @@
    "ok": true
   },
   "ams2": {
-   "checked": "2026-12-06T21:40:25Z",
+   "checked": "2026-12-06T22:41:09Z",
    "found": 6,
-   "lastOk": "2026-12-06T21:40:25Z",
+   "lastOk": "2026-12-06T22:41:09Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-06T22:10:51Z",
+   "checked": "2026-12-06T22:41:09Z",
    "found": 38,
-   "lastOk": "2026-12-06T22:10:51Z",
+   "lastOk": "2026-12-06T22:41:09Z",
    "ok": true
   },
   "lmu": {
@@ -8318,26 +8328,22 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-06T22:36:07Z",
-   "feedUpdated": "2026-12-06T20:59:49Z",
+   "checked": "2026-12-06T22:41:09Z",
+   "feedUpdated": "2026-12-06T21:59:50Z",
    "found": 7,
-   "lastOk": "2026-12-06T22:36:07Z",
+   "lastOk": "2026-12-06T22:41:09Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-06T22:10:51Z",
-    "found": 3,
+    "checked": "2026-12-06T22:41:09Z",
+    "found": 1,
     "leadSec": {
-     "Circuit de Spa-Francorchamps - Modern - Grand Prix": 249,
-     "N\u00fcrburgring - Nordschleife - NLS": 249,
-     "Silverstone Circuit - Modern - Grand Prix": 256
+     "Road America - Grand Prix": 256
     },
-    "mismatch": [
-     "Circuit de Spa-Francorchamps - Modern - Grand Prix 20:45Z"
-    ]
+    "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-06T22:36:07Z",
+ "updated": "2026-12-06T22:41:09Z",
  "version": 1
 }
