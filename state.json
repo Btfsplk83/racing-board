@@ -224,8 +224,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-07T06:49:16Z",
-  "lastOk": "2026-12-07T06:49:16Z",
+  "fetched": "2026-12-07T07:19:43Z",
+  "lastOk": "2026-12-07T07:19:43Z",
   "rows": [
    {
     "cars": [
@@ -1347,10 +1347,10 @@
     "license": "Rookie, SR F",
     "source": "lfm",
     "starts": [
-     "2026-12-07T07:00:00Z",
      "2026-12-07T09:00:00Z",
      "2026-12-07T11:00:00Z",
-     "2026-12-07T13:00:00Z"
+     "2026-12-07T13:00:00Z",
+     "2026-12-07T15:00:00Z"
     ],
     "title": "GT3 Sprint Cup [BETA]",
     "track": "Oulton Park / International",
@@ -1611,10 +1611,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-07T07:00:00Z",
      "2026-12-07T09:00:00Z",
      "2026-12-07T11:00:00Z",
-     "2026-12-07T13:00:00Z"
+     "2026-12-07T13:00:00Z",
+     "2026-12-07T15:00:00Z"
     ],
     "title": "Daily Dash",
     "track": "Road Atlanta Short Course",
@@ -1744,10 +1744,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-07T07:00:00Z",
      "2026-12-07T09:00:00Z",
      "2026-12-07T11:00:00Z",
-     "2026-12-07T13:00:00Z"
+     "2026-12-07T13:00:00Z",
+     "2026-12-07T15:00:00Z"
     ],
     "title": "Supra Cup",
     "track": "Sepang",
@@ -5708,6 +5708,11 @@
   ]
  },
  "rrLeadSec": {
+  "Aut\u00f3dromo Internazionale Enzo e Dino Ferrari - Grand Prix": {
+   "practiceMin": 5,
+   "sec": 256,
+   "seen": "2026-12-07T07:19:43Z"
+  },
   "Circuit Zandvoort - Modern - Grand Prix": {
    "practiceMin": 5,
    "sec": 256,
@@ -5746,7 +5751,7 @@
   "Road America - Grand Prix": {
    "practiceMin": 5,
    "sec": 256,
-   "seen": "2026-12-07T04:47:46Z"
+   "seen": "2026-12-07T07:19:43Z"
   },
   "Salzburgring - Grand Prix": {
    "practiceMin": 5,
@@ -6543,7 +6548,6 @@
    "id": "lmu-beginner-lmgt3-fixed-fuji-wec-2023",
    "lastSeen": "2026-12-07T07:09:39Z",
    "starts": [
-    "2026-12-04T07:15:00Z",
     "2026-12-04T08:00:00Z",
     "2026-12-04T08:45:00Z",
     "2026-12-04T09:30:00Z",
@@ -7070,7 +7074,6 @@
    "id": "lmu-intermediate-lmgt3-sprint-cup-paul-ricard-2025",
    "lastSeen": "2026-12-07T07:09:39Z",
    "starts": [
-    "2026-12-04T07:10:00Z",
     "2026-12-04T08:10:00Z",
     "2026-12-04T09:10:00Z",
     "2026-12-04T10:10:00Z",
@@ -7269,6 +7272,58 @@
    "tier": "Intermediate",
    "title": "Prototype Classic",
    "track": "Road Atlanta 2026"
+  },
+  "rr-aut-dromo-internazionale-enzo-e-dino-ferrari-grand-prix": {
+   "carIds": [
+    8645,
+    12556,
+    12829,
+    13183,
+    13539
+   ],
+   "cars": [
+    "BMW 320i E36 Super Touring",
+    "Honda Accord Super Touring",
+    "Peugeot 406 Super Touring 1998",
+    "Renault Laguna Super Touring",
+    "Volvo S40 Super Touring"
+   ],
+   "classes": [
+    "Super Touring"
+   ],
+   "durationMin": 15,
+   "firstSeen": "2026-12-07T07:19:43Z",
+   "game": "rr",
+   "id": "rr-aut-dromo-internazionale-enzo-e-dino-ferrari-grand-prix",
+   "lastSeen": "2026-12-07T07:19:43Z",
+   "leadSec": 256,
+   "pool": {
+    "carIds": {
+     "12556": "2026-12-07T07:19:43Z",
+     "12829": "2026-12-07T07:19:43Z",
+     "13183": "2026-12-07T07:19:43Z",
+     "13539": "2026-12-07T07:19:43Z",
+     "8645": "2026-12-07T07:19:43Z"
+    },
+    "cars": {
+     "BMW 320i E36 Super Touring": "2026-12-07T07:19:43Z",
+     "Honda Accord Super Touring": "2026-12-07T07:19:43Z",
+     "Peugeot 406 Super Touring 1998": "2026-12-07T07:19:43Z",
+     "Renault Laguna Super Touring": "2026-12-07T07:19:43Z",
+     "Volvo S40 Super Touring": "2026-12-07T07:19:43Z"
+    },
+    "classes": {
+     "Super Touring": "2026-12-07T07:19:43Z"
+    }
+   },
+   "practiceMin": 5,
+   "servers": 1,
+   "starts": [
+    "2026-12-07T07:15:00Z"
+   ],
+   "title": "Super Touring",
+   "track": "Aut\u00f3dromo Internazionale Enzo e Dino Ferrari - Grand Prix",
+   "trackId": 1849
   },
   "rr-circuit-de-spa-francorchamps-modern-grand-prix": {
    "carIds": [
@@ -7797,28 +7852,72 @@
   },
   "rr-road-america-grand-prix": {
    "carIds": [
-    5051
+    5051,
+    11536,
+    12090,
+    13141,
+    13150,
+    13172,
+    13572,
+    13597,
+    13603,
+    13617,
+    13620
    ],
    "cars": [
+    "Aston Martin Vantage AMR GT3 EVO DTM",
+    "BMW M4 GT3",
+    "BMW M4 GT3 EVO DTM",
+    "Ferrari 296 GT3 DTM",
+    "McLaren 720S GT3 EVO DTM",
+    "Mercedes-AMG GT3 2020 DTM",
+    "Porsche 911 GT3 R (992)",
+    "Porsche 911 GT3 R (992) DTM",
+    "Porsche 911 GT3 R (992.2) DTM",
     "Tatuus F4"
    ],
    "classes": [
+    "DTM 2025",
+    "DTM 2026",
+    "GTR 3",
     "Tatuus F4 Cup"
    ],
    "durationMin": 15,
    "firstSeen": "2026-11-30T12:45:26Z",
    "game": "rr",
    "id": "rr-road-america-grand-prix",
-   "lastSeen": "2026-12-07T04:47:46Z",
+   "lastSeen": "2026-12-07T07:19:43Z",
    "leadSec": 256,
    "pool": {
     "carIds": {
+     "11536": "2026-12-07T07:19:43Z",
+     "12090": "2026-12-07T07:19:43Z",
+     "13141": "2026-12-07T07:19:43Z",
+     "13150": "2026-12-07T07:19:43Z",
+     "13172": "2026-12-07T07:19:43Z",
+     "13572": "2026-12-07T07:19:43Z",
+     "13597": "2026-12-07T07:19:43Z",
+     "13603": "2026-12-07T07:19:43Z",
+     "13617": "2026-12-07T07:19:43Z",
+     "13620": "2026-12-07T07:19:43Z",
      "5051": "2026-12-07T04:47:46Z"
     },
     "cars": {
+     "Aston Martin Vantage AMR GT3 EVO DTM": "2026-12-07T07:19:43Z",
+     "BMW M4 GT3": "2026-12-07T07:19:43Z",
+     "BMW M4 GT3 EVO DTM": "2026-12-07T07:19:43Z",
+     "Ferrari 296 GT3 DTM": "2026-12-07T07:19:43Z",
+     "McLaren 720S GT3 EVO DTM": "2026-12-07T07:19:43Z",
+     "Mercedes-AMG GT3 2020 DTM": "2026-12-07T07:19:43Z",
+     "Porsche 911 GT3 R (992)": "2026-12-07T07:19:43Z",
+     "Porsche 911 GT3 R (992) DTM": "2026-12-07T07:19:43Z",
+     "Porsche 911 GT3 R (992.2) DTM": "2026-12-07T07:19:43Z",
      "Tatuus F4": "2026-12-07T04:47:46Z"
     },
     "classes": {
+     "DTM 2025": "2026-12-07T07:19:43Z",
+     "DTM 2026": "2026-12-07T07:19:43Z",
+     "GTR 3": "2026-12-07T07:19:43Z",
      "Tatuus F4 Cup": "2026-12-07T04:47:46Z"
     }
    },
@@ -7850,9 +7949,10 @@
     "2026-12-06T22:30:00Z",
     "2026-12-07T00:30:00Z",
     "2026-12-07T02:30:00Z",
-    "2026-12-07T04:30:00Z"
+    "2026-12-07T04:30:00Z",
+    "2026-12-07T07:00:00Z"
    ],
-   "title": "Tatuus F4 Cup",
+   "title": "DTM 2025 + DTM 2026 + GTR 3 + Tatuus F4 Cup",
    "track": "Road America - Grand Prix",
    "trackId": 5275
   },
@@ -8414,9 +8514,9 @@
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-07T06:49:16Z",
+   "checked": "2026-12-07T07:19:43Z",
    "found": 38,
-   "lastOk": "2026-12-07T06:49:16Z",
+   "lastOk": "2026-12-07T07:19:43Z",
    "ok": true
   },
   "lmu": {
@@ -8426,22 +8526,23 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-07T07:14:41Z",
+   "checked": "2026-12-07T07:19:43Z",
    "feedUpdated": "2026-12-07T06:00:07Z",
    "found": 7,
-   "lastOk": "2026-12-07T07:14:41Z",
+   "lastOk": "2026-12-07T07:19:43Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-07T06:49:16Z",
-    "found": 1,
+    "checked": "2026-12-07T07:19:43Z",
+    "found": 2,
     "leadSec": {
-     "Circuit Zandvoort - Modern - Grand Prix": 256
+     "Aut\u00f3dromo Internazionale Enzo e Dino Ferrari - Grand Prix": 256,
+     "Road America - Grand Prix": 256
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-07T07:14:41Z",
+ "updated": "2026-12-07T07:19:43Z",
  "version": 1
 }
