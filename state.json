@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-12-07T05:48:32Z",
-  "lastOk": "2026-12-07T05:48:32Z",
+  "fetched": "2026-12-07T06:49:16Z",
+  "lastOk": "2026-12-07T06:49:16Z",
   "rows": [
    {
     "classes": [
@@ -224,8 +224,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-07T06:18:59Z",
-  "lastOk": "2026-12-07T06:18:59Z",
+  "fetched": "2026-12-07T06:49:16Z",
+  "lastOk": "2026-12-07T06:49:16Z",
   "rows": [
    {
     "cars": [
@@ -1849,10 +1849,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-07T06:20:00Z",
      "2026-12-07T08:20:00Z",
      "2026-12-07T10:20:00Z",
-     "2026-12-07T12:20:00Z"
+     "2026-12-07T12:20:00Z",
+     "2026-12-07T14:20:00Z"
     ],
     "title": "Open Wheel Championship",
     "track": "Okayama GP",
@@ -1914,10 +1914,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-07T06:20:00Z",
      "2026-12-07T08:20:00Z",
      "2026-12-07T10:20:00Z",
-     "2026-12-07T12:20:00Z"
+     "2026-12-07T12:20:00Z",
+     "2026-12-07T14:20:00Z"
     ],
     "title": "Mazda Cup",
     "track": "Interlagos LFM",
@@ -2211,8 +2211,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-12-07T05:00:05Z",
-  "fetched": "2026-12-07T05:48:32Z",
+  "feedUpdated": "2026-12-07T06:00:07Z",
+  "fetched": "2026-12-07T06:49:16Z",
   "series": [
    {
     "anchors": [
@@ -5711,7 +5711,7 @@
   "Circuit Zandvoort - Modern - Grand Prix": {
    "practiceMin": 5,
    "sec": 256,
-   "seen": "2026-12-07T05:48:32Z"
+   "seen": "2026-12-07T06:49:16Z"
   },
   "Circuit Zolder - Grand Prix": {
    "practiceMin": 5,
@@ -6822,7 +6822,6 @@
    "id": "lmu-beginner-logitech-mclaren-g-challenge-winter-q4-portimao-wec-2023",
    "lastSeen": "2026-12-07T06:39:11Z",
    "starts": [
-    "2026-12-04T06:45:00Z",
     "2026-12-04T07:30:00Z",
     "2026-12-04T08:15:00Z",
     "2026-12-04T09:00:00Z",
@@ -7428,17 +7427,17 @@
    "firstSeen": "2026-11-17T03:58:39Z",
    "game": "rr",
    "id": "rr-circuit-zandvoort-modern-grand-prix",
-   "lastSeen": "2026-12-07T05:48:32Z",
+   "lastSeen": "2026-12-07T06:49:16Z",
    "leadSec": 256,
    "pool": {
     "carIds": {
-     "7183": "2026-12-07T05:48:32Z"
+     "7183": "2026-12-07T06:49:16Z"
     },
     "cars": {
-     "AMG-Mercedes C-Klasse DTM": "2026-12-07T05:48:32Z"
+     "AMG-Mercedes C-Klasse DTM": "2026-12-07T06:49:16Z"
     },
     "classes": {
-     "C-Klasse DTM 2005": "2026-12-07T05:48:32Z"
+     "C-Klasse DTM 2005": "2026-12-07T06:49:16Z"
     }
    },
    "practiceMin": 5,
@@ -7471,7 +7470,8 @@
     "2026-12-07T01:45:00Z",
     "2026-12-07T02:45:00Z",
     "2026-12-07T04:45:00Z",
-    "2026-12-07T05:45:00Z"
+    "2026-12-07T05:45:00Z",
+    "2026-12-07T06:45:00Z"
    ],
    "title": "C-Klasse DTM 2005",
    "track": "Circuit Zandvoort - Modern - Grand Prix",
@@ -8411,15 +8411,15 @@
    "ok": true
   },
   "ams2": {
-   "checked": "2026-12-07T05:48:32Z",
+   "checked": "2026-12-07T06:49:16Z",
    "found": 6,
-   "lastOk": "2026-12-07T05:48:32Z",
+   "lastOk": "2026-12-07T06:49:16Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-07T06:18:59Z",
+   "checked": "2026-12-07T06:49:16Z",
    "found": 38,
-   "lastOk": "2026-12-07T06:18:59Z",
+   "lastOk": "2026-12-07T06:49:16Z",
    "ok": true
   },
   "lmu": {
@@ -8429,22 +8429,22 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-07T06:39:11Z",
-   "feedUpdated": "2026-12-07T05:00:05Z",
+   "checked": "2026-12-07T06:49:16Z",
+   "feedUpdated": "2026-12-07T06:00:07Z",
    "found": 7,
-   "lastOk": "2026-12-07T06:39:11Z",
+   "lastOk": "2026-12-07T06:49:16Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-07T06:18:59Z",
+    "checked": "2026-12-07T06:49:16Z",
     "found": 1,
     "leadSec": {
-     "Silverstone Circuit - 2001 - National": 256
+     "Circuit Zandvoort - Modern - Grand Prix": 256
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-07T06:39:11Z",
+ "updated": "2026-12-07T06:49:16Z",
  "version": 1
 }
