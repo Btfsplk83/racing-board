@@ -8616,7 +8616,7 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-07T18:12:59Z",
+   "checked": "2026-12-07T18:33:11Z",
    "error": "no event cards found; the page layout may have changed",
    "lastOk": "2026-12-07T14:25:16Z",
    "ok": false
@@ -8634,16 +8634,16 @@
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-07T18:12:59Z",
+   "checked": "2026-12-07T18:33:11Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-07T18:12:59Z",
+   "checked": "2026-12-07T18:33:11Z",
    "feedUpdated": "2026-12-07T17:00:30Z",
    "found": 7,
-   "lastOk": "2026-12-07T18:12:59Z",
+   "lastOk": "2026-12-07T18:33:11Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-07T18:12:59Z",
@@ -8658,6 +8658,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-07T18:12:59Z",
+ "updated": "2026-12-07T18:33:11Z",
  "version": 1
 }
