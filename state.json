@@ -5871,9 +5871,8 @@
    "game": "acevo",
    "id": "acevo-flat-six-series-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-07T13:39:35Z",
+   "lastSeen": "2026-12-07T13:54:57Z",
    "starts": [
-    "2026-12-04T13:50:00Z",
     "2026-12-04T14:30:00Z",
     "2026-12-04T15:10:00Z",
     "2026-12-04T15:50:00Z",
@@ -5926,7 +5925,8 @@
     "2026-12-07T09:10:00Z",
     "2026-12-07T09:50:00Z",
     "2026-12-07T13:50:00Z",
-    "2026-12-07T14:30:00Z"
+    "2026-12-07T14:30:00Z",
+    "2026-12-07T15:10:00Z"
    ],
    "title": "Flat Six Series",
    "track": "Nurburgring - Gp Strecke",
@@ -5960,7 +5960,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-watkins-glen-international-gp",
    "kind": "Championship",
-   "lastSeen": "2026-12-07T13:39:35Z",
+   "lastSeen": "2026-12-07T13:54:57Z",
    "starts": [
     "2026-12-04T14:10:00Z",
     "2026-12-04T14:50:00Z",
@@ -6061,9 +6061,8 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-kyalami-gp",
    "kind": "Championship",
-   "lastSeen": "2026-12-07T13:39:35Z",
+   "lastSeen": "2026-12-07T13:54:57Z",
    "starts": [
-    "2026-12-04T13:45:00Z",
     "2026-12-04T14:15:00Z",
     "2026-12-04T14:45:00Z",
     "2026-12-04T15:15:00Z",
@@ -6125,7 +6124,8 @@
     "2026-12-07T10:15:00Z",
     "2026-12-07T10:45:00Z",
     "2026-12-07T13:45:00Z",
-    "2026-12-07T14:15:00Z"
+    "2026-12-07T14:15:00Z",
+    "2026-12-07T14:45:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Kyalami - GP",
@@ -6159,7 +6159,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-07T13:39:35Z",
+   "lastSeen": "2026-12-07T13:54:57Z",
    "starts": [
     "2026-12-04T14:30:00Z",
     "2026-12-04T15:30:00Z",
@@ -6239,7 +6239,7 @@
    "game": "acevo",
    "id": "acevo-v6-cup-monza-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-07T13:39:35Z",
+   "lastSeen": "2026-12-07T13:54:57Z",
    "starts": [
     "2026-12-04T14:00:00Z",
     "2026-12-04T14:30:00Z",
@@ -6697,7 +6697,6 @@
    "id": "lmu-beginner-lmp3-fixed-sebring",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-04T13:45:00Z",
     "2026-12-04T14:30:00Z",
     "2026-12-04T15:15:00Z",
     "2026-12-04T16:00:00Z",
@@ -6945,7 +6944,6 @@
    "id": "lmu-intermediate-elms-sprint-trophy-imola",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-04T13:50:00Z",
     "2026-12-04T14:50:00Z",
     "2026-12-04T15:50:00Z",
     "2026-12-04T16:50:00Z",
@@ -7469,7 +7467,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-04T13:45:00Z",
     "2026-12-04T14:45:00Z",
     "2026-12-04T15:45:00Z",
     "2026-12-04T19:45:00Z",
@@ -8549,9 +8546,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-07T13:39:35Z",
+   "checked": "2026-12-07T13:54:57Z",
    "found": 5,
-   "lastOk": "2026-12-07T13:39:35Z",
+   "lastOk": "2026-12-07T13:54:57Z",
    "ok": true
   },
   "ams2": {
@@ -8567,16 +8564,16 @@
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-07T13:49:54Z",
+   "checked": "2026-12-07T13:54:57Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-07T13:49:54Z",
+   "checked": "2026-12-07T13:54:57Z",
    "feedUpdated": "2026-12-07T13:00:22Z",
    "found": 7,
-   "lastOk": "2026-12-07T13:49:54Z",
+   "lastOk": "2026-12-07T13:54:57Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-07T13:39:35Z",
@@ -8589,6 +8586,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-07T13:49:54Z",
+ "updated": "2026-12-07T13:54:57Z",
  "version": 1
 }
