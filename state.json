@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-12-07T16:41:48Z",
-  "lastOk": "2026-12-07T16:41:48Z",
+  "fetched": "2026-12-07T17:42:32Z",
+  "lastOk": "2026-12-07T17:42:32Z",
   "rows": [
    {
     "classes": [
@@ -267,8 +267,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-07T17:12:16Z",
-  "lastOk": "2026-12-07T17:12:16Z",
+  "fetched": "2026-12-07T17:42:32Z",
+  "lastOk": "2026-12-07T17:42:32Z",
   "rows": [
    {
     "cars": [
@@ -2026,10 +2026,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-07T17:40:00Z",
      "2026-12-07T19:40:00Z",
      "2026-12-07T21:40:00Z",
-     "2026-12-07T23:40:00Z"
+     "2026-12-07T23:40:00Z",
+     "2026-12-08T01:40:00Z"
     ],
     "title": "TCR Cup",
     "track": "Sepang",
@@ -2086,10 +2086,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-07T17:40:00Z",
      "2026-12-07T19:40:00Z",
      "2026-12-07T21:40:00Z",
-     "2026-12-07T23:40:00Z"
+     "2026-12-07T23:40:00Z",
+     "2026-12-08T01:40:00Z"
     ],
     "title": "Daytona Prototypes",
     "track": "Spa Francorchamps (Rolling)",
@@ -2254,8 +2254,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-12-07T16:00:28Z",
-  "fetched": "2026-12-07T16:41:48Z",
+  "feedUpdated": "2026-12-07T17:00:30Z",
+  "fetched": "2026-12-07T17:42:32Z",
   "series": [
    {
     "anchors": [
@@ -5794,7 +5794,7 @@
   "Motorsport Arena Oschersleben - Motorsport Arena Oschersleben - Grand Prix": {
    "practiceMin": 5,
    "sec": 256,
-   "seen": "2026-12-07T15:41:07Z"
+   "seen": "2026-12-07T17:42:32Z"
   },
   "N\u00fcrburgring - Nordschleife - NLS": {
    "practiceMin": 10,
@@ -5819,7 +5819,7 @@
   "Sepang International Circuit - Grand Prix": {
    "practiceMin": 5,
    "sec": 256,
-   "seen": "2026-12-07T15:41:07Z"
+   "seen": "2026-12-07T17:42:32Z"
   },
   "Silverstone Circuit - 2001 - National": {
    "practiceMin": 5,
@@ -6157,7 +6157,6 @@
    "kind": "Quick Race",
    "lastSeen": "2026-12-07T14:25:16Z",
    "starts": [
-    "2026-12-04T17:30:00Z",
     "2026-12-04T20:30:00Z",
     "2026-12-04T21:30:00Z",
     "2026-12-04T22:30:00Z",
@@ -6400,7 +6399,6 @@
    "id": "lmu-advanced-one-stint-sprint-interlagos-2024",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-04T17:25:00Z",
     "2026-12-04T18:55:00Z",
     "2026-12-04T20:25:00Z",
     "2026-12-04T21:55:00Z",
@@ -6673,7 +6671,6 @@
    "id": "lmu-beginner-lmp3-fixed-sebring",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-04T17:30:00Z",
     "2026-12-04T18:15:00Z",
     "2026-12-04T19:00:00Z",
     "2026-12-04T19:45:00Z",
@@ -6798,7 +6795,6 @@
    "id": "lmu-beginner-logitech-mclaren-g-challenge-winter-q4-portimao-wec-2023",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-04T17:15:00Z",
     "2026-12-04T18:00:00Z",
     "2026-12-04T18:45:00Z",
     "2026-12-04T19:30:00Z",
@@ -7123,7 +7119,6 @@
    "id": "lmu-intermediate-prototype-classic-road-atlanta-2026",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-04T17:30:00Z",
     "2026-12-04T18:30:00Z",
     "2026-12-04T19:30:00Z",
     "2026-12-04T20:30:00Z",
@@ -7733,64 +7728,83 @@
    "carIds": [
     2413,
     2417,
+    2420,
     3380,
     3479,
+    4261,
+    4264,
+    4267,
     5399,
     5402,
     5411
    ],
    "cars": [
+    "Audi RS 5 DTM",
     "Audi RS 5 DTM 2014",
+    "Audi RS 5 DTM 2015",
     "Audi RS 5 DTM 2016",
     "BMW M3 DTM ",
+    "BMW M4 DTM 2015",
     "BMW M4 DTM 2016",
     "DTM Mercedes AMG C Coupe 14",
     "DTM Mercedes AMG C-Coup\u00e9",
-    "Mercedes-AMG C 63 DTM 2016"
+    "Mercedes-AMG C 63 DTM 2016",
+    "Mercedes-AMG C63 DTM"
    ],
    "classes": [
     "DTM 2013",
     "DTM 2014",
+    "DTM 2015",
     "DTM 2016"
    ],
    "durationMin": 15,
    "firstSeen": "2026-12-07T07:49:59Z",
    "game": "rr",
    "id": "rr-motorsport-arena-oschersleben-motorsport-arena-oschersleben-grand-prix",
-   "lastSeen": "2026-12-07T15:41:07Z",
+   "lastSeen": "2026-12-07T17:42:32Z",
    "leadSec": 256,
    "pool": {
     "carIds": {
-     "2413": "2026-12-07T15:41:07Z",
-     "2417": "2026-12-07T15:41:07Z",
-     "3380": "2026-12-07T15:41:07Z",
-     "3479": "2026-12-07T15:41:07Z",
-     "5399": "2026-12-07T15:41:07Z",
-     "5402": "2026-12-07T15:41:07Z",
-     "5411": "2026-12-07T15:41:07Z"
+     "2413": "2026-12-07T17:42:32Z",
+     "2417": "2026-12-07T17:42:32Z",
+     "2420": "2026-12-07T17:42:32Z",
+     "3380": "2026-12-07T17:42:32Z",
+     "3479": "2026-12-07T17:42:32Z",
+     "4261": "2026-12-07T17:42:32Z",
+     "4264": "2026-12-07T17:42:32Z",
+     "4267": "2026-12-07T17:42:32Z",
+     "5399": "2026-12-07T17:42:32Z",
+     "5402": "2026-12-07T17:42:32Z",
+     "5411": "2026-12-07T17:42:32Z"
     },
     "cars": {
-     "Audi RS 5 DTM 2014": "2026-12-07T15:41:07Z",
-     "Audi RS 5 DTM 2016": "2026-12-07T15:41:07Z",
-     "BMW M3 DTM ": "2026-12-07T15:41:07Z",
-     "BMW M4 DTM 2016": "2026-12-07T15:41:07Z",
-     "DTM Mercedes AMG C Coupe 14": "2026-12-07T15:41:07Z",
-     "DTM Mercedes AMG C-Coup\u00e9": "2026-12-07T15:41:07Z",
-     "Mercedes-AMG C 63 DTM 2016": "2026-12-07T15:41:07Z"
+     "Audi RS 5 DTM": "2026-12-07T17:42:32Z",
+     "Audi RS 5 DTM 2014": "2026-12-07T17:42:32Z",
+     "Audi RS 5 DTM 2015": "2026-12-07T17:42:32Z",
+     "Audi RS 5 DTM 2016": "2026-12-07T17:42:32Z",
+     "BMW M3 DTM ": "2026-12-07T17:42:32Z",
+     "BMW M4 DTM 2015": "2026-12-07T17:42:32Z",
+     "BMW M4 DTM 2016": "2026-12-07T17:42:32Z",
+     "DTM Mercedes AMG C Coupe 14": "2026-12-07T17:42:32Z",
+     "DTM Mercedes AMG C-Coup\u00e9": "2026-12-07T17:42:32Z",
+     "Mercedes-AMG C 63 DTM 2016": "2026-12-07T17:42:32Z",
+     "Mercedes-AMG C63 DTM": "2026-12-07T17:42:32Z"
     },
     "classes": {
-     "DTM 2013": "2026-12-07T15:41:07Z",
-     "DTM 2014": "2026-12-07T15:41:07Z",
-     "DTM 2016": "2026-12-07T15:41:07Z"
+     "DTM 2013": "2026-12-07T17:42:32Z",
+     "DTM 2014": "2026-12-07T17:42:32Z",
+     "DTM 2015": "2026-12-07T17:42:32Z",
+     "DTM 2016": "2026-12-07T17:42:32Z"
     }
    },
    "practiceMin": 5,
-   "servers": 1,
+   "servers": 3,
    "starts": [
     "2026-12-07T07:45:00Z",
-    "2026-12-07T15:45:00Z"
+    "2026-12-07T15:45:00Z",
+    "2026-12-07T17:45:00Z"
    ],
-   "title": "DTM 2013 + DTM 2014 + DTM 2016",
+   "title": "DTM 2013 + DTM 2014 + DTM 2015 + DTM 2016",
    "track": "Motorsport Arena Oschersleben - Motorsport Arena Oschersleben - Grand Prix",
    "trackId": 12505
   },
@@ -8180,17 +8194,17 @@
    "firstSeen": "2026-12-07T07:49:59Z",
    "game": "rr",
    "id": "rr-sepang-international-circuit-grand-prix",
-   "lastSeen": "2026-12-07T15:41:07Z",
+   "lastSeen": "2026-12-07T17:42:32Z",
    "leadSec": 256,
    "pool": {
     "carIds": {
-     "13394": "2026-12-07T15:41:07Z"
+     "13394": "2026-12-07T17:42:32Z"
     },
     "cars": {
-     "Alpine A110 Cup": "2026-12-07T15:41:07Z"
+     "Alpine A110 Cup": "2026-12-07T17:42:32Z"
     },
     "classes": {
-     "Alpine A110 Cup": "2026-12-07T15:41:07Z"
+     "Alpine A110 Cup": "2026-12-07T17:42:32Z"
     }
    },
    "practiceMin": 5,
@@ -8198,7 +8212,8 @@
    "starts": [
     "2026-12-07T07:30:00Z",
     "2026-12-07T13:30:00Z",
-    "2026-12-07T15:30:00Z"
+    "2026-12-07T15:30:00Z",
+    "2026-12-07T17:30:00Z"
    ],
    "title": "Alpine A110 Cup",
    "track": "Sepang International Circuit - Grand Prix",
@@ -8668,48 +8683,47 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-07T17:32:28Z",
+   "checked": "2026-12-07T17:42:32Z",
    "error": "no event cards found; the page layout may have changed",
    "lastOk": "2026-12-07T14:25:16Z",
    "ok": false
   },
   "ams2": {
-   "checked": "2026-12-07T16:41:48Z",
+   "checked": "2026-12-07T17:42:32Z",
    "found": 7,
-   "lastOk": "2026-12-07T16:41:48Z",
+   "lastOk": "2026-12-07T17:42:32Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-07T17:12:16Z",
+   "checked": "2026-12-07T17:42:32Z",
    "found": 38,
-   "lastOk": "2026-12-07T17:12:16Z",
+   "lastOk": "2026-12-07T17:42:32Z",
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-07T17:32:28Z",
+   "checked": "2026-12-07T17:42:32Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-07T17:32:28Z",
-   "feedUpdated": "2026-12-07T16:00:28Z",
+   "checked": "2026-12-07T17:42:32Z",
+   "feedUpdated": "2026-12-07T17:00:30Z",
    "found": 7,
-   "lastOk": "2026-12-07T17:32:28Z",
+   "lastOk": "2026-12-07T17:42:32Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-07T17:12:16Z",
-    "found": 3,
+    "checked": "2026-12-07T17:42:32Z",
+    "found": 2,
     "leadSec": {
-     "Aut\u00f3dromo Internazionale Enzo e Dino Ferrari - Grand Prix": 256,
-     "Mid-Ohio Sports Car Course - Chicane": 256,
-     "Road America - Grand Prix": 248
+     "Motorsport Arena Oschersleben - Motorsport Arena Oschersleben - Grand Prix": 256,
+     "Sepang International Circuit - Grand Prix": 256
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-07T17:32:28Z",
+ "updated": "2026-12-07T17:42:32Z",
  "version": 1
 }
