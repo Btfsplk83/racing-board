@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-12-07T01:43:28Z",
-  "lastOk": "2026-12-07T01:43:28Z",
+  "fetched": "2026-12-07T02:46:15Z",
+  "lastOk": "2026-12-07T02:46:15Z",
   "rows": [
    {
     "classes": [
@@ -224,8 +224,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-07T02:13:53Z",
-  "lastOk": "2026-12-07T02:13:53Z",
+  "fetched": "2026-12-07T02:46:15Z",
+  "lastOk": "2026-12-07T02:46:15Z",
   "rows": [
    {
     "cars": [
@@ -1849,10 +1849,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-07T02:20:00Z",
      "2026-12-07T04:20:00Z",
      "2026-12-07T06:20:00Z",
-     "2026-12-07T08:20:00Z"
+     "2026-12-07T08:20:00Z",
+     "2026-12-07T10:20:00Z"
     ],
     "title": "Open Wheel Championship",
     "track": "Okayama GP",
@@ -1914,10 +1914,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-07T02:20:00Z",
      "2026-12-07T04:20:00Z",
      "2026-12-07T06:20:00Z",
-     "2026-12-07T08:20:00Z"
+     "2026-12-07T08:20:00Z",
+     "2026-12-07T10:20:00Z"
     ],
     "title": "Mazda Cup",
     "track": "Interlagos LFM",
@@ -2211,8 +2211,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-12-07T00:59:56Z",
-  "fetched": "2026-12-07T01:43:28Z",
+  "feedUpdated": "2026-12-07T01:59:58Z",
+  "fetched": "2026-12-07T02:46:15Z",
   "series": [
    {
     "anchors": [
@@ -5710,8 +5710,8 @@
  "rrLeadSec": {
   "Circuit Zandvoort - Modern - Grand Prix": {
    "practiceMin": 5,
-   "sec": 248,
-   "seen": "2026-12-07T01:43:28Z"
+   "sec": 256,
+   "seen": "2026-12-07T02:46:15Z"
   },
   "Circuit Zolder - Grand Prix": {
    "practiceMin": 5,
@@ -5746,7 +5746,7 @@
   "Road America - Grand Prix": {
    "practiceMin": 5,
    "sec": 256,
-   "seen": "2026-12-07T00:42:45Z"
+   "seen": "2026-12-07T02:46:15Z"
   },
   "Salzburgring - Grand Prix": {
    "practiceMin": 5,
@@ -6547,7 +6547,6 @@
    "id": "lmu-beginner-lmgt3-fixed-fuji-wec-2023",
    "lastSeen": "2026-12-07T02:36:11Z",
    "starts": [
-    "2026-12-04T02:45:00Z",
     "2026-12-04T03:30:00Z",
     "2026-12-04T04:15:00Z",
     "2026-12-04T05:00:00Z",
@@ -7459,17 +7458,17 @@
    "firstSeen": "2026-11-17T03:58:39Z",
    "game": "rr",
    "id": "rr-circuit-zandvoort-modern-grand-prix",
-   "lastSeen": "2026-12-07T01:43:28Z",
-   "leadSec": 248,
+   "lastSeen": "2026-12-07T02:46:15Z",
+   "leadSec": 256,
    "pool": {
     "carIds": {
-     "7183": "2026-12-07T01:43:28Z"
+     "7183": "2026-12-07T02:46:15Z"
     },
     "cars": {
-     "AMG-Mercedes C-Klasse DTM": "2026-12-07T01:43:28Z"
+     "AMG-Mercedes C-Klasse DTM": "2026-12-07T02:46:15Z"
     },
     "classes": {
-     "C-Klasse DTM 2005": "2026-12-07T01:43:28Z"
+     "C-Klasse DTM 2005": "2026-12-07T02:46:15Z"
     }
    },
    "practiceMin": 5,
@@ -7499,7 +7498,8 @@
     "2026-12-06T14:45:00Z",
     "2026-12-06T23:45:00Z",
     "2026-12-07T00:45:00Z",
-    "2026-12-07T01:45:00Z"
+    "2026-12-07T01:45:00Z",
+    "2026-12-07T02:45:00Z"
    ],
    "title": "C-Klasse DTM 2005",
    "track": "Circuit Zandvoort - Modern - Grand Prix",
@@ -7840,17 +7840,17 @@
    "firstSeen": "2026-11-30T12:45:26Z",
    "game": "rr",
    "id": "rr-road-america-grand-prix",
-   "lastSeen": "2026-12-07T00:42:45Z",
+   "lastSeen": "2026-12-07T02:46:15Z",
    "leadSec": 256,
    "pool": {
     "carIds": {
-     "5051": "2026-12-07T00:42:45Z"
+     "5051": "2026-12-07T02:46:15Z"
     },
     "cars": {
-     "Tatuus F4": "2026-12-07T00:42:45Z"
+     "Tatuus F4": "2026-12-07T02:46:15Z"
     },
     "classes": {
-     "Tatuus F4 Cup": "2026-12-07T00:42:45Z"
+     "Tatuus F4 Cup": "2026-12-07T02:46:15Z"
     }
    },
    "practiceMin": 5,
@@ -7879,7 +7879,8 @@
     "2026-12-06T16:30:00Z",
     "2026-12-06T20:30:00Z",
     "2026-12-06T22:30:00Z",
-    "2026-12-07T00:30:00Z"
+    "2026-12-07T00:30:00Z",
+    "2026-12-07T02:30:00Z"
    ],
    "title": "Tatuus F4 Cup",
    "track": "Road America - Grand Prix",
@@ -8429,15 +8430,15 @@
    "ok": true
   },
   "ams2": {
-   "checked": "2026-12-07T01:43:28Z",
+   "checked": "2026-12-07T02:46:15Z",
    "found": 6,
-   "lastOk": "2026-12-07T01:43:28Z",
+   "lastOk": "2026-12-07T02:46:15Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-07T02:13:53Z",
+   "checked": "2026-12-07T02:46:15Z",
    "found": 38,
-   "lastOk": "2026-12-07T02:13:53Z",
+   "lastOk": "2026-12-07T02:46:15Z",
    "ok": true
   },
   "lmu": {
@@ -8447,27 +8448,23 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-07T02:36:11Z",
-   "feedUpdated": "2026-12-07T00:59:56Z",
+   "checked": "2026-12-07T02:46:15Z",
+   "feedUpdated": "2026-12-07T01:59:58Z",
    "found": 7,
-   "lastOk": "2026-12-07T02:36:11Z",
+   "lastOk": "2026-12-07T02:46:15Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-07T02:13:53Z",
-    "found": 4,
+    "checked": "2026-12-07T02:46:15Z",
+    "found": 2,
     "leadSec": {
-     "Circuit de Spa-Francorchamps - Modern - Grand Prix": 256,
-     "N\u00fcrburgring - Nordschleife - NLS": 245,
-     "Silverstone Circuit - 2001 - National": 256,
-     "Silverstone Circuit - Modern - Grand Prix": 256
+     "Circuit Zandvoort - Modern - Grand Prix": 256,
+     "Road America - Grand Prix": 256
     },
-    "mismatch": [
-     "Circuit de Spa-Francorchamps - Modern - Grand Prix 01:45Z"
-    ]
+    "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-07T02:36:11Z",
+ "updated": "2026-12-07T02:46:15Z",
  "version": 1
 }
