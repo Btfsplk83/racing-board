@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-12-07T13:39:35Z",
-  "lastOk": "2026-12-07T13:39:35Z",
+  "fetched": "2026-12-07T14:40:24Z",
+  "lastOk": "2026-12-07T14:40:24Z",
   "rows": [
    {
     "classes": [
@@ -267,8 +267,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-07T14:10:06Z",
-  "lastOk": "2026-12-07T14:10:06Z",
+  "fetched": "2026-12-07T14:40:24Z",
+  "lastOk": "2026-12-07T14:40:24Z",
   "rows": [
    {
     "cars": [
@@ -1892,10 +1892,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-07T14:20:00Z",
      "2026-12-07T16:20:00Z",
      "2026-12-07T18:20:00Z",
-     "2026-12-07T20:20:00Z"
+     "2026-12-07T20:20:00Z",
+     "2026-12-07T22:20:00Z"
     ],
     "title": "Open Wheel Championship",
     "track": "Okayama GP",
@@ -1957,10 +1957,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-07T14:20:00Z",
      "2026-12-07T16:20:00Z",
      "2026-12-07T18:20:00Z",
-     "2026-12-07T20:20:00Z"
+     "2026-12-07T20:20:00Z",
+     "2026-12-07T22:20:00Z"
     ],
     "title": "Mazda Cup",
     "track": "Interlagos LFM",
@@ -2254,8 +2254,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-12-07T13:00:22Z",
-  "fetched": "2026-12-07T13:39:35Z",
+  "feedUpdated": "2026-12-07T14:00:24Z",
+  "fetched": "2026-12-07T14:40:24Z",
   "series": [
    {
     "anchors": [
@@ -5796,6 +5796,11 @@
    "sec": 245,
    "seen": "2026-12-07T02:13:53Z"
   },
+  "Red Bull Ring Spielberg - Grand Prix Circuit": {
+   "practiceMin": 5,
+   "sec": 256,
+   "seen": "2026-12-07T14:40:24Z"
+  },
   "Road America - Grand Prix": {
    "practiceMin": 5,
    "sec": 256,
@@ -5873,7 +5878,6 @@
    "kind": "Quick Race",
    "lastSeen": "2026-12-07T14:25:16Z",
    "starts": [
-    "2026-12-04T14:30:00Z",
     "2026-12-04T15:10:00Z",
     "2026-12-04T15:50:00Z",
     "2026-12-04T16:30:00Z",
@@ -6161,7 +6165,6 @@
    "kind": "Quick Race",
    "lastSeen": "2026-12-07T14:25:16Z",
    "starts": [
-    "2026-12-04T14:30:00Z",
     "2026-12-04T15:30:00Z",
     "2026-12-04T16:30:00Z",
     "2026-12-04T17:30:00Z",
@@ -6241,7 +6244,6 @@
    "kind": "Quick Race",
    "lastSeen": "2026-12-07T14:25:16Z",
    "starts": [
-    "2026-12-04T14:30:00Z",
     "2026-12-04T15:00:00Z",
     "2026-12-04T15:30:00Z",
     "2026-12-04T16:00:00Z",
@@ -6694,7 +6696,6 @@
    "id": "lmu-beginner-lmp3-fixed-sebring",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-04T14:30:00Z",
     "2026-12-04T15:15:00Z",
     "2026-12-04T16:00:00Z",
     "2026-12-04T16:45:00Z",
@@ -7157,7 +7158,6 @@
    "id": "lmu-intermediate-prototype-classic-road-atlanta-2026",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-04T14:30:00Z",
     "2026-12-04T15:30:00Z",
     "2026-12-04T16:30:00Z",
     "2026-12-04T17:30:00Z",
@@ -7862,6 +7862,42 @@
    "track": "N\u00fcrburgring - Nordschleife - NLS",
    "trackId": 2812
   },
+  "rr-red-bull-ring-spielberg-grand-prix-circuit": {
+   "carIds": [
+    5051
+   ],
+   "cars": [
+    "Tatuus F4"
+   ],
+   "classes": [
+    "Tatuus F4 Cup"
+   ],
+   "durationMin": 15,
+   "firstSeen": "2026-12-07T14:40:24Z",
+   "game": "rr",
+   "id": "rr-red-bull-ring-spielberg-grand-prix-circuit",
+   "lastSeen": "2026-12-07T14:40:24Z",
+   "leadSec": 256,
+   "pool": {
+    "carIds": {
+     "5051": "2026-12-07T14:40:24Z"
+    },
+    "cars": {
+     "Tatuus F4": "2026-12-07T14:40:24Z"
+    },
+    "classes": {
+     "Tatuus F4 Cup": "2026-12-07T14:40:24Z"
+    }
+   },
+   "practiceMin": 5,
+   "servers": 3,
+   "starts": [
+    "2026-12-07T14:30:00Z"
+   ],
+   "title": "Tatuus F4 Cup",
+   "track": "Red Bull Ring Spielberg - Grand Prix Circuit",
+   "trackId": 2521
+  },
   "rr-road-america-grand-prix": {
    "carIds": [
     9603,
@@ -7964,7 +8000,6 @@
    "practiceMin": 5,
    "servers": 3,
    "starts": [
-    "2026-12-04T14:30:00Z",
     "2026-12-04T20:30:00Z",
     "2026-12-04T22:30:00Z",
     "2026-12-05T00:30:00Z",
@@ -8568,46 +8603,46 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-07T14:25:16Z",
-   "found": 5,
+   "checked": "2026-12-07T14:40:24Z",
+   "error": "no event cards found; the page layout may have changed",
    "lastOk": "2026-12-07T14:25:16Z",
-   "ok": true
+   "ok": false
   },
   "ams2": {
-   "checked": "2026-12-07T13:39:35Z",
+   "checked": "2026-12-07T14:40:24Z",
    "found": 7,
-   "lastOk": "2026-12-07T13:39:35Z",
+   "lastOk": "2026-12-07T14:40:24Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-07T14:10:06Z",
+   "checked": "2026-12-07T14:40:24Z",
    "found": 38,
-   "lastOk": "2026-12-07T14:10:06Z",
+   "lastOk": "2026-12-07T14:40:24Z",
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-07T14:30:20Z",
+   "checked": "2026-12-07T14:40:24Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-07T14:30:20Z",
-   "feedUpdated": "2026-12-07T13:00:22Z",
+   "checked": "2026-12-07T14:40:24Z",
+   "feedUpdated": "2026-12-07T14:00:24Z",
    "found": 7,
-   "lastOk": "2026-12-07T14:30:20Z",
+   "lastOk": "2026-12-07T14:40:24Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-07T14:10:06Z",
+    "checked": "2026-12-07T14:40:24Z",
     "found": 1,
     "leadSec": {
-     "Road America - Grand Prix": 256
+     "Red Bull Ring Spielberg - Grand Prix Circuit": 256
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-07T14:30:20Z",
+ "updated": "2026-12-07T14:40:24Z",
  "version": 1
 }
