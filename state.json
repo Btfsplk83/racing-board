@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-12-08T06:37:04Z",
-  "lastOk": "2026-12-08T06:37:04Z",
+  "fetched": "2026-12-08T07:37:50Z",
+  "lastOk": "2026-12-08T07:37:50Z",
   "rows": [
    {
     "classes": [
@@ -225,8 +225,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-08T07:07:32Z",
-  "lastOk": "2026-12-08T07:07:32Z",
+  "fetched": "2026-12-08T07:37:50Z",
+  "lastOk": "2026-12-08T07:37:50Z",
   "rows": [
    {
     "cars": [
@@ -2210,8 +2210,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-12-08T06:00:56Z",
-  "fetched": "2026-12-08T06:37:04Z",
+  "feedUpdated": "2026-12-08T07:00:58Z",
+  "fetched": "2026-12-08T07:37:50Z",
   "series": [
    {
     "anchors": [
@@ -5775,7 +5775,7 @@
   "Sepang International Circuit - Grand Prix": {
    "practiceMin": 5,
    "sec": 256,
-   "seen": "2026-12-08T05:36:18Z"
+   "seen": "2026-12-08T07:37:50Z"
   },
   "Silverstone Circuit - 2001 - National": {
    "practiceMin": 5,
@@ -5885,23 +5885,6 @@
    "track": "Nurburgring - Gp Strecke",
    "url": "https://acevo.gg/events/29668"
   },
-  "acevo-gt3-sprint-cup-suzuka-gp": {
-   "classes": [
-    "GT3"
-   ],
-   "durationMin": 28,
-   "firstSeen": "2026-11-27T16:10:48Z",
-   "format": "P 3 min \u00b7 Q 5 min \u00b7 R 20 min",
-   "free": true,
-   "game": "acevo",
-   "id": "acevo-gt3-sprint-cup-suzuka-gp",
-   "kind": "Championship",
-   "lastSeen": "2026-11-30T07:31:18Z",
-   "starts": [],
-   "title": "GT3 Sprint Cup",
-   "track": "Suzuka - GP",
-   "url": "https://acevo.gg/events/28542"
-  },
   "acevo-gt3-sprint-cup-watkins-glen-international-gp": {
    "classes": [
     "GT3"
@@ -5970,23 +5953,6 @@
    "title": "GT3 Sprint Cup",
    "track": "Watkins Glen International - GP",
    "url": "https://acevo.gg/events/28542"
-  },
-  "acevo-gt4-super-sprint-imola-gp": {
-   "classes": [
-    "GT4"
-   ],
-   "durationMin": 28,
-   "firstSeen": "2026-11-27T16:10:48Z",
-   "format": "P 3 min \u00b7 Q 5 min \u00b7 R 20 min",
-   "free": true,
-   "game": "acevo",
-   "id": "acevo-gt4-super-sprint-imola-gp",
-   "kind": "Quick Race",
-   "lastSeen": "2026-11-30T07:31:18Z",
-   "starts": [],
-   "title": "GT4 Super Sprint",
-   "track": "Imola - GP",
-   "url": "https://acevo.gg/events/27217"
   },
   "acevo-roadster-challenge-kyalami-gp": {
    "classes": [
@@ -6069,7 +6035,6 @@
    "kind": "Quick Race",
    "lastSeen": "2026-12-07T14:25:16Z",
    "starts": [
-    "2026-12-05T07:30:00Z",
     "2026-12-05T08:30:00Z",
     "2026-12-05T09:30:00Z",
     "2026-12-05T12:30:00Z",
@@ -6208,7 +6173,6 @@
    "id": "lmu-advanced-elms-super-60-fuji-wec-2023",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-05T07:25:00Z",
     "2026-12-05T08:55:00Z",
     "2026-12-05T10:25:00Z",
     "2026-12-05T11:55:00Z",
@@ -6394,7 +6358,6 @@
    "id": "lmu-beginner-lmgt3-fixed-fuji-wec-2023",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-05T07:15:00Z",
     "2026-12-05T08:00:00Z",
     "2026-12-05T08:45:00Z",
     "2026-12-05T09:30:00Z",
@@ -6609,7 +6572,6 @@
    "id": "lmu-beginner-logitech-mclaren-g-challenge-winter-q4-portimao-wec-2023",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-05T07:30:00Z",
     "2026-12-05T08:15:00Z",
     "2026-12-05T09:00:00Z",
     "2026-12-05T09:45:00Z",
@@ -6804,7 +6766,6 @@
    "id": "lmu-intermediate-lmgt3-sprint-cup-paul-ricard-2025",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-05T07:10:00Z",
     "2026-12-05T08:10:00Z",
     "2026-12-05T09:10:00Z",
     "2026-12-05T10:10:00Z",
@@ -6890,7 +6851,6 @@
    "id": "lmu-intermediate-prototype-classic-road-atlanta-2026",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-05T07:30:00Z",
     "2026-12-05T08:30:00Z",
     "2026-12-05T09:30:00Z",
     "2026-12-05T10:30:00Z",
@@ -7752,17 +7712,17 @@
    "firstSeen": "2026-12-07T07:49:59Z",
    "game": "rr",
    "id": "rr-sepang-international-circuit-grand-prix",
-   "lastSeen": "2026-12-08T05:36:18Z",
+   "lastSeen": "2026-12-08T07:37:50Z",
    "leadSec": 256,
    "pool": {
     "carIds": {
-     "13394": "2026-12-08T05:36:18Z"
+     "13394": "2026-12-08T07:37:50Z"
     },
     "cars": {
-     "Alpine A110 Cup": "2026-12-08T05:36:18Z"
+     "Alpine A110 Cup": "2026-12-08T07:37:50Z"
     },
     "classes": {
-     "Alpine A110 Cup": "2026-12-08T05:36:18Z"
+     "Alpine A110 Cup": "2026-12-08T07:37:50Z"
     }
    },
    "practiceMin": 5,
@@ -7773,7 +7733,8 @@
     "2026-12-07T15:30:00Z",
     "2026-12-07T17:30:00Z",
     "2026-12-08T03:30:00Z",
-    "2026-12-08T05:30:00Z"
+    "2026-12-08T05:30:00Z",
+    "2026-12-08T07:30:00Z"
    ],
    "title": "Alpine A110 Cup",
    "track": "Sepang International Circuit - Grand Prix",
@@ -7845,7 +7806,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-05T07:15:00Z",
     "2026-12-05T16:15:00Z",
     "2026-12-06T12:15:00Z",
     "2026-12-06T14:15:00Z",
@@ -8051,7 +8011,6 @@
    "practiceMin": 5,
    "servers": 2,
    "starts": [
-    "2026-12-05T07:30:00Z",
     "2026-12-05T13:30:00Z",
     "2026-12-05T15:30:00Z",
     "2026-12-05T17:30:00Z",
@@ -8077,46 +8036,46 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-08T07:07:32Z",
+   "checked": "2026-12-08T07:37:50Z",
    "error": "no event cards found; the page layout may have changed",
    "lastOk": "2026-12-07T14:25:16Z",
    "ok": false
   },
   "ams2": {
-   "checked": "2026-12-08T06:37:04Z",
+   "checked": "2026-12-08T07:37:50Z",
    "found": 6,
-   "lastOk": "2026-12-08T06:37:04Z",
+   "lastOk": "2026-12-08T07:37:50Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-08T07:07:32Z",
+   "checked": "2026-12-08T07:37:50Z",
    "found": 38,
-   "lastOk": "2026-12-08T07:07:32Z",
+   "lastOk": "2026-12-08T07:37:50Z",
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-08T07:07:32Z",
+   "checked": "2026-12-08T07:37:50Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-08T07:07:32Z",
-   "feedUpdated": "2026-12-08T06:00:56Z",
+   "checked": "2026-12-08T07:37:50Z",
+   "feedUpdated": "2026-12-08T07:00:58Z",
    "found": 7,
-   "lastOk": "2026-12-08T07:07:32Z",
+   "lastOk": "2026-12-08T07:37:50Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-08T07:07:32Z",
+    "checked": "2026-12-08T07:37:50Z",
     "found": 1,
     "leadSec": {
-     "Road America - Grand Prix": 256
+     "Sepang International Circuit - Grand Prix": 256
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-08T07:07:32Z",
+ "updated": "2026-12-08T07:37:50Z",
  "version": 1
 }
