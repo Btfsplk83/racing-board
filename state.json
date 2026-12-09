@@ -5920,7 +5920,7 @@
    "game": "acevo",
    "id": "acevo-gp-evo-suzuka-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-09T17:59:51Z",
+   "lastSeen": "2026-12-09T18:15:20Z",
    "starts": [
     "2026-12-09T15:45:00Z",
     "2026-12-09T19:45:00Z",
@@ -5941,7 +5941,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-09T17:59:51Z",
+   "lastSeen": "2026-12-09T18:15:20Z",
    "starts": [
     "2026-12-09T15:00:00Z",
     "2026-12-09T15:30:00Z",
@@ -5970,7 +5970,6 @@
    "kind": "Championship",
    "lastSeen": "2026-12-07T14:25:16Z",
    "starts": [
-    "2026-12-06T18:10:00Z",
     "2026-12-06T18:50:00Z",
     "2026-12-06T20:50:00Z",
     "2026-12-06T21:30:00Z",
@@ -6003,7 +6002,7 @@
    "game": "acevo",
    "id": "acevo-hot-hatch-heats-brands-hatch-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-09T17:59:51Z",
+   "lastSeen": "2026-12-09T18:15:20Z",
    "starts": [
     "2026-12-09T17:45:00Z",
     "2026-12-09T21:45:00Z",
@@ -6024,7 +6023,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-road-atlanta-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-09T17:59:51Z",
+   "lastSeen": "2026-12-09T18:15:20Z",
    "starts": [
     "2026-12-11T14:00:00Z",
     "2026-12-11T17:00:00Z"
@@ -6046,7 +6045,6 @@
    "kind": "Championship",
    "lastSeen": "2026-12-07T14:25:16Z",
    "starts": [
-    "2026-12-06T18:15:00Z",
     "2026-12-06T20:45:00Z",
     "2026-12-06T21:15:00Z",
     "2026-12-06T21:45:00Z",
@@ -6076,7 +6074,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-mount-panorama-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-09T17:59:51Z",
+   "lastSeen": "2026-12-09T18:15:20Z",
    "starts": [
     "2026-12-09T15:15:00Z",
     "2026-12-09T15:45:00Z",
@@ -6085,7 +6083,8 @@
     "2026-12-09T17:15:00Z",
     "2026-12-09T17:45:00Z",
     "2026-12-09T18:15:00Z",
-    "2026-12-09T18:45:00Z"
+    "2026-12-09T18:45:00Z",
+    "2026-12-09T19:15:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Mount Panorama - GP",
@@ -6102,7 +6101,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-09T17:59:51Z",
+   "lastSeen": "2026-12-09T18:15:20Z",
    "starts": [
     "2026-12-06T18:30:00Z",
     "2026-12-06T19:30:00Z",
@@ -6142,7 +6141,6 @@
    "kind": "Quick Race",
    "lastSeen": "2026-12-07T14:25:16Z",
    "starts": [
-    "2026-12-06T18:00:00Z",
     "2026-12-06T18:30:00Z",
     "2026-12-06T21:00:00Z",
     "2026-12-06T21:30:00Z",
@@ -6315,7 +6313,6 @@
    "id": "lmu-beginner-lmp3-fixed-sebring",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-06T18:15:00Z",
     "2026-12-06T19:00:00Z",
     "2026-12-06T19:45:00Z",
     "2026-12-06T20:30:00Z",
@@ -6366,7 +6363,6 @@
    "id": "lmu-beginner-logitech-mclaren-g-challenge-winter-q4-portimao-wec-2023",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-06T18:00:00Z",
     "2026-12-06T18:45:00Z",
     "2026-12-06T19:30:00Z",
     "2026-12-06T20:15:00Z",
@@ -6459,7 +6455,6 @@
    "id": "lmu-intermediate-lmgt3-sprint-cup-paul-ricard-2025",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-06T18:10:00Z",
     "2026-12-06T19:10:00Z",
     "2026-12-06T20:10:00Z",
     "2026-12-06T21:10:00Z",
@@ -7652,9 +7647,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-09T17:59:51Z",
+   "checked": "2026-12-09T18:15:20Z",
    "found": 6,
-   "lastOk": "2026-12-09T17:59:51Z",
+   "lastOk": "2026-12-09T18:15:20Z",
    "ok": true
   },
   "ams2": {
@@ -7670,16 +7665,16 @@
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-09T17:59:51Z",
+   "checked": "2026-12-09T18:15:20Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-09T17:59:51Z",
+   "checked": "2026-12-09T18:15:20Z",
    "feedUpdated": "2026-12-09T17:02:05Z",
    "found": 7,
-   "lastOk": "2026-12-09T17:59:51Z",
+   "lastOk": "2026-12-09T18:15:20Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-09T17:59:51Z",
@@ -7694,6 +7689,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-09T17:59:51Z",
+ "updated": "2026-12-09T18:15:20Z",
  "version": 1
 }
