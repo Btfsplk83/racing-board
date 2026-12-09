@@ -5918,11 +5918,12 @@
    "game": "acevo",
    "id": "acevo-gp-evo-suzuka-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-09T19:31:10Z",
+   "lastSeen": "2026-12-09T19:46:19Z",
    "starts": [
     "2026-12-09T15:45:00Z",
     "2026-12-09T19:45:00Z",
-    "2026-12-09T23:45:00Z"
+    "2026-12-09T23:45:00Z",
+    "2026-12-10T11:45:00Z"
    ],
    "title": "GP EVO",
    "track": "Suzuka - GP",
@@ -5939,7 +5940,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-09T19:31:10Z",
+   "lastSeen": "2026-12-09T19:46:19Z",
    "starts": [
     "2026-12-09T15:00:00Z",
     "2026-12-09T15:30:00Z",
@@ -6002,7 +6003,7 @@
    "game": "acevo",
    "id": "acevo-hot-hatch-heats-brands-hatch-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-09T19:31:10Z",
+   "lastSeen": "2026-12-09T19:46:19Z",
    "starts": [
     "2026-12-09T17:45:00Z",
     "2026-12-09T21:45:00Z",
@@ -6023,7 +6024,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-road-atlanta-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-09T19:31:10Z",
+   "lastSeen": "2026-12-09T19:46:19Z",
    "starts": [
     "2026-12-11T14:00:00Z",
     "2026-12-11T17:00:00Z"
@@ -6074,7 +6075,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-mount-panorama-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-09T19:31:10Z",
+   "lastSeen": "2026-12-09T19:46:19Z",
    "starts": [
     "2026-12-09T15:15:00Z",
     "2026-12-09T15:45:00Z",
@@ -6086,7 +6087,8 @@
     "2026-12-09T18:45:00Z",
     "2026-12-09T19:15:00Z",
     "2026-12-09T19:45:00Z",
-    "2026-12-09T20:15:00Z"
+    "2026-12-09T20:15:00Z",
+    "2026-12-09T20:45:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Mount Panorama - GP",
@@ -6103,7 +6105,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-09T19:31:10Z",
+   "lastSeen": "2026-12-09T19:46:19Z",
    "starts": [
     "2026-12-06T21:30:00Z",
     "2026-12-06T22:30:00Z",
@@ -6308,7 +6310,6 @@
    "id": "lmu-beginner-lmp3-fixed-sebring",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-06T19:45:00Z",
     "2026-12-06T20:30:00Z",
     "2026-12-06T21:15:00Z",
     "2026-12-06T22:00:00Z",
@@ -7650,9 +7651,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-09T19:31:10Z",
+   "checked": "2026-12-09T19:46:19Z",
    "found": 6,
-   "lastOk": "2026-12-09T19:31:10Z",
+   "lastOk": "2026-12-09T19:46:19Z",
    "ok": true
   },
   "ams2": {
@@ -7668,16 +7669,16 @@
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-09T19:31:10Z",
+   "checked": "2026-12-09T19:46:19Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-09T19:31:10Z",
+   "checked": "2026-12-09T19:46:19Z",
    "feedUpdated": "2026-12-09T18:02:07Z",
    "found": 7,
-   "lastOk": "2026-12-09T19:31:10Z",
+   "lastOk": "2026-12-09T19:46:19Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-09T19:31:10Z",
@@ -7692,6 +7693,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-09T19:31:10Z",
+ "updated": "2026-12-09T19:46:19Z",
  "version": 1
 }
