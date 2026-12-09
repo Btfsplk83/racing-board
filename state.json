@@ -229,8 +229,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-09T17:59:51Z",
-  "lastOk": "2026-12-09T17:59:51Z",
+  "fetched": "2026-12-09T18:30:26Z",
+  "lastOk": "2026-12-09T18:30:26Z",
   "rows": [
    {
     "cars": [
@@ -263,10 +263,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-09T18:30:00Z",
      "2026-12-09T19:15:00Z",
      "2026-12-09T22:15:00Z",
-     "2026-12-09T23:00:00Z"
+     "2026-12-09T23:00:00Z",
+     "2026-12-09T23:45:00Z"
     ],
     "title": "Daily Tin Top",
     "track": "Bathurst 2020",
@@ -993,12 +993,14 @@
     "license": "Rookie, SR D3",
     "source": "lfm",
     "starts": [
-     "2026-12-09T18:00:00Z"
+     "2026-12-16T16:00:00Z",
+     "2026-12-16T17:00:00Z",
+     "2026-12-16T18:00:00Z"
     ],
     "title": "Eifel Sprint Cup",
     "track": "Nordschleife / NLS",
     "url": "https://lowfuelmotorsport.com/series/s24-r3e-nos-sprint",
-    "week": 9
+    "week": 10
    },
    {
     "cars": [
@@ -1527,10 +1529,10 @@
     "license": "Rookie, SR F",
     "source": "lfm",
     "starts": [
-     "2026-12-09T18:15:00Z",
      "2026-12-09T19:15:00Z",
      "2026-12-09T20:15:00Z",
-     "2026-12-09T21:15:00Z"
+     "2026-12-09T21:15:00Z",
+     "2026-12-11T18:15:00Z"
     ],
     "title": "TOSS [BETA]",
     "track": "Monza / GP",
@@ -1905,10 +1907,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-09T18:20:00Z",
      "2026-12-09T20:20:00Z",
      "2026-12-09T22:20:00Z",
-     "2026-12-10T00:20:00Z"
+     "2026-12-10T00:20:00Z",
+     "2026-12-10T02:20:00Z"
     ],
     "title": "Open Wheel Championship",
     "track": "Okayama GP",
@@ -1970,10 +1972,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-09T18:20:00Z",
      "2026-12-09T20:20:00Z",
      "2026-12-09T22:20:00Z",
-     "2026-12-10T00:20:00Z"
+     "2026-12-10T00:20:00Z",
+     "2026-12-10T02:20:00Z"
     ],
     "title": "Mazda Cup",
     "track": "Interlagos LFM",
@@ -5766,7 +5768,7 @@
   "Aut\u00f3dromo Internazionale Enzo e Dino Ferrari - Grand Prix": {
    "practiceMin": 5,
    "sec": 256,
-   "seen": "2026-12-09T17:29:37Z"
+   "seen": "2026-12-09T18:30:26Z"
   },
   "Circuit Zandvoort - Modern - Grand Prix": {
    "practiceMin": 5,
@@ -5811,12 +5813,12 @@
   "N\u00fcrburgring - Nordschleife - NLS": {
    "practiceMin": 10,
    "sec": 248,
-   "seen": "2026-12-09T17:59:51Z"
+   "seen": "2026-12-09T18:30:26Z"
   },
   "Red Bull Ring Spielberg - Grand Prix Circuit": {
    "practiceMin": 5,
    "sec": 256,
-   "seen": "2026-12-09T16:28:57Z"
+   "seen": "2026-12-09T18:30:26Z"
   },
   "Road America - Grand Prix": {
    "practiceMin": 5,
@@ -5892,7 +5894,6 @@
    "kind": "Quick Race",
    "lastSeen": "2026-12-07T14:25:16Z",
    "starts": [
-    "2026-12-06T18:30:00Z",
     "2026-12-06T21:10:00Z",
     "2026-12-06T21:50:00Z",
     "2026-12-06T22:30:00Z",
@@ -5920,7 +5921,7 @@
    "game": "acevo",
    "id": "acevo-gp-evo-suzuka-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-09T18:15:20Z",
+   "lastSeen": "2026-12-09T18:30:26Z",
    "starts": [
     "2026-12-09T15:45:00Z",
     "2026-12-09T19:45:00Z",
@@ -5941,7 +5942,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-09T18:15:20Z",
+   "lastSeen": "2026-12-09T18:30:26Z",
    "starts": [
     "2026-12-09T15:00:00Z",
     "2026-12-09T15:30:00Z",
@@ -5951,7 +5952,8 @@
     "2026-12-09T17:30:00Z",
     "2026-12-09T18:00:00Z",
     "2026-12-09T18:30:00Z",
-    "2026-12-09T19:00:00Z"
+    "2026-12-09T19:00:00Z",
+    "2026-12-09T19:30:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Nurburgring - Gp Strecke",
@@ -6002,7 +6004,7 @@
    "game": "acevo",
    "id": "acevo-hot-hatch-heats-brands-hatch-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-09T18:15:20Z",
+   "lastSeen": "2026-12-09T18:30:26Z",
    "starts": [
     "2026-12-09T17:45:00Z",
     "2026-12-09T21:45:00Z",
@@ -6023,7 +6025,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-road-atlanta-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-09T18:15:20Z",
+   "lastSeen": "2026-12-09T18:30:26Z",
    "starts": [
     "2026-12-11T14:00:00Z",
     "2026-12-11T17:00:00Z"
@@ -6074,7 +6076,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-mount-panorama-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-09T18:15:20Z",
+   "lastSeen": "2026-12-09T18:30:26Z",
    "starts": [
     "2026-12-09T15:15:00Z",
     "2026-12-09T15:45:00Z",
@@ -6101,9 +6103,8 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-09T18:15:20Z",
+   "lastSeen": "2026-12-09T18:30:26Z",
    "starts": [
-    "2026-12-06T18:30:00Z",
     "2026-12-06T19:30:00Z",
     "2026-12-06T21:30:00Z",
     "2026-12-06T22:30:00Z",
@@ -6122,7 +6123,8 @@
     "2026-12-07T15:30:00Z",
     "2026-12-09T16:30:00Z",
     "2026-12-09T18:30:00Z",
-    "2026-12-09T20:30:00Z"
+    "2026-12-09T20:30:00Z",
+    "2026-12-09T22:30:00Z"
    ],
    "title": "The Ring",
    "track": "Nurburgring - 24h",
@@ -6141,7 +6143,6 @@
    "kind": "Quick Race",
    "lastSeen": "2026-12-07T14:25:16Z",
    "starts": [
-    "2026-12-06T18:30:00Z",
     "2026-12-06T21:00:00Z",
     "2026-12-06T21:30:00Z",
     "2026-12-06T22:00:00Z",
@@ -6231,7 +6232,6 @@
    "id": "lmu-advanced-wec-xperience-silverstone-2025",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-06T18:25:00Z",
     "2026-12-06T19:55:00Z",
     "2026-12-06T21:25:00Z",
     "2026-12-06T22:55:00Z",
@@ -6262,7 +6262,6 @@
    "id": "lmu-beginner-lmgt3-fixed-fuji-wec-2023",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-06T18:30:00Z",
     "2026-12-06T19:15:00Z",
     "2026-12-06T20:00:00Z",
     "2026-12-06T20:45:00Z",
@@ -6495,7 +6494,6 @@
    "id": "lmu-intermediate-prototype-classic-road-atlanta-2026",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-06T18:30:00Z",
     "2026-12-06T19:30:00Z",
     "2026-12-06T20:30:00Z",
     "2026-12-06T21:30:00Z",
@@ -6561,35 +6559,35 @@
    "firstSeen": "2026-12-07T07:19:43Z",
    "game": "rr",
    "id": "rr-aut-dromo-internazionale-enzo-e-dino-ferrari-grand-prix",
-   "lastSeen": "2026-12-09T17:29:37Z",
+   "lastSeen": "2026-12-09T18:30:26Z",
    "leadSec": 256,
    "pool": {
     "carIds": {
-     "12556": "2026-12-09T17:29:37Z",
-     "12561": "2026-12-09T17:29:37Z",
-     "12652": "2026-12-09T17:29:37Z",
-     "12829": "2026-12-09T17:29:37Z",
-     "13049": "2026-12-09T17:29:37Z",
-     "13065": "2026-12-09T17:29:37Z",
-     "13183": "2026-12-09T17:29:37Z",
-     "13539": "2026-12-09T17:29:37Z",
-     "13548": "2026-12-09T17:29:37Z",
-     "8645": "2026-12-09T17:29:37Z"
+     "12556": "2026-12-09T18:30:26Z",
+     "12561": "2026-12-09T18:30:26Z",
+     "12652": "2026-12-09T18:30:26Z",
+     "12829": "2026-12-09T18:30:26Z",
+     "13049": "2026-12-09T18:30:26Z",
+     "13065": "2026-12-09T18:30:26Z",
+     "13183": "2026-12-09T18:30:26Z",
+     "13539": "2026-12-09T18:30:26Z",
+     "13548": "2026-12-09T18:30:26Z",
+     "8645": "2026-12-09T18:30:26Z"
     },
     "cars": {
-     "Alfa Romeo 156 Super Touring": "2026-12-09T17:29:37Z",
-     "Audi A4 Super Touring 1995": "2026-12-09T17:29:37Z",
-     "BMW 320i E36 Super Touring": "2026-12-09T17:29:37Z",
-     "Ford Mondeo Super Touring": "2026-12-09T17:29:37Z",
-     "Honda Accord Super Touring": "2026-12-09T17:29:37Z",
-     "Opel Vectra Super Touring": "2026-12-09T17:29:37Z",
-     "Peugeot 406 Super Touring 1998": "2026-12-09T17:29:37Z",
-     "Renault Laguna Super Touring": "2026-12-09T17:29:37Z",
-     "Volvo 850 Super Touring": "2026-12-09T17:29:37Z",
-     "Volvo S40 Super Touring": "2026-12-09T17:29:37Z"
+     "Alfa Romeo 156 Super Touring": "2026-12-09T18:30:26Z",
+     "Audi A4 Super Touring 1995": "2026-12-09T18:30:26Z",
+     "BMW 320i E36 Super Touring": "2026-12-09T18:30:26Z",
+     "Ford Mondeo Super Touring": "2026-12-09T18:30:26Z",
+     "Honda Accord Super Touring": "2026-12-09T18:30:26Z",
+     "Opel Vectra Super Touring": "2026-12-09T18:30:26Z",
+     "Peugeot 406 Super Touring 1998": "2026-12-09T18:30:26Z",
+     "Renault Laguna Super Touring": "2026-12-09T18:30:26Z",
+     "Volvo 850 Super Touring": "2026-12-09T18:30:26Z",
+     "Volvo S40 Super Touring": "2026-12-09T18:30:26Z"
     },
     "classes": {
-     "Super Touring": "2026-12-09T17:29:37Z"
+     "Super Touring": "2026-12-09T18:30:26Z"
     }
    },
    "practiceMin": 5,
@@ -6611,7 +6609,8 @@
     "2026-12-09T07:15:00Z",
     "2026-12-09T15:15:00Z",
     "2026-12-09T16:15:00Z",
-    "2026-12-09T17:15:00Z"
+    "2026-12-09T17:15:00Z",
+    "2026-12-09T18:15:00Z"
    ],
    "title": "Super Touring",
    "track": "Aut\u00f3dromo Internazionale Enzo e Dino Ferrari - Grand Prix",
@@ -7121,19 +7120,19 @@
    "firstSeen": "2026-11-17T02:29:47Z",
    "game": "rr",
    "id": "rr-n-rburgring-nordschleife-nls",
-   "lastSeen": "2026-12-09T17:59:51Z",
+   "lastSeen": "2026-12-09T18:30:26Z",
    "leadSec": 248,
    "pool": {
     "carIds": {
-     "12163": "2026-12-09T17:59:51Z",
-     "12942": "2026-12-09T17:59:51Z"
+     "12163": "2026-12-09T18:30:26Z",
+     "12942": "2026-12-09T18:30:26Z"
     },
     "cars": {
-     "Porsche 911 GT3 Cup (992)": "2026-12-09T17:59:51Z"
+     "Porsche 911 GT3 Cup (992)": "2026-12-09T18:30:26Z"
     },
     "classes": {
-     "Porsche Carrera Cup Deutschland 2023": "2026-12-09T17:59:51Z",
-     "Porsche Carrera Cup North America 2024": "2026-12-09T17:59:51Z"
+     "Porsche Carrera Cup Deutschland 2023": "2026-12-09T18:30:26Z",
+     "Porsche Carrera Cup North America 2024": "2026-12-09T18:30:26Z"
     }
    },
    "practiceMin": 10,
@@ -7166,17 +7165,17 @@
    "firstSeen": "2026-12-07T14:40:24Z",
    "game": "rr",
    "id": "rr-red-bull-ring-spielberg-grand-prix-circuit",
-   "lastSeen": "2026-12-09T16:28:57Z",
+   "lastSeen": "2026-12-09T18:30:26Z",
    "leadSec": 256,
    "pool": {
     "carIds": {
-     "5051": "2026-12-09T16:28:57Z"
+     "5051": "2026-12-09T18:30:26Z"
     },
     "cars": {
-     "Tatuus F4": "2026-12-09T16:28:57Z"
+     "Tatuus F4": "2026-12-09T18:30:26Z"
     },
     "classes": {
-     "Tatuus F4 Cup": "2026-12-09T16:28:57Z"
+     "Tatuus F4 Cup": "2026-12-09T18:30:26Z"
     }
    },
    "practiceMin": 5,
@@ -7192,7 +7191,8 @@
     "2026-12-08T18:30:00Z",
     "2026-12-08T20:30:00Z",
     "2026-12-09T06:30:00Z",
-    "2026-12-09T16:30:00Z"
+    "2026-12-09T16:30:00Z",
+    "2026-12-09T18:30:00Z"
    ],
    "title": "Tatuus F4 Cup",
    "track": "Red Bull Ring Spielberg - Grand Prix Circuit",
@@ -7647,9 +7647,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-09T18:15:20Z",
+   "checked": "2026-12-09T18:30:26Z",
    "found": 6,
-   "lastOk": "2026-12-09T18:15:20Z",
+   "lastOk": "2026-12-09T18:30:26Z",
    "ok": true
   },
   "ams2": {
@@ -7659,36 +7659,36 @@
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-09T17:59:51Z",
+   "checked": "2026-12-09T18:30:26Z",
    "found": 39,
-   "lastOk": "2026-12-09T17:59:51Z",
+   "lastOk": "2026-12-09T18:30:26Z",
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-09T18:15:20Z",
+   "checked": "2026-12-09T18:30:26Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-09T18:15:20Z",
+   "checked": "2026-12-09T18:30:26Z",
    "feedUpdated": "2026-12-09T17:02:05Z",
    "found": 7,
-   "lastOk": "2026-12-09T18:15:20Z",
+   "lastOk": "2026-12-09T18:30:26Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-09T17:59:51Z",
+    "checked": "2026-12-09T18:30:26Z",
     "found": 3,
     "leadSec": {
-     "Motorsport Arena Oschersleben - Motorsport Arena Oschersleben - Grand Prix": 256,
+     "Aut\u00f3dromo Internazionale Enzo e Dino Ferrari - Grand Prix": 256,
      "N\u00fcrburgring - Nordschleife - NLS": 248,
-     "Road America - Grand Prix": 256
+     "Red Bull Ring Spielberg - Grand Prix Circuit": 256
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-09T18:15:20Z",
+ "updated": "2026-12-09T18:30:26Z",
  "version": 1
 }
