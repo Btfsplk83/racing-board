@@ -5893,7 +5893,6 @@
    "kind": "Quick Race",
    "lastSeen": "2026-12-07T14:25:16Z",
    "starts": [
-    "2026-12-06T16:30:00Z",
     "2026-12-06T17:10:00Z",
     "2026-12-06T17:50:00Z",
     "2026-12-06T18:30:00Z",
@@ -5924,7 +5923,7 @@
    "game": "acevo",
    "id": "acevo-gp-evo-suzuka-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-09T16:28:57Z",
+   "lastSeen": "2026-12-09T16:44:08Z",
    "starts": [
     "2026-12-09T15:45:00Z",
     "2026-12-09T19:45:00Z",
@@ -5945,13 +5944,14 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-09T16:28:57Z",
+   "lastSeen": "2026-12-09T16:44:08Z",
    "starts": [
     "2026-12-09T15:00:00Z",
     "2026-12-09T15:30:00Z",
     "2026-12-09T16:00:00Z",
     "2026-12-09T16:30:00Z",
-    "2026-12-09T17:00:00Z"
+    "2026-12-09T17:00:00Z",
+    "2026-12-09T17:30:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Nurburgring - Gp Strecke",
@@ -6005,7 +6005,7 @@
    "game": "acevo",
    "id": "acevo-hot-hatch-heats-brands-hatch-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-09T16:28:57Z",
+   "lastSeen": "2026-12-09T16:44:08Z",
    "starts": [
     "2026-12-09T17:45:00Z",
     "2026-12-09T21:45:00Z"
@@ -6025,7 +6025,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-road-atlanta-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-09T16:28:57Z",
+   "lastSeen": "2026-12-09T16:44:08Z",
    "starts": [
     "2026-12-11T14:00:00Z",
     "2026-12-11T17:00:00Z"
@@ -6080,7 +6080,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-mount-panorama-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-09T16:28:57Z",
+   "lastSeen": "2026-12-09T16:44:08Z",
    "starts": [
     "2026-12-09T15:15:00Z",
     "2026-12-09T15:45:00Z",
@@ -6103,9 +6103,8 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-09T16:28:57Z",
+   "lastSeen": "2026-12-09T16:44:08Z",
    "starts": [
-    "2026-12-06T16:30:00Z",
     "2026-12-06T17:30:00Z",
     "2026-12-06T18:30:00Z",
     "2026-12-06T19:30:00Z",
@@ -6125,7 +6124,8 @@
     "2026-12-07T14:30:00Z",
     "2026-12-07T15:30:00Z",
     "2026-12-09T16:30:00Z",
-    "2026-12-09T18:30:00Z"
+    "2026-12-09T18:30:00Z",
+    "2026-12-09T20:30:00Z"
    ],
    "title": "The Ring",
    "track": "Nurburgring - 24h",
@@ -6144,7 +6144,6 @@
    "kind": "Quick Race",
    "lastSeen": "2026-12-07T14:25:16Z",
    "starts": [
-    "2026-12-06T16:30:00Z",
     "2026-12-06T17:00:00Z",
     "2026-12-06T17:30:00Z",
     "2026-12-06T18:00:00Z",
@@ -6378,7 +6377,6 @@
    "id": "lmu-beginner-logitech-mclaren-g-challenge-winter-q4-portimao-wec-2023",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-06T16:30:00Z",
     "2026-12-06T17:15:00Z",
     "2026-12-06T18:00:00Z",
     "2026-12-06T18:45:00Z",
@@ -6517,7 +6515,6 @@
    "id": "lmu-intermediate-prototype-classic-road-atlanta-2026",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-06T16:30:00Z",
     "2026-12-06T17:30:00Z",
     "2026-12-06T18:30:00Z",
     "2026-12-06T19:30:00Z",
@@ -7312,7 +7309,6 @@
    "practiceMin": 5,
    "servers": 3,
    "starts": [
-    "2026-12-06T16:30:00Z",
     "2026-12-06T20:30:00Z",
     "2026-12-06T22:30:00Z",
     "2026-12-07T00:30:00Z",
@@ -7651,9 +7647,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-09T16:28:57Z",
+   "checked": "2026-12-09T16:44:08Z",
    "found": 6,
-   "lastOk": "2026-12-09T16:28:57Z",
+   "lastOk": "2026-12-09T16:44:08Z",
    "ok": true
   },
   "ams2": {
@@ -7669,16 +7665,16 @@
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-09T16:28:57Z",
+   "checked": "2026-12-09T16:44:08Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-09T16:28:57Z",
+   "checked": "2026-12-09T16:44:08Z",
    "feedUpdated": "2026-12-09T15:02:01Z",
    "found": 7,
-   "lastOk": "2026-12-09T16:28:57Z",
+   "lastOk": "2026-12-09T16:44:08Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-09T16:28:57Z",
@@ -7692,6 +7688,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-09T16:28:57Z",
+ "updated": "2026-12-09T16:44:08Z",
  "version": 1
 }
