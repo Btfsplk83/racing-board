@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-12-10T06:45:37Z",
-  "lastOk": "2026-12-10T06:45:37Z",
+  "fetched": "2026-12-10T07:46:12Z",
+  "lastOk": "2026-12-10T07:46:12Z",
   "rows": [
    {
     "classes": [
@@ -229,8 +229,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-10T07:15:59Z",
-  "lastOk": "2026-12-10T07:15:59Z",
+  "fetched": "2026-12-10T07:46:12Z",
+  "lastOk": "2026-12-10T07:46:12Z",
   "rows": [
    {
     "cars": [
@@ -2035,10 +2035,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-10T07:40:00Z",
      "2026-12-10T09:40:00Z",
      "2026-12-10T11:40:00Z",
-     "2026-12-10T13:40:00Z"
+     "2026-12-10T13:40:00Z",
+     "2026-12-10T15:40:00Z"
     ],
     "title": "TCR Cup",
     "track": "Sepang",
@@ -2095,10 +2095,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-10T07:40:00Z",
      "2026-12-10T09:40:00Z",
      "2026-12-10T11:40:00Z",
-     "2026-12-10T13:40:00Z"
+     "2026-12-10T13:40:00Z",
+     "2026-12-10T15:40:00Z"
     ],
     "title": "Daytona Prototypes",
     "track": "Spa Francorchamps (Rolling)",
@@ -2262,8 +2262,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-12-10T06:02:30Z",
-  "fetched": "2026-12-10T06:45:37Z",
+  "feedUpdated": "2026-12-10T07:02:32Z",
+  "fetched": "2026-12-10T07:46:12Z",
   "series": [
    {
     "anchors": [
@@ -5827,7 +5827,7 @@
   "Sepang International Circuit - Grand Prix": {
    "practiceMin": 5,
    "sec": 256,
-   "seen": "2026-12-10T05:45:00Z"
+   "seen": "2026-12-10T07:46:12Z"
   },
   "Silverstone Circuit - 2001 - National": {
    "practiceMin": 5,
@@ -5907,7 +5907,7 @@
    "game": "acevo",
    "id": "acevo-gp-evo-suzuka-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-10T07:31:07Z",
+   "lastSeen": "2026-12-10T07:46:12Z",
    "starts": [
     "2026-12-09T15:45:00Z",
     "2026-12-09T19:45:00Z",
@@ -5930,7 +5930,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-10T07:31:07Z",
+   "lastSeen": "2026-12-10T07:46:12Z",
    "starts": [
     "2026-12-09T15:00:00Z",
     "2026-12-09T15:30:00Z",
@@ -5987,7 +5987,7 @@
    "game": "acevo",
    "id": "acevo-hot-hatch-heats-brands-hatch-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-10T07:31:07Z",
+   "lastSeen": "2026-12-10T07:46:12Z",
    "starts": [
     "2026-12-09T17:45:00Z",
     "2026-12-09T21:45:00Z",
@@ -6009,7 +6009,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-road-atlanta-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-10T07:31:07Z",
+   "lastSeen": "2026-12-10T07:46:12Z",
    "starts": [
     "2026-12-11T14:00:00Z",
     "2026-12-11T17:00:00Z"
@@ -6053,7 +6053,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-mount-panorama-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-10T07:31:07Z",
+   "lastSeen": "2026-12-10T07:46:12Z",
    "starts": [
     "2026-12-09T15:15:00Z",
     "2026-12-09T15:45:00Z",
@@ -6086,7 +6086,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-10T07:31:07Z",
+   "lastSeen": "2026-12-10T07:46:12Z",
    "starts": [
     "2026-12-07T08:30:00Z",
     "2026-12-07T09:30:00Z",
@@ -6237,7 +6237,6 @@
    "id": "lmu-beginner-lmp3-fixed-sebring",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-07T07:45:00Z",
     "2026-12-07T08:30:00Z",
     "2026-12-07T09:15:00Z",
     "2026-12-07T10:00:00Z",
@@ -6863,7 +6862,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-07T07:45:00Z",
     "2026-12-07T15:45:00Z",
     "2026-12-07T17:45:00Z",
     "2026-12-07T18:45:00Z",
@@ -7100,17 +7098,17 @@
    "firstSeen": "2026-12-07T07:49:59Z",
    "game": "rr",
    "id": "rr-sepang-international-circuit-grand-prix",
-   "lastSeen": "2026-12-10T05:45:00Z",
+   "lastSeen": "2026-12-10T07:46:12Z",
    "leadSec": 256,
    "pool": {
     "carIds": {
-     "13394": "2026-12-10T05:45:00Z"
+     "13394": "2026-12-10T07:46:12Z"
     },
     "cars": {
-     "Alpine A110 Cup": "2026-12-10T05:45:00Z"
+     "Alpine A110 Cup": "2026-12-10T07:46:12Z"
     },
     "classes": {
-     "Alpine A110 Cup": "2026-12-10T05:45:00Z"
+     "Alpine A110 Cup": "2026-12-10T07:46:12Z"
     }
    },
    "practiceMin": 5,
@@ -7129,7 +7127,8 @@
     "2026-12-09T15:30:00Z",
     "2026-12-09T17:30:00Z",
     "2026-12-09T19:30:00Z",
-    "2026-12-10T05:30:00Z"
+    "2026-12-10T05:30:00Z",
+    "2026-12-10T07:30:00Z"
    ],
    "title": "Alpine A110 Cup",
    "track": "Sepang International Circuit - Grand Prix",
@@ -7368,47 +7367,46 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-10T07:31:07Z",
+   "checked": "2026-12-10T07:46:12Z",
    "found": 6,
-   "lastOk": "2026-12-10T07:31:07Z",
+   "lastOk": "2026-12-10T07:46:12Z",
    "ok": true
   },
   "ams2": {
-   "checked": "2026-12-10T06:45:37Z",
+   "checked": "2026-12-10T07:46:12Z",
    "found": 6,
-   "lastOk": "2026-12-10T06:45:37Z",
+   "lastOk": "2026-12-10T07:46:12Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-10T07:15:59Z",
+   "checked": "2026-12-10T07:46:12Z",
    "found": 39,
-   "lastOk": "2026-12-10T07:15:59Z",
+   "lastOk": "2026-12-10T07:46:12Z",
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-10T07:31:07Z",
+   "checked": "2026-12-10T07:46:12Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-10T07:31:07Z",
-   "feedUpdated": "2026-12-10T06:02:30Z",
+   "checked": "2026-12-10T07:46:12Z",
+   "feedUpdated": "2026-12-10T07:02:32Z",
    "found": 7,
-   "lastOk": "2026-12-10T07:31:07Z",
+   "lastOk": "2026-12-10T07:46:12Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-10T07:15:59Z",
-    "found": 2,
+    "checked": "2026-12-10T07:46:12Z",
+    "found": 1,
     "leadSec": {
-     "Aut\u00f3dromo Internazionale Enzo e Dino Ferrari - Grand Prix": 256,
-     "Road America - Grand Prix": 256
+     "Sepang International Circuit - Grand Prix": 256
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-10T07:31:07Z",
+ "updated": "2026-12-10T07:46:12Z",
  "version": 1
 }
