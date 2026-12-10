@@ -5900,7 +5900,7 @@
    "game": "acevo",
    "id": "acevo-gp-evo-suzuka-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-10T22:55:55Z",
+   "lastSeen": "2026-12-10T23:11:16Z",
    "starts": [
     "2026-12-09T15:45:00Z",
     "2026-12-09T19:45:00Z",
@@ -5925,7 +5925,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-10T22:55:55Z",
+   "lastSeen": "2026-12-10T23:11:16Z",
    "starts": [
     "2026-12-09T15:00:00Z",
     "2026-12-09T15:30:00Z",
@@ -5949,7 +5949,8 @@
     "2026-12-10T11:30:00Z",
     "2026-12-10T12:00:00Z",
     "2026-12-10T23:00:00Z",
-    "2026-12-10T23:30:00Z"
+    "2026-12-10T23:30:00Z",
+    "2026-12-11T00:00:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Nurburgring - Gp Strecke",
@@ -5983,7 +5984,7 @@
    "game": "acevo",
    "id": "acevo-hot-hatch-heats-brands-hatch-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-10T22:55:55Z",
+   "lastSeen": "2026-12-10T23:11:16Z",
    "starts": [
     "2026-12-09T17:45:00Z",
     "2026-12-09T21:45:00Z",
@@ -6008,7 +6009,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-road-atlanta-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-10T22:55:55Z",
+   "lastSeen": "2026-12-10T23:11:16Z",
    "starts": [
     "2026-12-11T14:00:00Z",
     "2026-12-11T17:00:00Z"
@@ -6045,7 +6046,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-mount-panorama-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-10T22:55:55Z",
+   "lastSeen": "2026-12-10T23:11:16Z",
    "starts": [
     "2026-12-09T15:15:00Z",
     "2026-12-09T15:45:00Z",
@@ -6085,7 +6086,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-10T22:55:55Z",
+   "lastSeen": "2026-12-10T23:11:16Z",
    "starts": [
     "2026-12-09T16:30:00Z",
     "2026-12-09T18:30:00Z",
@@ -6163,7 +6164,6 @@
    "id": "lmu-beginner-lmgt3-fixed-fuji-wec-2023",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-07T23:00:00Z",
     "2026-12-07T23:45:00Z"
    ],
    "tier": "Beginner",
@@ -6215,9 +6215,7 @@
    "game": "lmu",
    "id": "lmu-intermediate-lmgt3-sprint-cup-paul-ricard-2025",
    "lastSeen": "2026-12-07T08:10:21Z",
-   "starts": [
-    "2026-12-07T23:10:00Z"
-   ],
+   "starts": [],
    "tier": "Intermediate",
    "title": "LMGT3 Sprint Cup",
    "track": "Paul Ricard 2025"
@@ -7305,9 +7303,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-10T22:55:55Z",
+   "checked": "2026-12-10T23:11:16Z",
    "found": 6,
-   "lastOk": "2026-12-10T22:55:55Z",
+   "lastOk": "2026-12-10T23:11:16Z",
    "ok": true
   },
   "ams2": {
@@ -7323,16 +7321,16 @@
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-10T23:01:12Z",
+   "checked": "2026-12-10T23:11:16Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-10T23:01:12Z",
+   "checked": "2026-12-10T23:11:16Z",
    "feedUpdated": "2026-12-10T22:02:59Z",
    "found": 7,
-   "lastOk": "2026-12-10T23:01:12Z",
+   "lastOk": "2026-12-10T23:11:16Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-10T22:55:55Z",
@@ -7345,6 +7343,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-10T23:01:12Z",
+ "updated": "2026-12-10T23:11:16Z",
  "version": 1
 }
