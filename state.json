@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-12-10T09:47:22Z",
-  "lastOk": "2026-12-10T09:47:22Z",
+  "fetched": "2026-12-10T10:47:58Z",
+  "lastOk": "2026-12-10T10:47:58Z",
   "rows": [
    {
     "classes": [
@@ -229,8 +229,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-10T10:17:44Z",
-  "lastOk": "2026-12-10T10:17:44Z",
+  "fetched": "2026-12-10T10:47:58Z",
+  "lastOk": "2026-12-10T10:47:58Z",
   "rows": [
    {
     "cars": [
@@ -1901,10 +1901,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-10T10:20:00Z",
      "2026-12-10T12:20:00Z",
      "2026-12-10T14:20:00Z",
-     "2026-12-10T16:20:00Z"
+     "2026-12-10T16:20:00Z",
+     "2026-12-10T18:20:00Z"
     ],
     "title": "Open Wheel Championship",
     "track": "Okayama GP",
@@ -1966,10 +1966,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-10T10:20:00Z",
      "2026-12-10T12:20:00Z",
      "2026-12-10T14:20:00Z",
-     "2026-12-10T16:20:00Z"
+     "2026-12-10T16:20:00Z",
+     "2026-12-10T18:20:00Z"
     ],
     "title": "Mazda Cup",
     "track": "Interlagos LFM",
@@ -2262,8 +2262,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-12-10T09:02:35Z",
-  "fetched": "2026-12-10T09:47:22Z",
+  "feedUpdated": "2026-12-10T10:02:37Z",
+  "fetched": "2026-12-10T10:47:58Z",
   "series": [
    {
     "anchors": [
@@ -5802,7 +5802,7 @@
   "Motorsport Arena Oschersleben - Motorsport Arena Oschersleben - Grand Prix": {
    "practiceMin": 5,
    "sec": 255,
-   "seen": "2026-12-10T09:47:22Z"
+   "seen": "2026-12-10T10:47:58Z"
   },
   "N\u00fcrburgring - Nordschleife - NLS": {
    "practiceMin": 10,
@@ -5811,8 +5811,8 @@
   },
   "Red Bull Ring Spielberg - Grand Prix Circuit": {
    "practiceMin": 5,
-   "sec": 256,
-   "seen": "2026-12-10T08:46:46Z"
+   "sec": 255,
+   "seen": "2026-12-10T10:47:58Z"
   },
   "Road America - Grand Prix": {
    "practiceMin": 5,
@@ -5905,7 +5905,7 @@
    "game": "acevo",
    "id": "acevo-gp-evo-suzuka-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-10T10:32:53Z",
+   "lastSeen": "2026-12-10T10:47:58Z",
    "starts": [
     "2026-12-09T15:45:00Z",
     "2026-12-09T19:45:00Z",
@@ -5928,7 +5928,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-10T10:32:53Z",
+   "lastSeen": "2026-12-10T10:47:58Z",
    "starts": [
     "2026-12-09T15:00:00Z",
     "2026-12-09T15:30:00Z",
@@ -5987,7 +5987,7 @@
    "game": "acevo",
    "id": "acevo-hot-hatch-heats-brands-hatch-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-10T10:32:53Z",
+   "lastSeen": "2026-12-10T10:47:58Z",
    "starts": [
     "2026-12-09T17:45:00Z",
     "2026-12-09T21:45:00Z",
@@ -6010,7 +6010,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-road-atlanta-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-10T10:32:53Z",
+   "lastSeen": "2026-12-10T10:47:58Z",
    "starts": [
     "2026-12-11T14:00:00Z",
     "2026-12-11T17:00:00Z"
@@ -6032,7 +6032,6 @@
    "kind": "Championship",
    "lastSeen": "2026-12-07T14:25:16Z",
    "starts": [
-    "2026-12-07T10:45:00Z",
     "2026-12-07T13:45:00Z",
     "2026-12-07T14:15:00Z",
     "2026-12-07T14:45:00Z",
@@ -6053,7 +6052,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-mount-panorama-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-10T10:32:53Z",
+   "lastSeen": "2026-12-10T10:47:58Z",
    "starts": [
     "2026-12-09T15:15:00Z",
     "2026-12-09T15:45:00Z",
@@ -6072,7 +6071,8 @@
     "2026-12-10T09:45:00Z",
     "2026-12-10T10:15:00Z",
     "2026-12-10T10:45:00Z",
-    "2026-12-10T11:15:00Z"
+    "2026-12-10T11:15:00Z",
+    "2026-12-10T11:45:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Mount Panorama - GP",
@@ -6089,7 +6089,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-10T10:32:53Z",
+   "lastSeen": "2026-12-10T10:47:58Z",
    "starts": [
     "2026-12-07T14:30:00Z",
     "2026-12-07T15:30:00Z",
@@ -6227,7 +6227,6 @@
    "id": "lmu-beginner-lmp3-fixed-sebring",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-07T10:45:00Z",
     "2026-12-07T11:30:00Z",
     "2026-12-07T12:15:00Z",
     "2026-12-07T13:00:00Z",
@@ -6833,12 +6832,14 @@
    "carIds": [
     2413,
     2417,
+    5399,
     5402,
     5411
    ],
    "cars": [
     "Audi RS 5 DTM 2016",
     "BMW M3 DTM ",
+    "BMW M4 DTM 2016",
     "DTM Mercedes AMG C-Coup\u00e9",
     "Mercedes-AMG C 63 DTM 2016"
    ],
@@ -6850,24 +6851,26 @@
    "firstSeen": "2026-12-07T07:49:59Z",
    "game": "rr",
    "id": "rr-motorsport-arena-oschersleben-motorsport-arena-oschersleben-grand-prix",
-   "lastSeen": "2026-12-10T09:47:22Z",
+   "lastSeen": "2026-12-10T10:47:58Z",
    "leadSec": 255,
    "pool": {
     "carIds": {
      "2413": "2026-12-10T09:47:22Z",
-     "2417": "2026-12-10T09:47:22Z",
-     "5402": "2026-12-10T09:47:22Z",
-     "5411": "2026-12-10T08:46:46Z"
+     "2417": "2026-12-10T10:47:58Z",
+     "5399": "2026-12-10T10:47:58Z",
+     "5402": "2026-12-10T10:47:58Z",
+     "5411": "2026-12-10T10:47:58Z"
     },
     "cars": {
-     "Audi RS 5 DTM 2016": "2026-12-10T08:46:46Z",
-     "BMW M3 DTM ": "2026-12-10T09:47:22Z",
+     "Audi RS 5 DTM 2016": "2026-12-10T10:47:58Z",
+     "BMW M3 DTM ": "2026-12-10T10:47:58Z",
+     "BMW M4 DTM 2016": "2026-12-10T10:47:58Z",
      "DTM Mercedes AMG C-Coup\u00e9": "2026-12-10T09:47:22Z",
-     "Mercedes-AMG C 63 DTM 2016": "2026-12-10T09:47:22Z"
+     "Mercedes-AMG C 63 DTM 2016": "2026-12-10T10:47:58Z"
     },
     "classes": {
-     "DTM 2013": "2026-12-10T09:47:22Z",
-     "DTM 2016": "2026-12-10T09:47:22Z"
+     "DTM 2013": "2026-12-10T10:47:58Z",
+     "DTM 2016": "2026-12-10T10:47:58Z"
     }
    },
    "practiceMin": 5,
@@ -6891,7 +6894,8 @@
     "2026-12-10T05:45:00Z",
     "2026-12-10T06:45:00Z",
     "2026-12-10T08:45:00Z",
-    "2026-12-10T09:45:00Z"
+    "2026-12-10T09:45:00Z",
+    "2026-12-10T10:45:00Z"
    ],
    "title": "DTM 2013 + DTM 2016",
    "track": "Motorsport Arena Oschersleben - Motorsport Arena Oschersleben - Grand Prix",
@@ -6956,21 +6960,21 @@
    "firstSeen": "2026-12-07T14:40:24Z",
    "game": "rr",
    "id": "rr-red-bull-ring-spielberg-grand-prix-circuit",
-   "lastSeen": "2026-12-10T08:46:46Z",
-   "leadSec": 256,
+   "lastSeen": "2026-12-10T10:47:58Z",
+   "leadSec": 255,
    "pool": {
     "carIds": {
-     "5051": "2026-12-10T08:46:46Z"
+     "5051": "2026-12-10T10:47:58Z"
     },
     "cars": {
-     "Tatuus F4": "2026-12-10T08:46:46Z"
+     "Tatuus F4": "2026-12-10T10:47:58Z"
     },
     "classes": {
-     "Tatuus F4 Cup": "2026-12-10T08:46:46Z"
+     "Tatuus F4 Cup": "2026-12-10T10:47:58Z"
     }
    },
    "practiceMin": 5,
-   "servers": 1,
+   "servers": 2,
    "starts": [
     "2026-12-07T14:30:00Z",
     "2026-12-07T16:30:00Z",
@@ -6986,7 +6990,8 @@
     "2026-12-09T18:30:00Z",
     "2026-12-09T20:30:00Z",
     "2026-12-10T06:30:00Z",
-    "2026-12-10T08:30:00Z"
+    "2026-12-10T08:30:00Z",
+    "2026-12-10T10:30:00Z"
    ],
    "title": "Tatuus F4 Cup",
    "track": "Red Bull Ring Spielberg - Grand Prix Circuit",
@@ -7419,47 +7424,47 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-10T10:32:53Z",
+   "checked": "2026-12-10T10:47:58Z",
    "found": 6,
-   "lastOk": "2026-12-10T10:32:53Z",
+   "lastOk": "2026-12-10T10:47:58Z",
    "ok": true
   },
   "ams2": {
-   "checked": "2026-12-10T09:47:22Z",
+   "checked": "2026-12-10T10:47:58Z",
    "found": 6,
-   "lastOk": "2026-12-10T09:47:22Z",
+   "lastOk": "2026-12-10T10:47:58Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-10T10:17:44Z",
+   "checked": "2026-12-10T10:47:58Z",
    "found": 39,
-   "lastOk": "2026-12-10T10:17:44Z",
+   "lastOk": "2026-12-10T10:47:58Z",
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-10T10:32:53Z",
+   "checked": "2026-12-10T10:47:58Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-10T10:32:53Z",
-   "feedUpdated": "2026-12-10T09:02:35Z",
+   "checked": "2026-12-10T10:47:58Z",
+   "feedUpdated": "2026-12-10T10:02:37Z",
    "found": 7,
-   "lastOk": "2026-12-10T10:32:53Z",
+   "lastOk": "2026-12-10T10:47:58Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-10T10:17:44Z",
+    "checked": "2026-12-10T10:47:58Z",
     "found": 2,
     "leadSec": {
-     "Aut\u00f3dromo Internazionale Enzo e Dino Ferrari - Grand Prix": 255,
-     "Road America - Grand Prix": 255
+     "Motorsport Arena Oschersleben - Motorsport Arena Oschersleben - Grand Prix": 255,
+     "Red Bull Ring Spielberg - Grand Prix Circuit": 255
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-10T10:32:53Z",
+ "updated": "2026-12-10T10:47:58Z",
  "version": 1
 }
