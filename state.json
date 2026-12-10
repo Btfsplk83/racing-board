@@ -5905,7 +5905,7 @@
    "game": "acevo",
    "id": "acevo-gp-evo-suzuka-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-10T10:47:58Z",
+   "lastSeen": "2026-12-10T11:03:15Z",
    "starts": [
     "2026-12-09T15:45:00Z",
     "2026-12-09T19:45:00Z",
@@ -5928,7 +5928,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-10T10:47:58Z",
+   "lastSeen": "2026-12-10T11:03:15Z",
    "starts": [
     "2026-12-09T15:00:00Z",
     "2026-12-09T15:30:00Z",
@@ -5949,7 +5949,8 @@
     "2026-12-10T10:00:00Z",
     "2026-12-10T10:30:00Z",
     "2026-12-10T11:00:00Z",
-    "2026-12-10T11:30:00Z"
+    "2026-12-10T11:30:00Z",
+    "2026-12-10T12:00:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Nurburgring - Gp Strecke",
@@ -5987,7 +5988,7 @@
    "game": "acevo",
    "id": "acevo-hot-hatch-heats-brands-hatch-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-10T10:47:58Z",
+   "lastSeen": "2026-12-10T11:03:15Z",
    "starts": [
     "2026-12-09T17:45:00Z",
     "2026-12-09T21:45:00Z",
@@ -6010,7 +6011,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-road-atlanta-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-10T10:47:58Z",
+   "lastSeen": "2026-12-10T11:03:15Z",
    "starts": [
     "2026-12-11T14:00:00Z",
     "2026-12-11T17:00:00Z"
@@ -6052,7 +6053,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-mount-panorama-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-10T10:47:58Z",
+   "lastSeen": "2026-12-10T11:03:15Z",
    "starts": [
     "2026-12-09T15:15:00Z",
     "2026-12-09T15:45:00Z",
@@ -6089,7 +6090,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-10T10:47:58Z",
+   "lastSeen": "2026-12-10T11:03:15Z",
    "starts": [
     "2026-12-07T14:30:00Z",
     "2026-12-07T15:30:00Z",
@@ -6176,7 +6177,6 @@
    "id": "lmu-advanced-wec-xperience-silverstone-2025",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-07T10:55:00Z",
     "2026-12-07T12:25:00Z",
     "2026-12-07T13:55:00Z",
     "2026-12-07T15:25:00Z",
@@ -6197,7 +6197,6 @@
    "id": "lmu-beginner-lmgt3-fixed-fuji-wec-2023",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-07T11:00:00Z",
     "2026-12-07T11:45:00Z",
     "2026-12-07T12:30:00Z",
     "2026-12-07T13:15:00Z",
@@ -6285,7 +6284,6 @@
    "id": "lmu-intermediate-elms-sprint-trophy-imola",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-07T10:50:00Z",
     "2026-12-07T11:50:00Z",
     "2026-12-07T12:50:00Z",
     "2026-12-07T13:50:00Z",
@@ -7424,9 +7422,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-10T10:47:58Z",
+   "checked": "2026-12-10T11:03:15Z",
    "found": 6,
-   "lastOk": "2026-12-10T10:47:58Z",
+   "lastOk": "2026-12-10T11:03:15Z",
    "ok": true
   },
   "ams2": {
@@ -7442,16 +7440,16 @@
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-10T10:47:58Z",
+   "checked": "2026-12-10T11:03:15Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-10T10:47:58Z",
+   "checked": "2026-12-10T11:03:15Z",
    "feedUpdated": "2026-12-10T10:02:37Z",
    "found": 7,
-   "lastOk": "2026-12-10T10:47:58Z",
+   "lastOk": "2026-12-10T11:03:15Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-10T10:47:58Z",
@@ -7465,6 +7463,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-10T10:47:58Z",
+ "updated": "2026-12-10T11:03:15Z",
  "version": 1
 }
