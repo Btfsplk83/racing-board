@@ -5907,7 +5907,7 @@
    "game": "acevo",
    "id": "acevo-gp-evo-suzuka-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-10T08:16:33Z",
+   "lastSeen": "2026-12-10T08:31:41Z",
    "starts": [
     "2026-12-09T15:45:00Z",
     "2026-12-09T19:45:00Z",
@@ -5930,7 +5930,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-10T08:16:33Z",
+   "lastSeen": "2026-12-10T08:31:41Z",
    "starts": [
     "2026-12-09T15:00:00Z",
     "2026-12-09T15:30:00Z",
@@ -5987,7 +5987,7 @@
    "game": "acevo",
    "id": "acevo-hot-hatch-heats-brands-hatch-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-10T08:16:33Z",
+   "lastSeen": "2026-12-10T08:31:41Z",
    "starts": [
     "2026-12-09T17:45:00Z",
     "2026-12-09T21:45:00Z",
@@ -6009,7 +6009,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-road-atlanta-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-10T08:16:33Z",
+   "lastSeen": "2026-12-10T08:31:41Z",
    "starts": [
     "2026-12-11T14:00:00Z",
     "2026-12-11T17:00:00Z"
@@ -6053,7 +6053,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-mount-panorama-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-10T08:16:33Z",
+   "lastSeen": "2026-12-10T08:31:41Z",
    "starts": [
     "2026-12-09T15:15:00Z",
     "2026-12-09T15:45:00Z",
@@ -6086,9 +6086,8 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-10T08:16:33Z",
+   "lastSeen": "2026-12-10T08:31:41Z",
    "starts": [
-    "2026-12-07T08:30:00Z",
     "2026-12-07T09:30:00Z",
     "2026-12-07T14:30:00Z",
     "2026-12-07T15:30:00Z",
@@ -6157,7 +6156,6 @@
    "id": "lmu-advanced-one-stint-sprint-interlagos-2024",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-07T08:25:00Z",
     "2026-12-07T09:55:00Z",
     "2026-12-07T11:25:00Z",
     "2026-12-07T12:55:00Z",
@@ -6235,7 +6233,6 @@
    "id": "lmu-beginner-lmp3-fixed-sebring",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-07T08:30:00Z",
     "2026-12-07T09:15:00Z",
     "2026-12-07T10:00:00Z",
     "2026-12-07T10:45:00Z",
@@ -6355,7 +6352,6 @@
    "id": "lmu-intermediate-prototype-classic-road-atlanta-2026",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-07T08:30:00Z",
     "2026-12-07T09:30:00Z",
     "2026-12-07T10:30:00Z",
     "2026-12-07T11:30:00Z",
@@ -7374,9 +7370,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-10T08:16:33Z",
+   "checked": "2026-12-10T08:31:41Z",
    "found": 6,
-   "lastOk": "2026-12-10T08:16:33Z",
+   "lastOk": "2026-12-10T08:31:41Z",
    "ok": true
   },
   "ams2": {
@@ -7392,16 +7388,16 @@
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-10T08:16:33Z",
+   "checked": "2026-12-10T08:31:41Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-10T08:16:33Z",
+   "checked": "2026-12-10T08:31:41Z",
    "feedUpdated": "2026-12-10T07:02:32Z",
    "found": 7,
-   "lastOk": "2026-12-10T08:16:33Z",
+   "lastOk": "2026-12-10T08:31:41Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-10T08:16:33Z",
@@ -7415,6 +7411,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-10T08:16:33Z",
+ "updated": "2026-12-10T08:31:41Z",
  "version": 1
 }
