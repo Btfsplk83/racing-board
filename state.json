@@ -229,8 +229,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-10T07:46:12Z",
-  "lastOk": "2026-12-10T07:46:12Z",
+  "fetched": "2026-12-10T08:16:33Z",
+  "lastOk": "2026-12-10T08:16:33Z",
   "rows": [
    {
     "cars": [
@@ -5762,7 +5762,7 @@
   "Aut\u00f3dromo Internazionale Enzo e Dino Ferrari - Grand Prix": {
    "practiceMin": 5,
    "sec": 256,
-   "seen": "2026-12-10T07:15:59Z"
+   "seen": "2026-12-10T08:16:33Z"
   },
   "Circuit Zandvoort - Modern - Grand Prix": {
    "practiceMin": 5,
@@ -5817,7 +5817,7 @@
   "Road America - Grand Prix": {
    "practiceMin": 5,
    "sec": 256,
-   "seen": "2026-12-10T07:15:59Z"
+   "seen": "2026-12-10T08:16:33Z"
   },
   "Salzburgring - Grand Prix": {
    "practiceMin": 5,
@@ -5907,7 +5907,7 @@
    "game": "acevo",
    "id": "acevo-gp-evo-suzuka-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-10T08:01:28Z",
+   "lastSeen": "2026-12-10T08:16:33Z",
    "starts": [
     "2026-12-09T15:45:00Z",
     "2026-12-09T19:45:00Z",
@@ -5930,7 +5930,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-10T08:01:28Z",
+   "lastSeen": "2026-12-10T08:16:33Z",
    "starts": [
     "2026-12-09T15:00:00Z",
     "2026-12-09T15:30:00Z",
@@ -5987,7 +5987,7 @@
    "game": "acevo",
    "id": "acevo-hot-hatch-heats-brands-hatch-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-10T08:01:28Z",
+   "lastSeen": "2026-12-10T08:16:33Z",
    "starts": [
     "2026-12-09T17:45:00Z",
     "2026-12-09T21:45:00Z",
@@ -6009,7 +6009,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-road-atlanta-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-10T08:01:28Z",
+   "lastSeen": "2026-12-10T08:16:33Z",
    "starts": [
     "2026-12-11T14:00:00Z",
     "2026-12-11T17:00:00Z"
@@ -6053,7 +6053,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-mount-panorama-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-10T08:01:28Z",
+   "lastSeen": "2026-12-10T08:16:33Z",
    "starts": [
     "2026-12-09T15:15:00Z",
     "2026-12-09T15:45:00Z",
@@ -6086,7 +6086,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-10T08:01:28Z",
+   "lastSeen": "2026-12-10T08:16:33Z",
    "starts": [
     "2026-12-07T08:30:00Z",
     "2026-12-07T09:30:00Z",
@@ -6268,7 +6268,6 @@
    "id": "lmu-beginner-logitech-mclaren-g-challenge-winter-q4-portimao-wec-2023",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-07T08:15:00Z",
     "2026-12-07T09:00:00Z",
     "2026-12-07T09:45:00Z",
     "2026-12-07T10:30:00Z",
@@ -6329,7 +6328,6 @@
    "id": "lmu-intermediate-lmgt3-sprint-cup-paul-ricard-2025",
    "lastSeen": "2026-12-07T08:10:21Z",
    "starts": [
-    "2026-12-07T08:10:00Z",
     "2026-12-07T09:10:00Z",
     "2026-12-07T10:10:00Z",
     "2026-12-07T11:10:00Z",
@@ -6398,12 +6396,12 @@
    "firstSeen": "2026-12-07T07:19:43Z",
    "game": "rr",
    "id": "rr-aut-dromo-internazionale-enzo-e-dino-ferrari-grand-prix",
-   "lastSeen": "2026-12-10T07:15:59Z",
+   "lastSeen": "2026-12-10T08:16:33Z",
    "leadSec": 256,
    "pool": {
     "carIds": {
      "12556": "2026-12-10T07:15:59Z",
-     "12829": "2026-12-10T06:15:24Z",
+     "12829": "2026-12-10T08:16:33Z",
      "13065": "2026-12-10T06:15:24Z",
      "8645": "2026-12-10T06:15:24Z"
     },
@@ -6411,10 +6409,10 @@
      "BMW 320i E36 Super Touring": "2026-12-10T07:15:59Z",
      "Honda Accord Super Touring": "2026-12-10T06:15:24Z",
      "Opel Vectra Super Touring": "2026-12-10T06:15:24Z",
-     "Volvo S40 Super Touring": "2026-12-10T06:15:24Z"
+     "Volvo S40 Super Touring": "2026-12-10T08:16:33Z"
     },
     "classes": {
-     "Super Touring": "2026-12-10T07:15:59Z"
+     "Super Touring": "2026-12-10T08:16:33Z"
     }
    },
    "practiceMin": 5,
@@ -6440,7 +6438,8 @@
     "2026-12-09T19:15:00Z",
     "2026-12-09T20:15:00Z",
     "2026-12-10T06:15:00Z",
-    "2026-12-10T07:15:00Z"
+    "2026-12-10T07:15:00Z",
+    "2026-12-10T08:15:00Z"
    ],
    "title": "Super Touring",
    "track": "Aut\u00f3dromo Internazionale Enzo e Dino Ferrari - Grand Prix",
@@ -6981,12 +6980,15 @@
     11536,
     12090,
     12405,
+    12788,
     12800,
     13141,
     13172,
+    13174,
     13190,
     13572,
     13591,
+    13594,
     13597
    ],
    "cars": [
@@ -6996,6 +6998,8 @@
     "Ferrari 296 GT3",
     "Ferrari 296 GT3 DTM",
     "Ford Mustang GT3 EVO DTM",
+    "Lamborghini Temerario GT3 DTM",
+    "McLaren 720S GT3 EVO DTM",
     "Mercedes-AMG GT3 2020",
     "Mercedes-AMG GT3 2020 DTM",
     "Porsche 911 GT3 R (992)",
@@ -7011,39 +7015,44 @@
    "firstSeen": "2026-11-30T12:45:26Z",
    "game": "rr",
    "id": "rr-road-america-grand-prix",
-   "lastSeen": "2026-12-10T07:15:59Z",
+   "lastSeen": "2026-12-10T08:16:33Z",
    "leadSec": 256,
    "pool": {
     "carIds": {
-     "11536": "2026-12-10T06:15:24Z",
+     "11536": "2026-12-10T08:16:33Z",
      "12090": "2026-12-10T06:15:24Z",
      "12405": "2026-12-10T06:15:24Z",
+     "12788": "2026-12-10T08:16:33Z",
      "12800": "2026-12-10T06:15:24Z",
-     "13141": "2026-12-10T07:15:59Z",
-     "13172": "2026-12-10T06:15:24Z",
+     "13141": "2026-12-10T08:16:33Z",
+     "13172": "2026-12-10T08:16:33Z",
+     "13174": "2026-12-10T08:16:33Z",
      "13190": "2026-12-10T06:15:24Z",
-     "13572": "2026-12-10T07:15:59Z",
-     "13591": "2026-12-10T07:15:59Z",
-     "13597": "2026-12-10T07:15:59Z",
-     "9603": "2026-12-10T06:15:24Z"
+     "13572": "2026-12-10T08:16:33Z",
+     "13591": "2026-12-10T08:16:33Z",
+     "13594": "2026-12-10T08:16:33Z",
+     "13597": "2026-12-10T08:16:33Z",
+     "9603": "2026-12-10T08:16:33Z"
     },
     "cars": {
-     "Audi R8 LMS GT3 EVO II DTM": "2026-12-10T06:15:24Z",
-     "BMW M4 GT3": "2026-12-10T06:15:24Z",
-     "BMW M4 GT3 EVO DTM": "2026-12-10T06:15:24Z",
+     "Audi R8 LMS GT3 EVO II DTM": "2026-12-10T08:16:33Z",
+     "BMW M4 GT3": "2026-12-10T08:16:33Z",
+     "BMW M4 GT3 EVO DTM": "2026-12-10T08:16:33Z",
      "Ferrari 296 GT3": "2026-12-10T06:15:24Z",
-     "Ferrari 296 GT3 DTM": "2026-12-10T07:15:59Z",
-     "Ford Mustang GT3 EVO DTM": "2026-12-10T07:15:59Z",
-     "Mercedes-AMG GT3 2020": "2026-12-10T06:15:24Z",
-     "Mercedes-AMG GT3 2020 DTM": "2026-12-10T07:15:59Z",
+     "Ferrari 296 GT3 DTM": "2026-12-10T08:16:33Z",
+     "Ford Mustang GT3 EVO DTM": "2026-12-10T08:16:33Z",
+     "Lamborghini Temerario GT3 DTM": "2026-12-10T08:16:33Z",
+     "McLaren 720S GT3 EVO DTM": "2026-12-10T08:16:33Z",
+     "Mercedes-AMG GT3 2020": "2026-12-10T08:16:33Z",
+     "Mercedes-AMG GT3 2020 DTM": "2026-12-10T08:16:33Z",
      "Porsche 911 GT3 R (992)": "2026-12-10T06:15:24Z",
-     "Porsche 911 GT3 R (992.2) DTM": "2026-12-10T07:15:59Z"
+     "Porsche 911 GT3 R (992.2) DTM": "2026-12-10T08:16:33Z"
     },
     "classes": {
-     "DTM 2024": "2026-12-10T06:15:24Z",
-     "DTM 2025": "2026-12-10T07:15:59Z",
-     "DTM 2026": "2026-12-10T07:15:59Z",
-     "GTR 3": "2026-12-10T06:15:24Z"
+     "DTM 2024": "2026-12-10T08:16:33Z",
+     "DTM 2025": "2026-12-10T08:16:33Z",
+     "DTM 2026": "2026-12-10T08:16:33Z",
+     "GTR 3": "2026-12-10T08:16:33Z"
     }
    },
    "practiceMin": 5,
@@ -7075,7 +7084,8 @@
     "2026-12-09T19:00:00Z",
     "2026-12-09T20:00:00Z",
     "2026-12-10T06:00:00Z",
-    "2026-12-10T07:00:00Z"
+    "2026-12-10T07:00:00Z",
+    "2026-12-10T08:00:00Z"
    ],
    "title": "DTM 2024 + DTM 2025 + DTM 2026 + GTR 3",
    "track": "Road America - Grand Prix",
@@ -7364,9 +7374,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-10T08:01:28Z",
+   "checked": "2026-12-10T08:16:33Z",
    "found": 6,
-   "lastOk": "2026-12-10T08:01:28Z",
+   "lastOk": "2026-12-10T08:16:33Z",
    "ok": true
   },
   "ams2": {
@@ -7376,34 +7386,35 @@
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-10T07:46:12Z",
+   "checked": "2026-12-10T08:16:33Z",
    "found": 39,
-   "lastOk": "2026-12-10T07:46:12Z",
+   "lastOk": "2026-12-10T08:16:33Z",
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-10T08:01:28Z",
+   "checked": "2026-12-10T08:16:33Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-10T08:01:28Z",
+   "checked": "2026-12-10T08:16:33Z",
    "feedUpdated": "2026-12-10T07:02:32Z",
    "found": 7,
-   "lastOk": "2026-12-10T08:01:28Z",
+   "lastOk": "2026-12-10T08:16:33Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-10T07:46:12Z",
-    "found": 1,
+    "checked": "2026-12-10T08:16:33Z",
+    "found": 2,
     "leadSec": {
-     "Sepang International Circuit - Grand Prix": 256
+     "Aut\u00f3dromo Internazionale Enzo e Dino Ferrari - Grand Prix": 256,
+     "Road America - Grand Prix": 256
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-10T08:01:28Z",
+ "updated": "2026-12-10T08:16:33Z",
  "version": 1
 }
