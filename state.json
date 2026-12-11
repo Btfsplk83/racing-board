@@ -229,8 +229,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-11T01:57:53Z",
-  "lastOk": "2026-12-11T01:57:53Z",
+  "fetched": "2026-12-11T02:28:18Z",
+  "lastOk": "2026-12-11T02:28:18Z",
   "rows": [
    {
     "cars": [
@@ -1900,10 +1900,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-11T02:20:00Z",
      "2026-12-11T04:20:00Z",
      "2026-12-11T06:20:00Z",
-     "2026-12-11T08:20:00Z"
+     "2026-12-11T08:20:00Z",
+     "2026-12-11T10:20:00Z"
     ],
     "title": "Open Wheel Championship",
     "track": "Okayama GP",
@@ -1965,10 +1965,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-11T02:20:00Z",
      "2026-12-11T04:20:00Z",
      "2026-12-11T06:20:00Z",
-     "2026-12-11T08:20:00Z"
+     "2026-12-11T08:20:00Z",
+     "2026-12-11T10:20:00Z"
     ],
     "title": "Mazda Cup",
     "track": "Interlagos LFM",
@@ -5761,7 +5761,7 @@
   "Aut\u00f3dromo Internazionale Enzo e Dino Ferrari - Grand Prix": {
    "practiceMin": 5,
    "sec": 255,
-   "seen": "2026-12-11T01:27:41Z"
+   "seen": "2026-12-11T02:28:18Z"
   },
   "Circuit Zandvoort - Modern - Grand Prix": {
    "practiceMin": 5,
@@ -5806,12 +5806,12 @@
   "N\u00fcrburgring - Nordschleife - NLS": {
    "practiceMin": 10,
    "sec": 245,
-   "seen": "2026-12-11T01:57:53Z"
+   "seen": "2026-12-11T02:28:18Z"
   },
   "Red Bull Ring Spielberg - Grand Prix Circuit": {
    "practiceMin": 5,
    "sec": 255,
-   "seen": "2026-12-11T00:27:05Z"
+   "seen": "2026-12-11T02:28:18Z"
   },
   "Road America - Grand Prix": {
    "practiceMin": 5,
@@ -5900,7 +5900,7 @@
    "game": "acevo",
    "id": "acevo-gp-evo-suzuka-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-11T01:57:53Z",
+   "lastSeen": "2026-12-11T02:28:18Z",
    "starts": [
     "2026-12-09T15:45:00Z",
     "2026-12-09T19:45:00Z",
@@ -5926,7 +5926,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-11T01:57:53Z",
+   "lastSeen": "2026-12-11T02:28:18Z",
    "starts": [
     "2026-12-09T15:00:00Z",
     "2026-12-09T15:30:00Z",
@@ -5988,7 +5988,7 @@
    "game": "acevo",
    "id": "acevo-hot-hatch-heats-brands-hatch-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-11T01:57:53Z",
+   "lastSeen": "2026-12-11T02:28:18Z",
    "starts": [
     "2026-12-09T17:45:00Z",
     "2026-12-09T21:45:00Z",
@@ -6013,7 +6013,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-road-atlanta-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-11T01:57:53Z",
+   "lastSeen": "2026-12-11T02:28:18Z",
    "starts": [
     "2026-12-11T14:00:00Z",
     "2026-12-11T17:00:00Z"
@@ -6050,7 +6050,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-mount-panorama-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-11T01:57:53Z",
+   "lastSeen": "2026-12-11T02:28:18Z",
    "starts": [
     "2026-12-09T15:15:00Z",
     "2026-12-09T15:45:00Z",
@@ -6094,7 +6094,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-11T01:57:53Z",
+   "lastSeen": "2026-12-11T02:28:18Z",
    "starts": [
     "2026-12-09T16:30:00Z",
     "2026-12-09T18:30:00Z",
@@ -6260,35 +6260,35 @@
    "firstSeen": "2026-12-07T07:19:43Z",
    "game": "rr",
    "id": "rr-aut-dromo-internazionale-enzo-e-dino-ferrari-grand-prix",
-   "lastSeen": "2026-12-11T01:27:41Z",
+   "lastSeen": "2026-12-11T02:28:18Z",
    "leadSec": 255,
    "pool": {
     "carIds": {
-     "12556": "2026-12-11T01:27:41Z",
-     "12561": "2026-12-11T01:27:41Z",
-     "12652": "2026-12-11T00:27:05Z",
-     "12829": "2026-12-11T01:27:41Z",
+     "12556": "2026-12-11T02:28:18Z",
+     "12561": "2026-12-11T02:28:18Z",
+     "12652": "2026-12-11T02:28:18Z",
+     "12829": "2026-12-11T02:28:18Z",
      "13049": "2026-12-11T01:27:41Z",
      "13065": "2026-12-11T00:27:05Z",
-     "13183": "2026-12-11T01:27:41Z",
-     "13539": "2026-12-11T01:27:41Z",
+     "13183": "2026-12-11T02:28:18Z",
+     "13539": "2026-12-11T02:28:18Z",
      "13548": "2026-12-11T01:27:41Z",
      "8645": "2026-12-11T00:27:05Z"
     },
     "cars": {
      "Alfa Romeo 156 Super Touring": "2026-12-11T01:27:41Z",
-     "Audi A4 Super Touring 1995": "2026-12-11T01:27:41Z",
-     "BMW 320i E36 Super Touring": "2026-12-11T01:27:41Z",
+     "Audi A4 Super Touring 1995": "2026-12-11T02:28:18Z",
+     "BMW 320i E36 Super Touring": "2026-12-11T02:28:18Z",
      "Ford Mondeo Super Touring": "2026-12-11T01:27:41Z",
      "Honda Accord Super Touring": "2026-12-11T00:27:05Z",
      "Opel Vectra Super Touring": "2026-12-11T00:27:05Z",
-     "Peugeot 406 Super Touring 1998": "2026-12-11T01:27:41Z",
-     "Renault Laguna Super Touring": "2026-12-11T01:27:41Z",
-     "Volvo 850 Super Touring": "2026-12-11T00:27:05Z",
-     "Volvo S40 Super Touring": "2026-12-11T01:27:41Z"
+     "Peugeot 406 Super Touring 1998": "2026-12-11T02:28:18Z",
+     "Renault Laguna Super Touring": "2026-12-11T02:28:18Z",
+     "Volvo 850 Super Touring": "2026-12-11T02:28:18Z",
+     "Volvo S40 Super Touring": "2026-12-11T02:28:18Z"
     },
     "classes": {
-     "Super Touring": "2026-12-11T01:27:41Z"
+     "Super Touring": "2026-12-11T02:28:18Z"
     }
    },
    "practiceMin": 5,
@@ -6317,7 +6317,8 @@
     "2026-12-10T11:15:00Z",
     "2026-12-10T23:15:00Z",
     "2026-12-11T00:15:00Z",
-    "2026-12-11T01:15:00Z"
+    "2026-12-11T01:15:00Z",
+    "2026-12-11T02:15:00Z"
    ],
    "title": "Super Touring",
    "track": "Aut\u00f3dromo Internazionale Enzo e Dino Ferrari - Grand Prix",
@@ -6807,19 +6808,19 @@
    "firstSeen": "2026-11-17T02:29:47Z",
    "game": "rr",
    "id": "rr-n-rburgring-nordschleife-nls",
-   "lastSeen": "2026-12-11T01:57:53Z",
+   "lastSeen": "2026-12-11T02:28:18Z",
    "leadSec": 245,
    "pool": {
     "carIds": {
-     "12163": "2026-12-11T01:57:53Z",
-     "12942": "2026-12-11T01:57:53Z"
+     "12163": "2026-12-11T02:28:18Z",
+     "12942": "2026-12-11T02:28:18Z"
     },
     "cars": {
-     "Porsche 911 GT3 Cup (992)": "2026-12-11T01:57:53Z"
+     "Porsche 911 GT3 Cup (992)": "2026-12-11T02:28:18Z"
     },
     "classes": {
-     "Porsche Carrera Cup Deutschland 2023": "2026-12-11T01:57:53Z",
-     "Porsche Carrera Cup North America 2024": "2026-12-11T01:57:53Z"
+     "Porsche Carrera Cup Deutschland 2023": "2026-12-11T02:28:18Z",
+     "Porsche Carrera Cup North America 2024": "2026-12-11T02:28:18Z"
     }
    },
    "practiceMin": 10,
@@ -6851,21 +6852,21 @@
    "firstSeen": "2026-12-07T14:40:24Z",
    "game": "rr",
    "id": "rr-red-bull-ring-spielberg-grand-prix-circuit",
-   "lastSeen": "2026-12-11T00:27:05Z",
+   "lastSeen": "2026-12-11T02:28:18Z",
    "leadSec": 255,
    "pool": {
     "carIds": {
-     "5051": "2026-12-11T00:27:05Z"
+     "5051": "2026-12-11T02:28:18Z"
     },
     "cars": {
-     "Tatuus F4": "2026-12-11T00:27:05Z"
+     "Tatuus F4": "2026-12-11T02:28:18Z"
     },
     "classes": {
-     "Tatuus F4 Cup": "2026-12-11T00:27:05Z"
+     "Tatuus F4 Cup": "2026-12-11T02:28:18Z"
     }
    },
    "practiceMin": 5,
-   "servers": 1,
+   "servers": 2,
    "starts": [
     "2026-12-08T04:30:00Z",
     "2026-12-08T06:30:00Z",
@@ -6880,7 +6881,8 @@
     "2026-12-10T06:30:00Z",
     "2026-12-10T08:30:00Z",
     "2026-12-10T10:30:00Z",
-    "2026-12-11T00:30:00Z"
+    "2026-12-11T00:30:00Z",
+    "2026-12-11T02:30:00Z"
    ],
    "title": "Tatuus F4 Cup",
    "track": "Red Bull Ring Spielberg - Grand Prix Circuit",
@@ -7296,9 +7298,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-11T01:57:53Z",
+   "checked": "2026-12-11T02:28:18Z",
    "found": 6,
-   "lastOk": "2026-12-11T01:57:53Z",
+   "lastOk": "2026-12-11T02:28:18Z",
    "ok": true
   },
   "ams2": {
@@ -7308,36 +7310,36 @@
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-11T01:57:53Z",
+   "checked": "2026-12-11T02:28:18Z",
    "found": 39,
-   "lastOk": "2026-12-11T01:57:53Z",
+   "lastOk": "2026-12-11T02:28:18Z",
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-11T01:57:53Z",
+   "checked": "2026-12-11T02:28:18Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-11T01:57:53Z",
+   "checked": "2026-12-11T02:28:18Z",
    "feedUpdated": "2026-12-11T01:03:05Z",
    "found": 7,
-   "lastOk": "2026-12-11T01:57:53Z",
+   "lastOk": "2026-12-11T02:28:18Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-11T01:57:53Z",
+    "checked": "2026-12-11T02:28:18Z",
     "found": 3,
     "leadSec": {
-     "Motorsport Arena Oschersleben - Motorsport Arena Oschersleben - Grand Prix": 255,
+     "Aut\u00f3dromo Internazionale Enzo e Dino Ferrari - Grand Prix": 255,
      "N\u00fcrburgring - Nordschleife - NLS": 245,
-     "Road America - Grand Prix": 255
+     "Red Bull Ring Spielberg - Grand Prix Circuit": 255
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-11T01:57:53Z",
+ "updated": "2026-12-11T02:28:18Z",
  "version": 1
 }
