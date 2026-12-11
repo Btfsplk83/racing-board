@@ -275,8 +275,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-11T14:05:31Z",
-  "lastOk": "2026-12-11T14:05:31Z",
+  "fetched": "2026-12-11T14:35:52Z",
+  "lastOk": "2026-12-11T14:35:52Z",
   "rows": [
    {
     "cars": [
@@ -1946,10 +1946,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-11T14:20:00Z",
      "2026-12-11T16:20:00Z",
      "2026-12-11T18:20:00Z",
-     "2026-12-11T20:20:00Z"
+     "2026-12-11T20:20:00Z",
+     "2026-12-11T22:20:00Z"
     ],
     "title": "Open Wheel Championship",
     "track": "Okayama GP",
@@ -2011,10 +2011,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-11T14:20:00Z",
      "2026-12-11T16:20:00Z",
      "2026-12-11T18:20:00Z",
-     "2026-12-11T20:20:00Z"
+     "2026-12-11T20:20:00Z",
+     "2026-12-11T22:20:00Z"
     ],
     "title": "Mazda Cup",
     "track": "Interlagos LFM",
@@ -5857,7 +5857,7 @@
   "Red Bull Ring Spielberg - Grand Prix Circuit": {
    "practiceMin": 5,
    "sec": 255,
-   "seen": "2026-12-11T12:34:45Z"
+   "seen": "2026-12-11T14:35:52Z"
   },
   "Road America - Grand Prix": {
    "practiceMin": 5,
@@ -5946,7 +5946,7 @@
    "game": "acevo",
    "id": "acevo-gp-evo-suzuka-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-11T14:20:48Z",
+   "lastSeen": "2026-12-11T14:35:52Z",
    "starts": [
     "2026-12-09T15:45:00Z",
     "2026-12-09T19:45:00Z",
@@ -5973,7 +5973,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-11T14:20:48Z",
+   "lastSeen": "2026-12-11T14:35:52Z",
    "starts": [
     "2026-12-09T15:00:00Z",
     "2026-12-09T15:30:00Z",
@@ -6007,7 +6007,8 @@
     "2026-12-11T13:30:00Z",
     "2026-12-11T14:00:00Z",
     "2026-12-11T14:30:00Z",
-    "2026-12-11T15:00:00Z"
+    "2026-12-11T15:00:00Z",
+    "2026-12-11T15:30:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Nurburgring - Gp Strecke",
@@ -6041,7 +6042,7 @@
    "game": "acevo",
    "id": "acevo-hot-hatch-heats-brands-hatch-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-11T14:20:48Z",
+   "lastSeen": "2026-12-11T14:35:52Z",
    "starts": [
     "2026-12-09T17:45:00Z",
     "2026-12-09T21:45:00Z",
@@ -6068,7 +6069,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-road-atlanta-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-11T14:20:48Z",
+   "lastSeen": "2026-12-11T14:35:52Z",
    "starts": [
     "2026-12-11T14:00:00Z",
     "2026-12-11T17:00:00Z",
@@ -6106,7 +6107,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-mount-panorama-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-11T14:20:48Z",
+   "lastSeen": "2026-12-11T14:35:52Z",
    "starts": [
     "2026-12-09T15:15:00Z",
     "2026-12-09T15:45:00Z",
@@ -6157,7 +6158,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-11T14:20:48Z",
+   "lastSeen": "2026-12-11T14:35:52Z",
    "starts": [
     "2026-12-09T16:30:00Z",
     "2026-12-09T18:30:00Z",
@@ -6171,7 +6172,8 @@
     "2026-12-11T10:30:00Z",
     "2026-12-11T12:30:00Z",
     "2026-12-11T14:30:00Z",
-    "2026-12-11T16:30:00Z"
+    "2026-12-11T16:30:00Z",
+    "2026-12-11T18:30:00Z"
    ],
    "title": "The Ring",
    "track": "Nurburgring - 24h",
@@ -6897,21 +6899,21 @@
    "firstSeen": "2026-12-07T14:40:24Z",
    "game": "rr",
    "id": "rr-red-bull-ring-spielberg-grand-prix-circuit",
-   "lastSeen": "2026-12-11T12:34:45Z",
+   "lastSeen": "2026-12-11T14:35:52Z",
    "leadSec": 255,
    "pool": {
     "carIds": {
-     "5051": "2026-12-11T12:34:45Z"
+     "5051": "2026-12-11T14:35:52Z"
     },
     "cars": {
-     "Tatuus F4": "2026-12-11T12:34:45Z"
+     "Tatuus F4": "2026-12-11T14:35:52Z"
     },
     "classes": {
-     "Tatuus F4 Cup": "2026-12-11T12:34:45Z"
+     "Tatuus F4 Cup": "2026-12-11T14:35:52Z"
     }
    },
    "practiceMin": 5,
-   "servers": 1,
+   "servers": 3,
    "starts": [
     "2026-12-08T16:30:00Z",
     "2026-12-08T18:30:00Z",
@@ -6926,7 +6928,8 @@
     "2026-12-11T00:30:00Z",
     "2026-12-11T02:30:00Z",
     "2026-12-11T04:30:00Z",
-    "2026-12-11T12:30:00Z"
+    "2026-12-11T12:30:00Z",
+    "2026-12-11T14:30:00Z"
    ],
    "title": "Tatuus F4 Cup",
    "track": "Red Bull Ring Spielberg - Grand Prix Circuit",
@@ -7346,9 +7349,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-11T14:20:48Z",
+   "checked": "2026-12-11T14:35:52Z",
    "found": 6,
-   "lastOk": "2026-12-11T14:20:48Z",
+   "lastOk": "2026-12-11T14:35:52Z",
    "ok": true
   },
   "ams2": {
@@ -7358,34 +7361,34 @@
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-11T14:05:31Z",
+   "checked": "2026-12-11T14:35:52Z",
    "found": 39,
-   "lastOk": "2026-12-11T14:05:31Z",
+   "lastOk": "2026-12-11T14:35:52Z",
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-11T14:20:48Z",
+   "checked": "2026-12-11T14:35:52Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-11T14:20:48Z",
+   "checked": "2026-12-11T14:35:52Z",
    "feedUpdated": "2026-12-11T14:03:29Z",
    "found": 7,
-   "lastOk": "2026-12-11T14:20:48Z",
+   "lastOk": "2026-12-11T14:35:52Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-11T14:05:31Z",
+    "checked": "2026-12-11T14:35:52Z",
     "found": 1,
     "leadSec": {
-     "Road America - Grand Prix": 255
+     "Red Bull Ring Spielberg - Grand Prix Circuit": 255
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-11T14:20:48Z",
+ "updated": "2026-12-11T14:35:52Z",
  "version": 1
 }
