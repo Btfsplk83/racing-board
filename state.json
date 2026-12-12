@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-12-11T17:07:42Z",
-  "lastOk": "2026-12-11T17:07:42Z",
+  "fetched": "2026-12-12T05:54:46Z",
+  "lastOk": "2026-12-12T05:54:46Z",
   "rows": [
    {
     "classes": [
@@ -166,43 +166,6 @@
      "Formula V8 Gen1"
     ],
     "durationMin": 36,
-    "eventName": "F1 V8 Gen 1 Le Mans",
-    "format": "Q 14 min \u00b7 R 22 min",
-    "game": "ams2",
-    "id": "ams2-jr-765247",
-    "league": "Chill Apex Racing",
-    "need": {
-     "cars": {
-      "classes": [
-       "Formula V8 Gen1"
-      ],
-      "dlc": [],
-      "free": true
-     },
-     "track": {
-      "dlc": [
-       {
-        "appid": 2697790,
-        "name": "Circuit des 24 Heures du Mans Pack"
-       }
-      ],
-      "free": false,
-      "name": "Circuit des 24 Heures du Mans"
-     }
-    },
-    "round": 3,
-    "starts": [
-     "2026-12-11T13:42:00Z"
-    ],
-    "title": "Casual Riders",
-    "track": "Circuit des 24 Heures du Mans",
-    "url": "https://chillapexracing.justrace.net/en/events"
-   },
-   {
-    "classes": [
-     "Formula V8 Gen1"
-    ],
-    "durationMin": 36,
     "eventName": "F1 V8 Gen 1 Montr\u00e9al",
     "format": "Q 14 min \u00b7 R 22 min",
     "game": "ams2",
@@ -275,8 +238,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-11T17:38:05Z",
-  "lastOk": "2026-12-11T17:38:05Z",
+  "fetched": "2026-12-12T05:54:46Z",
+  "lastOk": "2026-12-12T05:54:46Z",
   "rows": [
    {
     "cars": [
@@ -309,10 +272,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-11T17:45:00Z",
-     "2026-12-11T18:30:00Z",
-     "2026-12-11T19:15:00Z",
-     "2026-12-11T22:15:00Z"
+     "2026-12-12T11:00:00Z",
+     "2026-12-12T11:45:00Z",
+     "2026-12-12T17:00:00Z",
+     "2026-12-12T17:45:00Z"
     ],
     "title": "Daily Tin Top",
     "track": "Bathurst 2020",
@@ -433,10 +396,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-11T20:00:00Z",
-     "2026-12-11T20:45:00Z",
-     "2026-12-11T21:30:00Z",
-     "2026-12-12T20:00:00Z"
+     "2026-12-12T20:00:00Z",
+     "2026-12-12T20:45:00Z",
+     "2026-12-12T21:30:00Z",
+     "2026-12-13T20:00:00Z"
     ],
     "title": "Formula Trainer",
     "track": "Goi\u00e2nia Short",
@@ -801,21 +764,28 @@
       "free": true
      },
      "track": {
-      "dlc": [],
-      "free": true,
-      "name": "Donington GP"
+      "dlc": [
+       {
+        "appid": 3022980,
+        "name": "Automobilista 2 - IMSA Track Pack",
+        "url": "https://store.steampowered.com/app/3022980/Automobilista_2__IMSA_Track_Pack/"
+       }
+      ],
+      "free": false,
+      "name": "Sebring"
      }
     },
     "source": "lfm",
     "starts": [
-     "2026-12-11T20:00:00Z",
-     "2026-12-11T20:45:00Z",
-     "2026-12-11T21:30:00Z"
+     "2026-12-17T20:00:00Z",
+     "2026-12-17T20:45:00Z",
+     "2026-12-17T21:30:00Z",
+     "2026-12-18T20:00:00Z"
     ],
     "title": "GT Historic Sprint",
-    "track": "Donington GP",
+    "track": "Sebring",
     "url": "https://lowfuelmotorsport.com/series/s24-ams2-gt1-sprint",
-    "week": 9
+    "week": 10
    },
    {
     "cars": [
@@ -1296,10 +1266,10 @@
    },
    {
     "cars": [
-     "Formula RaceRoom 3"
+     "Tatuus F4"
     ],
     "classes": [
-     "FR3 Cup"
+     "Tatuus F4 Cup"
     ],
     "daily": false,
     "dlc": [
@@ -1312,8 +1282,8 @@
       "url": "https://game.raceroom.com/store/cars/tatuus-f4-cup"
      },
      {
-      "name": "Silverstone Circuit Track",
-      "url": "https://game.raceroom.com/store/tracks/all/silverstone-circuit"
+      "name": "Motorsport Arena Oschersleben 2024 Track",
+      "url": "https://game.raceroom.com/store/tracks/all/motorsport-arena-oschersleben-2024"
      }
     ],
     "durationMin": 34,
@@ -1324,13 +1294,13 @@
     "license": "Rookie, SR F",
     "source": "lfm",
     "starts": [
-     "2026-12-11T19:00:00Z",
-     "2026-12-11T19:45:00Z"
+     "2026-12-18T19:00:00Z",
+     "2026-12-18T19:45:00Z"
     ],
     "title": "Open Wheel Cup",
-    "track": "Silverstone Circuit / Grand Prix",
+    "track": "Motorsport Arena Oschersleben 2024 / Short",
     "url": "https://lowfuelmotorsport.com/series/r3e-openwheel-s24",
-    "week": 9
+    "week": 10
    },
    {
     "cars": [
@@ -1447,10 +1417,10 @@
     "license": "Rookie, SR F",
     "source": "lfm",
     "starts": [
-     "2026-12-11T19:00:00Z",
-     "2026-12-11T21:00:00Z",
-     "2026-12-11T23:00:00Z",
-     "2026-12-12T01:00:00Z"
+     "2026-12-12T07:00:00Z",
+     "2026-12-12T09:00:00Z",
+     "2026-12-12T11:00:00Z",
+     "2026-12-12T13:00:00Z"
     ],
     "title": "GT3 Sprint Cup [BETA]",
     "track": "Oulton Park / International",
@@ -1568,15 +1538,15 @@
     "license": "Rookie, SR F",
     "source": "lfm",
     "starts": [
-     "2026-12-11T18:15:00Z",
-     "2026-12-11T19:15:00Z",
-     "2026-12-11T20:15:00Z",
-     "2026-12-11T21:15:00Z"
+     "2026-12-16T18:15:00Z",
+     "2026-12-16T19:15:00Z",
+     "2026-12-16T20:15:00Z",
+     "2026-12-16T21:15:00Z"
     ],
     "title": "TOSS [BETA]",
-    "track": "Monza / GP",
+    "track": "Circuit de Spa Francorchamps / GP",
     "url": "https://lowfuelmotorsport.com/series/acevo-toss-s24",
-    "week": 9
+    "week": 10
    },
    {
     "cars": [
@@ -1709,10 +1679,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-11T19:00:00Z",
-     "2026-12-11T21:00:00Z",
-     "2026-12-11T23:00:00Z",
-     "2026-12-12T01:00:00Z"
+     "2026-12-12T07:00:00Z",
+     "2026-12-12T09:00:00Z",
+     "2026-12-12T11:00:00Z",
+     "2026-12-12T13:00:00Z"
     ],
     "title": "Daily Dash",
     "track": "Road Atlanta Short Course",
@@ -1841,10 +1811,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-11T19:00:00Z",
-     "2026-12-11T21:00:00Z",
-     "2026-12-11T23:00:00Z",
-     "2026-12-12T01:00:00Z"
+     "2026-12-12T07:00:00Z",
+     "2026-12-12T09:00:00Z",
+     "2026-12-12T11:00:00Z",
+     "2026-12-12T13:00:00Z"
     ],
     "title": "Supra Cup",
     "track": "Sepang",
@@ -1946,10 +1916,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-11T18:20:00Z",
-     "2026-12-11T20:20:00Z",
-     "2026-12-11T22:20:00Z",
-     "2026-12-12T00:20:00Z"
+     "2026-12-12T06:20:00Z",
+     "2026-12-12T08:20:00Z",
+     "2026-12-12T10:20:00Z",
+     "2026-12-12T12:20:00Z"
     ],
     "title": "Open Wheel Championship",
     "track": "Okayama GP",
@@ -2011,10 +1981,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-11T18:20:00Z",
-     "2026-12-11T20:20:00Z",
-     "2026-12-11T22:20:00Z",
-     "2026-12-12T00:20:00Z"
+     "2026-12-12T06:20:00Z",
+     "2026-12-12T08:20:00Z",
+     "2026-12-12T10:20:00Z",
+     "2026-12-12T12:20:00Z"
     ],
     "title": "Mazda Cup",
     "track": "Interlagos LFM",
@@ -2080,10 +2050,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-11T17:40:00Z",
-     "2026-12-11T19:40:00Z",
-     "2026-12-11T21:40:00Z",
-     "2026-12-11T23:40:00Z"
+     "2026-12-12T07:40:00Z",
+     "2026-12-12T09:40:00Z",
+     "2026-12-12T11:40:00Z",
+     "2026-12-12T13:40:00Z"
     ],
     "title": "TCR Cup",
     "track": "Sepang",
@@ -2140,10 +2110,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-11T17:40:00Z",
-     "2026-12-11T19:40:00Z",
-     "2026-12-11T21:40:00Z",
-     "2026-12-11T23:40:00Z"
+     "2026-12-12T07:40:00Z",
+     "2026-12-12T09:40:00Z",
+     "2026-12-12T11:40:00Z",
+     "2026-12-12T13:40:00Z"
     ],
     "title": "Daytona Prototypes",
     "track": "Spa Francorchamps (Rolling)",
@@ -2307,8 +2277,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-12-11T17:03:35Z",
-  "fetched": "2026-12-11T17:07:42Z",
+  "feedUpdated": "2026-12-12T05:03:57Z",
+  "fetched": "2026-12-12T05:54:46Z",
   "series": [
    {
     "anchors": [
@@ -5946,7 +5916,7 @@
    "game": "acevo",
    "id": "acevo-gp-evo-suzuka-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-11T17:38:05Z",
+   "lastSeen": "2026-12-12T05:54:46Z",
    "starts": [
     "2026-12-09T15:45:00Z",
     "2026-12-09T19:45:00Z",
@@ -5957,7 +5927,9 @@
     "2026-12-11T11:45:00Z",
     "2026-12-11T15:45:00Z",
     "2026-12-11T19:45:00Z",
-    "2026-12-11T23:45:00Z"
+    "2026-12-11T23:45:00Z",
+    "2026-12-12T11:45:00Z",
+    "2026-12-12T15:45:00Z"
    ],
    "title": "GP EVO",
    "track": "Suzuka - GP",
@@ -5974,7 +5946,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-11T17:38:05Z",
+   "lastSeen": "2026-12-12T05:54:46Z",
    "starts": [
     "2026-12-09T15:00:00Z",
     "2026-12-09T15:30:00Z",
@@ -6015,7 +5987,9 @@
     "2026-12-11T17:00:00Z",
     "2026-12-11T17:30:00Z",
     "2026-12-11T18:00:00Z",
-    "2026-12-11T18:30:00Z"
+    "2026-12-11T18:30:00Z",
+    "2026-12-12T09:00:00Z",
+    "2026-12-12T09:30:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Nurburgring - Gp Strecke",
@@ -6049,7 +6023,7 @@
    "game": "acevo",
    "id": "acevo-hot-hatch-heats-brands-hatch-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-11T17:38:05Z",
+   "lastSeen": "2026-12-12T05:54:46Z",
    "starts": [
     "2026-12-09T17:45:00Z",
     "2026-12-09T21:45:00Z",
@@ -6059,7 +6033,9 @@
     "2026-12-11T09:45:00Z",
     "2026-12-11T13:45:00Z",
     "2026-12-11T17:45:00Z",
-    "2026-12-11T21:45:00Z"
+    "2026-12-11T21:45:00Z",
+    "2026-12-12T09:45:00Z",
+    "2026-12-12T13:45:00Z"
    ],
    "title": "Hot Hatch Heats",
    "track": "Brands Hatch - GP",
@@ -6076,12 +6052,13 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-road-atlanta-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-11T17:38:05Z",
+   "lastSeen": "2026-12-12T05:54:46Z",
    "starts": [
     "2026-12-11T14:00:00Z",
     "2026-12-11T17:00:00Z",
     "2026-12-11T20:00:00Z",
-    "2026-12-12T14:00:00Z"
+    "2026-12-12T14:00:00Z",
+    "2026-12-12T17:00:00Z"
    ],
    "title": "Mini Enduro",
    "track": "Road Atlanta - GP",
@@ -6115,7 +6092,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-mount-panorama-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-11T17:38:05Z",
+   "lastSeen": "2026-12-12T05:54:46Z",
    "starts": [
     "2026-12-09T15:15:00Z",
     "2026-12-09T15:45:00Z",
@@ -6155,7 +6132,9 @@
     "2026-12-11T16:45:00Z",
     "2026-12-11T17:15:00Z",
     "2026-12-11T17:45:00Z",
-    "2026-12-11T18:15:00Z"
+    "2026-12-11T18:15:00Z",
+    "2026-12-12T09:15:00Z",
+    "2026-12-12T09:45:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Mount Panorama - GP",
@@ -6172,7 +6151,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-11T17:38:05Z",
+   "lastSeen": "2026-12-12T05:54:46Z",
    "starts": [
     "2026-12-09T16:30:00Z",
     "2026-12-09T18:30:00Z",
@@ -6188,7 +6167,9 @@
     "2026-12-11T14:30:00Z",
     "2026-12-11T16:30:00Z",
     "2026-12-11T18:30:00Z",
-    "2026-12-11T20:30:00Z"
+    "2026-12-11T20:30:00Z",
+    "2026-12-12T10:30:00Z",
+    "2026-12-12T12:30:00Z"
    ],
    "title": "The Ring",
    "track": "Nurburgring - 24h",
@@ -6368,10 +6349,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-09T02:15:00Z",
-    "2026-12-09T03:15:00Z",
-    "2026-12-09T04:15:00Z",
-    "2026-12-09T05:15:00Z",
     "2026-12-09T06:15:00Z",
     "2026-12-09T07:15:00Z",
     "2026-12-09T15:15:00Z",
@@ -6653,72 +6630,6 @@
    "track": "Circuit Zolder - Grand Prix",
    "trackId": 1683
   },
-  "rr-fliegerhorst-wunstorf-full-circuit": {
-   "carIds": [
-    12556,
-    12561,
-    12652,
-    12829,
-    13049,
-    13065,
-    13183,
-    13539,
-    13548
-   ],
-   "cars": [
-    "Alfa Romeo 156 Super Touring",
-    "Audi A4 Super Touring 1995",
-    "BMW 320i E36 Super Touring",
-    "Ford Mondeo Super Touring",
-    "Opel Vectra Super Touring",
-    "Peugeot 406 Super Touring 1998",
-    "Renault Laguna Super Touring",
-    "Volvo 850 Super Touring",
-    "Volvo S40 Super Touring"
-   ],
-   "classes": [
-    "Super Touring"
-   ],
-   "durationMin": 40,
-   "firstSeen": "2026-12-03T19:33:45Z",
-   "game": "rr",
-   "id": "rr-fliegerhorst-wunstorf-full-circuit",
-   "lastSeen": "2026-12-03T20:04:03Z",
-   "leadSec": 856,
-   "pool": {
-    "carIds": {
-     "12556": "2026-12-03T20:04:03Z",
-     "12561": "2026-12-03T20:04:03Z",
-     "12652": "2026-12-03T20:04:03Z",
-     "12829": "2026-12-03T20:04:03Z",
-     "13049": "2026-12-03T20:04:03Z",
-     "13065": "2026-12-03T20:04:03Z",
-     "13183": "2026-12-03T20:04:03Z",
-     "13539": "2026-12-03T20:04:03Z",
-     "13548": "2026-12-03T20:04:03Z"
-    },
-    "cars": {
-     "Alfa Romeo 156 Super Touring": "2026-12-03T20:04:03Z",
-     "Audi A4 Super Touring 1995": "2026-12-03T20:04:03Z",
-     "BMW 320i E36 Super Touring": "2026-12-03T20:04:03Z",
-     "Ford Mondeo Super Touring": "2026-12-03T20:04:03Z",
-     "Opel Vectra Super Touring": "2026-12-03T20:04:03Z",
-     "Peugeot 406 Super Touring 1998": "2026-12-03T20:04:03Z",
-     "Renault Laguna Super Touring": "2026-12-03T20:04:03Z",
-     "Volvo 850 Super Touring": "2026-12-03T20:04:03Z",
-     "Volvo S40 Super Touring": "2026-12-03T20:04:03Z"
-    },
-    "classes": {
-     "Super Touring": "2026-12-03T20:04:03Z"
-    }
-   },
-   "practiceMin": 10,
-   "servers": 4,
-   "starts": [],
-   "title": "Super Touring",
-   "track": "Fliegerhorst Wunstorf - Full Circuit",
-   "trackId": 13431
-  },
   "rr-mid-ohio-sports-car-course-chicane": {
    "carIds": [
     2705,
@@ -6765,8 +6676,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-08T19:00:00Z",
-    "2026-12-08T21:00:00Z",
     "2026-12-09T17:00:00Z",
     "2026-12-09T19:00:00Z",
     "2026-12-11T01:00:00Z",
@@ -6840,11 +6749,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-09T01:45:00Z",
-    "2026-12-09T02:45:00Z",
-    "2026-12-09T03:45:00Z",
-    "2026-12-09T04:45:00Z",
-    "2026-12-09T05:45:00Z",
     "2026-12-09T14:45:00Z",
     "2026-12-09T15:45:00Z",
     "2026-12-09T16:45:00Z",
@@ -6902,9 +6806,6 @@
    "practiceMin": 10,
    "servers": 1,
    "starts": [
-    "2026-12-08T18:00:00Z",
-    "2026-12-08T20:00:00Z",
-    "2026-12-09T02:00:00Z",
     "2026-12-09T18:00:00Z",
     "2026-12-09T20:00:00Z",
     "2026-12-10T11:00:00Z",
@@ -6944,8 +6845,6 @@
    "practiceMin": 5,
    "servers": 4,
    "starts": [
-    "2026-12-08T18:30:00Z",
-    "2026-12-08T20:30:00Z",
     "2026-12-09T06:30:00Z",
     "2026-12-09T16:30:00Z",
     "2026-12-09T18:30:00Z",
@@ -7078,10 +6977,6 @@
    "practiceMin": 5,
    "servers": 4,
    "starts": [
-    "2026-12-08T18:00:00Z",
-    "2026-12-08T19:00:00Z",
-    "2026-12-08T20:00:00Z",
-    "2026-12-08T21:00:00Z",
     "2026-12-09T07:00:00Z",
     "2026-12-09T15:00:00Z",
     "2026-12-09T16:00:00Z",
@@ -7140,7 +7035,6 @@
    "practiceMin": 5,
    "servers": 7,
    "starts": [
-    "2026-12-08T19:30:00Z",
     "2026-12-09T07:30:00Z",
     "2026-12-09T15:30:00Z",
     "2026-12-09T17:30:00Z",
@@ -7391,46 +7285,44 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-11T17:38:05Z",
+   "checked": "2026-12-12T05:54:46Z",
    "found": 6,
-   "lastOk": "2026-12-11T17:38:05Z",
+   "lastOk": "2026-12-12T05:54:46Z",
    "ok": true
   },
   "ams2": {
-   "checked": "2026-12-11T17:07:42Z",
-   "found": 7,
-   "lastOk": "2026-12-11T17:07:42Z",
+   "checked": "2026-12-12T05:54:46Z",
+   "found": 6,
+   "lastOk": "2026-12-12T05:54:46Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-11T17:38:05Z",
+   "checked": "2026-12-12T05:54:46Z",
    "found": 39,
-   "lastOk": "2026-12-11T17:38:05Z",
+   "lastOk": "2026-12-12T05:54:46Z",
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-11T17:43:11Z",
+   "checked": "2026-12-12T05:54:46Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-11T17:43:11Z",
-   "feedUpdated": "2026-12-11T17:03:35Z",
+   "checked": "2026-12-12T05:54:46Z",
+   "feedUpdated": "2026-12-12T05:03:57Z",
    "found": 7,
-   "lastOk": "2026-12-11T17:43:11Z",
+   "lastOk": "2026-12-12T05:54:46Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-11T17:38:05Z",
-    "found": 1,
-    "leadSec": {
-     "Sepang International Circuit - Grand Prix": 255
-    },
+    "checked": "2026-12-12T05:54:46Z",
+    "found": 0,
+    "leadSec": {},
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-11T17:43:11Z",
+ "updated": "2026-12-12T05:54:46Z",
  "version": 1
 }
