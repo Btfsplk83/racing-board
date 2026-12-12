@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-12-12T07:56:03Z",
-  "lastOk": "2026-12-12T07:56:03Z",
+  "fetched": "2026-12-12T08:56:41Z",
+  "lastOk": "2026-12-12T08:56:41Z",
   "rows": [
    {
     "classes": [
@@ -238,8 +238,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-12T08:26:28Z",
-  "lastOk": "2026-12-12T08:26:28Z",
+  "fetched": "2026-12-12T08:56:41Z",
+  "lastOk": "2026-12-12T08:56:41Z",
   "rows": [
    {
     "cars": [
@@ -2277,8 +2277,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-12-12T07:04:01Z",
-  "fetched": "2026-12-12T07:56:03Z",
+  "feedUpdated": "2026-12-12T08:04:02Z",
+  "fetched": "2026-12-12T08:56:41Z",
   "series": [
    {
     "anchors": [
@@ -5817,7 +5817,7 @@
   "Motorsport Arena Oschersleben - Motorsport Arena Oschersleben - Grand Prix": {
    "practiceMin": 5,
    "sec": 255,
-   "seen": "2026-12-12T07:56:03Z"
+   "seen": "2026-12-12T08:56:41Z"
   },
   "N\u00fcrburgring - Nordschleife - NLS": {
    "practiceMin": 10,
@@ -5916,7 +5916,7 @@
    "game": "acevo",
    "id": "acevo-gp-evo-suzuka-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-12T08:26:28Z",
+   "lastSeen": "2026-12-12T08:56:41Z",
    "starts": [
     "2026-12-09T15:45:00Z",
     "2026-12-09T19:45:00Z",
@@ -5946,7 +5946,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-12T08:26:28Z",
+   "lastSeen": "2026-12-12T08:56:41Z",
    "starts": [
     "2026-12-09T15:00:00Z",
     "2026-12-09T15:30:00Z",
@@ -6023,7 +6023,7 @@
    "game": "acevo",
    "id": "acevo-hot-hatch-heats-brands-hatch-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-12T08:26:28Z",
+   "lastSeen": "2026-12-12T08:56:41Z",
    "starts": [
     "2026-12-09T17:45:00Z",
     "2026-12-09T21:45:00Z",
@@ -6052,7 +6052,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-road-atlanta-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-12T08:26:28Z",
+   "lastSeen": "2026-12-12T08:56:41Z",
    "starts": [
     "2026-12-11T14:00:00Z",
     "2026-12-11T17:00:00Z",
@@ -6092,7 +6092,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-mount-panorama-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-12T08:26:28Z",
+   "lastSeen": "2026-12-12T08:56:41Z",
    "starts": [
     "2026-12-09T15:15:00Z",
     "2026-12-09T15:45:00Z",
@@ -6151,7 +6151,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-12T08:26:28Z",
+   "lastSeen": "2026-12-12T08:56:41Z",
    "starts": [
     "2026-12-09T16:30:00Z",
     "2026-12-09T18:30:00Z",
@@ -6690,12 +6690,14 @@
   "rr-motorsport-arena-oschersleben-motorsport-arena-oschersleben-grand-prix": {
    "carIds": [
     2417,
+    5399,
     5402,
     5411
    ],
    "cars": [
     "Audi RS 5 DTM 2016",
     "BMW M3 DTM ",
+    "BMW M4 DTM 2016",
     "Mercedes-AMG C 63 DTM 2016"
    ],
    "classes": [
@@ -6706,22 +6708,24 @@
    "firstSeen": "2026-12-07T07:49:59Z",
    "game": "rr",
    "id": "rr-motorsport-arena-oschersleben-motorsport-arena-oschersleben-grand-prix",
-   "lastSeen": "2026-12-12T07:56:03Z",
+   "lastSeen": "2026-12-12T08:56:41Z",
    "leadSec": 255,
    "pool": {
     "carIds": {
-     "2417": "2026-12-12T07:56:03Z",
-     "5402": "2026-12-12T07:56:03Z",
-     "5411": "2026-12-12T07:56:03Z"
+     "2417": "2026-12-12T08:56:41Z",
+     "5399": "2026-12-12T08:56:41Z",
+     "5402": "2026-12-12T08:56:41Z",
+     "5411": "2026-12-12T08:56:41Z"
     },
     "cars": {
-     "Audi RS 5 DTM 2016": "2026-12-12T07:56:03Z",
-     "BMW M3 DTM ": "2026-12-12T07:56:03Z",
-     "Mercedes-AMG C 63 DTM 2016": "2026-12-12T07:56:03Z"
+     "Audi RS 5 DTM 2016": "2026-12-12T08:56:41Z",
+     "BMW M3 DTM ": "2026-12-12T08:56:41Z",
+     "BMW M4 DTM 2016": "2026-12-12T08:56:41Z",
+     "Mercedes-AMG C 63 DTM 2016": "2026-12-12T08:56:41Z"
     },
     "classes": {
-     "DTM 2013": "2026-12-12T07:56:03Z",
-     "DTM 2016": "2026-12-12T07:56:03Z"
+     "DTM 2013": "2026-12-12T08:56:41Z",
+     "DTM 2016": "2026-12-12T08:56:41Z"
     }
    },
    "practiceMin": 5,
@@ -6746,7 +6750,8 @@
     "2026-12-11T03:45:00Z",
     "2026-12-11T11:45:00Z",
     "2026-12-12T06:45:00Z",
-    "2026-12-12T07:45:00Z"
+    "2026-12-12T07:45:00Z",
+    "2026-12-12T08:45:00Z"
    ],
    "title": "DTM 2013 + DTM 2016",
    "track": "Motorsport Arena Oschersleben - Motorsport Arena Oschersleben - Grand Prix",
@@ -7263,48 +7268,46 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-12T08:26:28Z",
+   "checked": "2026-12-12T08:56:41Z",
    "found": 6,
-   "lastOk": "2026-12-12T08:26:28Z",
+   "lastOk": "2026-12-12T08:56:41Z",
    "ok": true
   },
   "ams2": {
-   "checked": "2026-12-12T07:56:03Z",
+   "checked": "2026-12-12T08:56:41Z",
    "found": 6,
-   "lastOk": "2026-12-12T07:56:03Z",
+   "lastOk": "2026-12-12T08:56:41Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-12T08:26:28Z",
+   "checked": "2026-12-12T08:56:41Z",
    "found": 39,
-   "lastOk": "2026-12-12T08:26:28Z",
+   "lastOk": "2026-12-12T08:56:41Z",
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-12T08:31:34Z",
+   "checked": "2026-12-12T09:01:56Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-12T08:31:34Z",
-   "feedUpdated": "2026-12-12T07:04:01Z",
+   "checked": "2026-12-12T09:01:56Z",
+   "feedUpdated": "2026-12-12T08:04:02Z",
    "found": 7,
-   "lastOk": "2026-12-12T08:31:34Z",
+   "lastOk": "2026-12-12T09:01:56Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-12T08:26:28Z",
-    "found": 3,
+    "checked": "2026-12-12T08:56:41Z",
+    "found": 1,
     "leadSec": {
-     "Aut\u00f3dromo Internazionale Enzo e Dino Ferrari - Grand Prix": 255,
-     "Mid-Ohio Sports Car Course - Chicane": 255,
-     "Red Bull Ring Spielberg - Grand Prix Circuit": 255
+     "Motorsport Arena Oschersleben - Motorsport Arena Oschersleben - Grand Prix": 255
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-12T08:31:34Z",
+ "updated": "2026-12-12T09:01:56Z",
  "version": 1
 }
