@@ -5869,7 +5869,7 @@
    "game": "acevo",
    "id": "acevo-gp-evo-suzuka-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-13T13:32:08Z",
+   "lastSeen": "2026-12-13T13:47:16Z",
    "starts": [
     "2026-12-10T15:45:00Z",
     "2026-12-10T23:45:00Z",
@@ -5899,7 +5899,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-13T13:32:08Z",
+   "lastSeen": "2026-12-13T13:47:16Z",
    "starts": [
     "2026-12-10T23:00:00Z",
     "2026-12-10T23:30:00Z",
@@ -5976,9 +5976,8 @@
    "game": "acevo",
    "id": "acevo-hot-hatch-heats-brands-hatch-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-13T13:32:08Z",
+   "lastSeen": "2026-12-13T13:47:16Z",
    "starts": [
-    "2026-12-10T13:45:00Z",
     "2026-12-10T17:45:00Z",
     "2026-12-11T09:45:00Z",
     "2026-12-11T13:45:00Z",
@@ -5989,7 +5988,8 @@
     "2026-12-12T17:45:00Z",
     "2026-12-13T09:45:00Z",
     "2026-12-13T13:45:00Z",
-    "2026-12-13T17:45:00Z"
+    "2026-12-13T17:45:00Z",
+    "2026-12-13T21:45:00Z"
    ],
    "title": "Hot Hatch Heats",
    "track": "Brands Hatch - GP",
@@ -6006,7 +6006,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-road-atlanta-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-13T13:32:08Z",
+   "lastSeen": "2026-12-13T13:47:16Z",
    "starts": [
     "2026-12-11T14:00:00Z",
     "2026-12-11T17:00:00Z",
@@ -6048,7 +6048,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-mount-panorama-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-13T13:32:08Z",
+   "lastSeen": "2026-12-13T13:47:16Z",
    "starts": [
     "2026-12-10T23:15:00Z",
     "2026-12-10T23:45:00Z",
@@ -6091,7 +6091,8 @@
     "2026-12-13T12:45:00Z",
     "2026-12-13T13:15:00Z",
     "2026-12-13T13:45:00Z",
-    "2026-12-13T14:15:00Z"
+    "2026-12-13T14:15:00Z",
+    "2026-12-13T14:45:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Mount Panorama - GP",
@@ -6108,7 +6109,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-13T13:32:08Z",
+   "lastSeen": "2026-12-13T13:47:16Z",
    "starts": [
     "2026-12-10T14:30:00Z",
     "2026-12-11T00:30:00Z",
@@ -7365,9 +7366,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-13T13:32:08Z",
+   "checked": "2026-12-13T13:47:16Z",
    "found": 6,
-   "lastOk": "2026-12-13T13:32:08Z",
+   "lastOk": "2026-12-13T13:47:16Z",
    "ok": true
   },
   "ams2": {
@@ -7383,16 +7384,16 @@
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-13T13:32:08Z",
+   "checked": "2026-12-13T13:47:16Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-13T13:32:08Z",
+   "checked": "2026-12-13T13:47:16Z",
    "feedUpdated": "2026-12-13T12:04:55Z",
    "found": 7,
-   "lastOk": "2026-12-13T13:32:08Z",
+   "lastOk": "2026-12-13T13:47:16Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-13T13:32:08Z",
@@ -7406,6 +7407,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-13T13:32:08Z",
+ "updated": "2026-12-13T13:47:16Z",
  "version": 1
 }
