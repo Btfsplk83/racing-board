@@ -5967,7 +5967,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-14T02:28:00Z",
+   "lastSeen": "2026-12-14T02:43:10Z",
    "starts": [
     "2026-12-11T09:00:00Z",
     "2026-12-11T09:30:00Z",
@@ -6118,7 +6118,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-mount-panorama-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-14T02:28:00Z",
+   "lastSeen": "2026-12-14T02:43:10Z",
    "starts": [
     "2026-12-11T09:15:00Z",
     "2026-12-11T09:45:00Z",
@@ -6859,7 +6859,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-11T02:30:00Z",
     "2026-12-11T04:30:00Z",
     "2026-12-11T12:30:00Z",
     "2026-12-11T14:30:00Z",
@@ -7324,9 +7323,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-14T02:28:00Z",
+   "checked": "2026-12-14T02:43:10Z",
    "found": 2,
-   "lastOk": "2026-12-14T02:28:00Z",
+   "lastOk": "2026-12-14T02:43:10Z",
    "ok": true
   },
   "ams2": {
@@ -7342,16 +7341,16 @@
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-14T02:33:07Z",
+   "checked": "2026-12-14T02:48:12Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-14T02:33:07Z",
+   "checked": "2026-12-14T02:48:12Z",
    "feedUpdated": "2026-12-14T01:05:20Z",
    "found": 7,
-   "lastOk": "2026-12-14T02:33:07Z",
+   "lastOk": "2026-12-14T02:48:12Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-14T02:28:00Z",
@@ -7369,6 +7368,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-14T02:33:07Z",
+ "updated": "2026-12-14T02:48:12Z",
  "version": 1
 }
