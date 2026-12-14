@@ -309,8 +309,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-14T07:00:48Z",
-  "lastOk": "2026-12-14T07:00:48Z",
+  "fetched": "2026-12-14T07:31:13Z",
+  "lastOk": "2026-12-14T07:31:13Z",
   "rows": [
    {
     "cars": [
@@ -5847,6 +5847,16 @@
    "sec": 255,
    "seen": "2026-12-14T02:28:00Z"
   },
+  "N\u00fcrburgring - Nordschleife - Nordschleife": {
+   "practiceMin": 5,
+   "sec": 255,
+   "seen": "2026-12-14T07:31:13Z"
+  },
+  "RaceRoom Raceway - Bridge": {
+   "practiceMin": 5,
+   "sec": 255,
+   "seen": "2026-12-14T07:31:13Z"
+  },
   "Red Bull Ring Spielberg - Grand Prix Circuit": {
    "practiceMin": 5,
    "sec": 255,
@@ -5967,7 +5977,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-14T07:00:48Z",
+   "lastSeen": "2026-12-14T07:31:13Z",
    "starts": [
     "2026-12-11T09:00:00Z",
     "2026-12-11T09:30:00Z",
@@ -6118,7 +6128,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-mount-panorama-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-14T07:00:48Z",
+   "lastSeen": "2026-12-14T07:31:13Z",
    "starts": [
     "2026-12-11T09:15:00Z",
     "2026-12-11T09:45:00Z",
@@ -6859,6 +6869,94 @@
    "track": "N\u00fcrburgring - Nordschleife - NLS",
    "trackId": 2812
   },
+  "rr-n-rburgring-nordschleife-nordschleife": {
+   "carIds": [
+    8645,
+    12556,
+    12829,
+    13049,
+    13548
+   ],
+   "cars": [
+    "Alfa Romeo 156 Super Touring",
+    "BMW 320i E36 Super Touring",
+    "Ford Mondeo Super Touring",
+    "Honda Accord Super Touring",
+    "Volvo S40 Super Touring"
+   ],
+   "classes": [
+    "Super Touring"
+   ],
+   "durationMin": 15,
+   "firstSeen": "2026-12-14T07:31:13Z",
+   "game": "rr",
+   "id": "rr-n-rburgring-nordschleife-nordschleife",
+   "lastSeen": "2026-12-14T07:31:13Z",
+   "leadSec": 255,
+   "pool": {
+    "carIds": {
+     "12556": "2026-12-14T07:31:13Z",
+     "12829": "2026-12-14T07:31:13Z",
+     "13049": "2026-12-14T07:31:13Z",
+     "13548": "2026-12-14T07:31:13Z",
+     "8645": "2026-12-14T07:31:13Z"
+    },
+    "cars": {
+     "Alfa Romeo 156 Super Touring": "2026-12-14T07:31:13Z",
+     "BMW 320i E36 Super Touring": "2026-12-14T07:31:13Z",
+     "Ford Mondeo Super Touring": "2026-12-14T07:31:13Z",
+     "Honda Accord Super Touring": "2026-12-14T07:31:13Z",
+     "Volvo S40 Super Touring": "2026-12-14T07:31:13Z"
+    },
+    "classes": {
+     "Super Touring": "2026-12-14T07:31:13Z"
+    }
+   },
+   "practiceMin": 5,
+   "servers": 1,
+   "starts": [
+    "2026-12-14T07:15:00Z"
+   ],
+   "title": "Super Touring",
+   "track": "N\u00fcrburgring - Nordschleife - Nordschleife",
+   "trackId": 2812
+  },
+  "rr-raceroom-raceway-bridge": {
+   "carIds": [
+    13394
+   ],
+   "cars": [
+    "Alpine A110 Cup"
+   ],
+   "classes": [
+    "Alpine A110 Cup"
+   ],
+   "durationMin": 15,
+   "firstSeen": "2026-12-14T07:31:13Z",
+   "game": "rr",
+   "id": "rr-raceroom-raceway-bridge",
+   "lastSeen": "2026-12-14T07:31:13Z",
+   "leadSec": 255,
+   "pool": {
+    "carIds": {
+     "13394": "2026-12-14T07:31:13Z"
+    },
+    "cars": {
+     "Alpine A110 Cup": "2026-12-14T07:31:13Z"
+    },
+    "classes": {
+     "Alpine A110 Cup": "2026-12-14T07:31:13Z"
+    }
+   },
+   "practiceMin": 5,
+   "servers": 2,
+   "starts": [
+    "2026-12-14T07:30:00Z"
+   ],
+   "title": "Alpine A110 Cup",
+   "track": "RaceRoom Raceway - Bridge",
+   "trackId": 262
+  },
   "rr-red-bull-ring-spielberg-grand-prix-circuit": {
    "carIds": [
     5051
@@ -7385,9 +7483,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-14T07:00:48Z",
+   "checked": "2026-12-14T07:31:13Z",
    "found": 2,
-   "lastOk": "2026-12-14T07:00:48Z",
+   "lastOk": "2026-12-14T07:31:13Z",
    "ok": true
   },
   "ams2": {
@@ -7397,34 +7495,35 @@
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-14T07:00:48Z",
+   "checked": "2026-12-14T07:31:13Z",
    "found": 38,
-   "lastOk": "2026-12-14T07:00:48Z",
+   "lastOk": "2026-12-14T07:31:13Z",
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-14T07:00:48Z",
+   "checked": "2026-12-14T07:31:13Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-14T07:00:48Z",
+   "checked": "2026-12-14T07:31:13Z",
    "feedUpdated": "2026-12-14T06:05:30Z",
    "found": 7,
-   "lastOk": "2026-12-14T07:00:48Z",
+   "lastOk": "2026-12-14T07:31:13Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-14T07:00:48Z",
-    "found": 1,
+    "checked": "2026-12-14T07:31:13Z",
+    "found": 2,
     "leadSec": {
-     "Motorsport Arena Oschersleben - Motorsport Arena Oschersleben - Grand Prix": 255
+     "N\u00fcrburgring - Nordschleife - Nordschleife": 255,
+     "RaceRoom Raceway - Bridge": 255
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-14T07:00:48Z",
+ "updated": "2026-12-14T07:31:13Z",
  "version": 1
 }
