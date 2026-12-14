@@ -309,8 +309,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-14T04:59:34Z",
-  "lastOk": "2026-12-14T04:59:34Z",
+  "fetched": "2026-12-14T05:29:57Z",
+  "lastOk": "2026-12-14T05:29:57Z",
   "rows": [
    {
     "cars": [
@@ -1427,10 +1427,10 @@
     "license": "Rookie, SR F",
     "source": "lfm",
     "starts": [
-     "2026-12-14T05:00:00Z",
      "2026-12-14T07:00:00Z",
      "2026-12-14T09:00:00Z",
-     "2026-12-14T11:00:00Z"
+     "2026-12-14T11:00:00Z",
+     "2026-12-14T13:00:00Z"
     ],
     "title": "GT3 Sprint Cup [BETA]",
     "track": "Circuit Of The Americas / GP",
@@ -1697,10 +1697,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-14T05:00:00Z",
      "2026-12-14T07:00:00Z",
      "2026-12-14T09:00:00Z",
-     "2026-12-14T11:00:00Z"
+     "2026-12-14T11:00:00Z",
+     "2026-12-14T13:00:00Z"
     ],
     "title": "Daily Dash",
     "track": "Donington Park 2023 National LFM",
@@ -1831,10 +1831,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-14T05:00:00Z",
      "2026-12-14T07:00:00Z",
      "2026-12-14T09:00:00Z",
-     "2026-12-14T11:00:00Z"
+     "2026-12-14T11:00:00Z",
+     "2026-12-14T13:00:00Z"
     ],
     "title": "Supra Cup",
     "track": "Croft",
@@ -5800,7 +5800,7 @@
   "Aut\u00f3dromo Internazionale Enzo e Dino Ferrari - Grand Prix": {
    "practiceMin": 5,
    "sec": 255,
-   "seen": "2026-12-14T04:29:20Z"
+   "seen": "2026-12-14T05:29:57Z"
   },
   "Circuit Zandvoort - Modern - Grand Prix": {
    "practiceMin": 5,
@@ -5865,7 +5865,7 @@
   "Sepang International Circuit - Grand Prix": {
    "practiceMin": 5,
    "sec": 255,
-   "seen": "2026-12-14T03:28:39Z"
+   "seen": "2026-12-14T05:29:57Z"
   },
   "Silverstone Circuit - 2001 - National": {
    "practiceMin": 5,
@@ -5967,7 +5967,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-nurburgring-gp-strecke",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-14T04:59:34Z",
+   "lastSeen": "2026-12-14T05:29:57Z",
    "starts": [
     "2026-12-11T09:00:00Z",
     "2026-12-11T09:30:00Z",
@@ -6118,7 +6118,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-mount-panorama-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-14T04:59:34Z",
+   "lastSeen": "2026-12-14T05:29:57Z",
    "starts": [
     "2026-12-11T09:15:00Z",
     "2026-12-11T09:45:00Z",
@@ -6329,6 +6329,7 @@
     13049,
     13065,
     13183,
+    13539,
     13548
    ],
    "cars": [
@@ -6338,6 +6339,7 @@
     "Ford Mondeo Super Touring",
     "Honda Accord Super Touring",
     "Opel Vectra Super Touring",
+    "Peugeot 406 Super Touring 1998",
     "Renault Laguna Super Touring",
     "Volvo 850 Super Touring",
     "Volvo S40 Super Touring"
@@ -6349,33 +6351,35 @@
    "firstSeen": "2026-12-07T07:19:43Z",
    "game": "rr",
    "id": "rr-aut-dromo-internazionale-enzo-e-dino-ferrari-grand-prix",
-   "lastSeen": "2026-12-14T04:29:20Z",
+   "lastSeen": "2026-12-14T05:29:57Z",
    "leadSec": 255,
    "pool": {
     "carIds": {
-     "12556": "2026-12-14T04:29:20Z",
-     "12561": "2026-12-14T04:29:20Z",
+     "12556": "2026-12-14T05:29:57Z",
+     "12561": "2026-12-14T05:29:57Z",
      "12652": "2026-12-14T03:28:39Z",
-     "12829": "2026-12-14T04:29:20Z",
-     "13049": "2026-12-14T04:29:20Z",
-     "13065": "2026-12-14T04:29:20Z",
+     "12829": "2026-12-14T05:29:57Z",
+     "13049": "2026-12-14T05:29:57Z",
+     "13065": "2026-12-14T05:29:57Z",
      "13183": "2026-12-14T04:29:20Z",
-     "13548": "2026-12-14T04:29:20Z",
-     "8645": "2026-12-14T03:28:39Z"
+     "13539": "2026-12-14T05:29:57Z",
+     "13548": "2026-12-14T05:29:57Z",
+     "8645": "2026-12-14T05:29:57Z"
     },
     "cars": {
-     "Alfa Romeo 156 Super Touring": "2026-12-14T04:29:20Z",
-     "Audi A4 Super Touring 1995": "2026-12-14T04:29:20Z",
-     "BMW 320i E36 Super Touring": "2026-12-14T04:29:20Z",
-     "Ford Mondeo Super Touring": "2026-12-14T04:29:20Z",
-     "Honda Accord Super Touring": "2026-12-14T03:28:39Z",
-     "Opel Vectra Super Touring": "2026-12-14T04:29:20Z",
+     "Alfa Romeo 156 Super Touring": "2026-12-14T05:29:57Z",
+     "Audi A4 Super Touring 1995": "2026-12-14T05:29:57Z",
+     "BMW 320i E36 Super Touring": "2026-12-14T05:29:57Z",
+     "Ford Mondeo Super Touring": "2026-12-14T05:29:57Z",
+     "Honda Accord Super Touring": "2026-12-14T05:29:57Z",
+     "Opel Vectra Super Touring": "2026-12-14T05:29:57Z",
+     "Peugeot 406 Super Touring 1998": "2026-12-14T05:29:57Z",
      "Renault Laguna Super Touring": "2026-12-14T04:29:20Z",
      "Volvo 850 Super Touring": "2026-12-14T03:28:39Z",
-     "Volvo S40 Super Touring": "2026-12-14T04:29:20Z"
+     "Volvo S40 Super Touring": "2026-12-14T05:29:57Z"
     },
     "classes": {
-     "Super Touring": "2026-12-14T04:29:20Z"
+     "Super Touring": "2026-12-14T05:29:57Z"
     }
    },
    "practiceMin": 5,
@@ -6403,7 +6407,8 @@
     "2026-12-13T15:15:00Z",
     "2026-12-14T02:15:00Z",
     "2026-12-14T03:15:00Z",
-    "2026-12-14T04:15:00Z"
+    "2026-12-14T04:15:00Z",
+    "2026-12-14T05:15:00Z"
    ],
    "title": "Super Touring",
    "track": "Aut\u00f3dromo Internazionale Enzo e Dino Ferrari - Grand Prix",
@@ -7041,17 +7046,17 @@
    "firstSeen": "2026-12-07T07:49:59Z",
    "game": "rr",
    "id": "rr-sepang-international-circuit-grand-prix",
-   "lastSeen": "2026-12-14T03:28:39Z",
+   "lastSeen": "2026-12-14T05:29:57Z",
    "leadSec": 255,
    "pool": {
     "carIds": {
-     "13394": "2026-12-14T03:28:39Z"
+     "13394": "2026-12-14T05:29:57Z"
     },
     "cars": {
-     "Alpine A110 Cup": "2026-12-14T03:28:39Z"
+     "Alpine A110 Cup": "2026-12-14T05:29:57Z"
     },
     "classes": {
-     "Alpine A110 Cup": "2026-12-14T03:28:39Z"
+     "Alpine A110 Cup": "2026-12-14T05:29:57Z"
     }
    },
    "practiceMin": 5,
@@ -7066,7 +7071,8 @@
     "2026-12-13T11:30:00Z",
     "2026-12-13T13:30:00Z",
     "2026-12-13T15:30:00Z",
-    "2026-12-14T03:30:00Z"
+    "2026-12-14T03:30:00Z",
+    "2026-12-14T05:30:00Z"
    ],
    "title": "Alpine A110 Cup",
    "track": "Sepang International Circuit - Grand Prix",
@@ -7371,9 +7377,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-14T04:59:34Z",
+   "checked": "2026-12-14T05:29:57Z",
    "found": 2,
-   "lastOk": "2026-12-14T04:59:34Z",
+   "lastOk": "2026-12-14T05:29:57Z",
    "ok": true
   },
   "ams2": {
@@ -7383,35 +7389,35 @@
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-14T04:59:34Z",
+   "checked": "2026-12-14T05:29:57Z",
    "found": 38,
-   "lastOk": "2026-12-14T04:59:34Z",
+   "lastOk": "2026-12-14T05:29:57Z",
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-14T05:04:50Z",
+   "checked": "2026-12-14T05:29:57Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-14T05:04:50Z",
+   "checked": "2026-12-14T05:29:57Z",
    "feedUpdated": "2026-12-14T04:05:26Z",
    "found": 7,
-   "lastOk": "2026-12-14T05:04:50Z",
+   "lastOk": "2026-12-14T05:29:57Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-14T04:59:34Z",
+    "checked": "2026-12-14T05:29:57Z",
     "found": 2,
     "leadSec": {
-     "Motorsport Arena Oschersleben - Motorsport Arena Oschersleben - Grand Prix": 255,
-     "Road America - Grand Prix": 255
+     "Aut\u00f3dromo Internazionale Enzo e Dino Ferrari - Grand Prix": 255,
+     "Sepang International Circuit - Grand Prix": 255
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-14T05:04:50Z",
+ "updated": "2026-12-14T05:29:57Z",
  "version": 1
 }
