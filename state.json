@@ -299,8 +299,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-15T14:00:25Z",
-  "lastOk": "2026-12-15T14:00:25Z",
+  "fetched": "2026-12-15T14:30:50Z",
+  "lastOk": "2026-12-15T14:30:50Z",
   "rows": [
    {
     "cars": [
@@ -1924,10 +1924,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-15T14:20:00Z",
      "2026-12-15T16:20:00Z",
      "2026-12-15T18:20:00Z",
-     "2026-12-15T20:20:00Z"
+     "2026-12-15T20:20:00Z",
+     "2026-12-15T22:20:00Z"
     ],
     "title": "Open Wheel Championship",
     "track": "Portimao (LFM)",
@@ -1990,10 +1990,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-15T14:20:00Z",
      "2026-12-15T16:20:00Z",
      "2026-12-15T18:20:00Z",
-     "2026-12-15T20:20:00Z"
+     "2026-12-15T20:20:00Z",
+     "2026-12-15T22:20:00Z"
     ],
     "title": "Mazda Cup",
     "track": "Zolder",
@@ -5869,7 +5869,7 @@
   "N\u00fcrburgring - Nordschleife - Nordschleife": {
    "practiceMin": 5,
    "sec": 255,
-   "seen": "2026-12-14T22:36:26Z"
+   "seen": "2026-12-15T14:30:50Z"
   },
   "RaceRoom Raceway - Bridge": {
    "practiceMin": 5,
@@ -5919,7 +5919,7 @@
   "Watkins Glen International - Short Circuit": {
    "practiceMin": 5,
    "sec": 255,
-   "seen": "2026-12-14T22:36:26Z"
+   "seen": "2026-12-15T14:30:50Z"
   },
   "WeatherTech Raceway Laguna Seca - Modern - Grand Prix": {
    "practiceMin": 5,
@@ -5939,7 +5939,7 @@
    "game": "acevo",
    "id": "acevo-caterham-academy-laguna-seca-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-15T14:15:44Z",
+   "lastSeen": "2026-12-15T14:30:50Z",
    "starts": [
     "2026-12-14T17:45:00Z",
     "2026-12-14T19:45:00Z",
@@ -5951,23 +5951,6 @@
    "title": "Caterham Academy",
    "track": "Laguna Seca - GP",
    "url": "https://acevo.gg/events/29872"
-  },
-  "acevo-flat-six-series-nurburgring-gp-strecke": {
-   "classes": [
-    "Porsche Cup"
-   ],
-   "durationMin": 28,
-   "firstSeen": "2026-11-30T11:44:45Z",
-   "format": "P 3 min \u00b7 Q 5 min \u00b7 R 20 min",
-   "free": true,
-   "game": "acevo",
-   "id": "acevo-flat-six-series-nurburgring-gp-strecke",
-   "kind": "Quick Race",
-   "lastSeen": "2026-12-07T14:25:16Z",
-   "starts": [],
-   "title": "Flat Six Series",
-   "track": "Nurburgring - Gp Strecke",
-   "url": "https://acevo.gg/events/29668"
   },
   "acevo-gp-evo-suzuka-gp": {
    "classes": [
@@ -6043,7 +6026,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-sebring-international-raceway-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-15T14:15:44Z",
+   "lastSeen": "2026-12-15T14:30:50Z",
    "starts": [
     "2026-12-14T18:00:00Z",
     "2026-12-14T18:30:00Z",
@@ -6059,28 +6042,12 @@
     "2026-12-14T23:30:00Z",
     "2026-12-15T00:00:00Z",
     "2026-12-15T14:30:00Z",
-    "2026-12-15T15:00:00Z"
+    "2026-12-15T15:00:00Z",
+    "2026-12-15T15:30:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Sebring International Raceway - GP",
    "url": "https://acevo.gg/events/29866"
-  },
-  "acevo-gt3-sprint-cup-watkins-glen-international-gp": {
-   "classes": [
-    "GT3"
-   ],
-   "durationMin": 28,
-   "firstSeen": "2026-11-30T11:44:45Z",
-   "format": "P 3 min \u00b7 Q 5 min \u00b7 R 20 min",
-   "free": true,
-   "game": "acevo",
-   "id": "acevo-gt3-sprint-cup-watkins-glen-international-gp",
-   "kind": "Championship",
-   "lastSeen": "2026-12-07T14:25:16Z",
-   "starts": [],
-   "title": "GT3 Sprint Cup",
-   "track": "Watkins Glen International - GP",
-   "url": "https://acevo.gg/events/28542"
   },
   "acevo-hot-hatch-heats-brands-hatch-gp": {
    "classes": [
@@ -6116,7 +6083,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-nurburgring-gp-strecke",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-15T14:15:44Z",
+   "lastSeen": "2026-12-15T14:30:50Z",
    "starts": [
     "2026-12-16T11:00:00Z",
     "2026-12-16T14:00:00Z"
@@ -6158,7 +6125,7 @@
    "game": "acevo",
    "id": "acevo-road-car-cup-imola-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-15T14:15:44Z",
+   "lastSeen": "2026-12-15T14:30:50Z",
    "starts": [
     "2026-12-15T09:45:00Z",
     "2026-12-15T11:45:00Z",
@@ -6168,23 +6135,6 @@
    "title": "Road Car Cup",
    "track": "Imola - GP",
    "url": "https://acevo.gg/events/30257"
-  },
-  "acevo-roadster-challenge-kyalami-gp": {
-   "classes": [
-    "Mazda MX-5 Cup"
-   ],
-   "durationMin": 18,
-   "firstSeen": "2026-11-30T11:44:45Z",
-   "format": "P 3 min \u00b7 Q 5 min \u00b7 R 10 min",
-   "free": true,
-   "game": "acevo",
-   "id": "acevo-roadster-challenge-kyalami-gp",
-   "kind": "Championship",
-   "lastSeen": "2026-12-07T14:25:16Z",
-   "starts": [],
-   "title": "Roadster Challenge",
-   "track": "Kyalami - GP",
-   "url": "https://acevo.gg/events/28543"
   },
   "acevo-roadster-challenge-mount-panorama-gp": {
    "classes": [
@@ -6237,7 +6187,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-road-atlanta-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-15T14:15:44Z",
+   "lastSeen": "2026-12-15T14:30:50Z",
    "starts": [
     "2026-12-14T17:45:00Z",
     "2026-12-14T18:15:00Z",
@@ -6271,9 +6221,8 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-15T14:15:44Z",
+   "lastSeen": "2026-12-15T14:30:50Z",
    "starts": [
-    "2026-12-12T14:30:00Z",
     "2026-12-12T22:30:00Z",
     "2026-12-13T00:30:00Z",
     "2026-12-13T10:30:00Z",
@@ -6287,28 +6236,12 @@
     "2026-12-15T00:30:00Z",
     "2026-12-15T10:30:00Z",
     "2026-12-15T14:30:00Z",
-    "2026-12-15T16:30:00Z"
+    "2026-12-15T16:30:00Z",
+    "2026-12-15T18:30:00Z"
    ],
    "title": "The Ring",
    "track": "Nurburgring - 24h",
    "url": "https://acevo.gg/events/29868"
-  },
-  "acevo-v6-cup-monza-gp": {
-   "classes": [
-    "Lotus Exige Cup"
-   ],
-   "durationMin": 18,
-   "firstSeen": "2026-11-30T11:44:45Z",
-   "format": "P 3 min \u00b7 Q 5 min \u00b7 R 10 min",
-   "free": true,
-   "game": "acevo",
-   "id": "acevo-v6-cup-monza-gp",
-   "kind": "Quick Race",
-   "lastSeen": "2026-12-07T14:25:16Z",
-   "starts": [],
-   "title": "V6 Cup",
-   "track": "Monza - GP",
-   "url": "https://acevo.gg/events/29667"
   },
   "rr-aut-dromo-internazionale-enzo-e-dino-ferrari-grand-prix": {
    "carIds": [
@@ -6919,7 +6852,6 @@
     13049,
     13065,
     13183,
-    13539,
     13548
    ],
    "cars": [
@@ -6929,7 +6861,6 @@
     "Ford Mondeo Super Touring",
     "Honda Accord Super Touring",
     "Opel Vectra Super Touring",
-    "Peugeot 406 Super Touring 1998",
     "Renault Laguna Super Touring",
     "Volvo 850 Super Touring",
     "Volvo S40 Super Touring"
@@ -6941,45 +6872,44 @@
    "firstSeen": "2026-12-14T07:31:13Z",
    "game": "rr",
    "id": "rr-n-rburgring-nordschleife-nordschleife",
-   "lastSeen": "2026-12-14T22:36:26Z",
+   "lastSeen": "2026-12-15T14:30:50Z",
    "leadSec": 255,
    "pool": {
     "carIds": {
-     "12556": "2026-12-14T22:36:26Z",
-     "12561": "2026-12-14T22:36:26Z",
-     "12652": "2026-12-14T21:35:48Z",
-     "12829": "2026-12-14T22:36:26Z",
-     "13049": "2026-12-14T22:36:26Z",
-     "13065": "2026-12-14T22:36:26Z",
-     "13183": "2026-12-14T22:36:26Z",
-     "13539": "2026-12-14T22:36:26Z",
-     "13548": "2026-12-14T21:35:48Z",
-     "8645": "2026-12-14T22:36:26Z"
+     "12556": "2026-12-15T14:30:50Z",
+     "12561": "2026-12-15T14:30:50Z",
+     "12652": "2026-12-15T14:30:50Z",
+     "12829": "2026-12-15T14:30:50Z",
+     "13049": "2026-12-15T14:30:50Z",
+     "13065": "2026-12-15T14:30:50Z",
+     "13183": "2026-12-15T14:30:50Z",
+     "13548": "2026-12-15T14:30:50Z",
+     "8645": "2026-12-15T14:30:50Z"
     },
     "cars": {
-     "Alfa Romeo 156 Super Touring": "2026-12-14T22:36:26Z",
-     "Audi A4 Super Touring 1995": "2026-12-14T22:36:26Z",
-     "BMW 320i E36 Super Touring": "2026-12-14T22:36:26Z",
-     "Ford Mondeo Super Touring": "2026-12-14T21:35:48Z",
-     "Honda Accord Super Touring": "2026-12-14T22:36:26Z",
-     "Opel Vectra Super Touring": "2026-12-14T22:36:26Z",
-     "Peugeot 406 Super Touring 1998": "2026-12-14T22:36:26Z",
-     "Renault Laguna Super Touring": "2026-12-14T22:36:26Z",
-     "Volvo 850 Super Touring": "2026-12-14T21:35:48Z",
-     "Volvo S40 Super Touring": "2026-12-14T22:36:26Z"
+     "Alfa Romeo 156 Super Touring": "2026-12-15T14:30:50Z",
+     "Audi A4 Super Touring 1995": "2026-12-15T14:30:50Z",
+     "BMW 320i E36 Super Touring": "2026-12-15T14:30:50Z",
+     "Ford Mondeo Super Touring": "2026-12-15T14:30:50Z",
+     "Honda Accord Super Touring": "2026-12-15T14:30:50Z",
+     "Opel Vectra Super Touring": "2026-12-15T14:30:50Z",
+     "Renault Laguna Super Touring": "2026-12-15T14:30:50Z",
+     "Volvo 850 Super Touring": "2026-12-15T14:30:50Z",
+     "Volvo S40 Super Touring": "2026-12-15T14:30:50Z"
     },
     "classes": {
-     "Super Touring": "2026-12-14T22:36:26Z"
+     "Super Touring": "2026-12-15T14:30:50Z"
     }
    },
    "practiceMin": 5,
-   "servers": 1,
+   "servers": 2,
    "starts": [
     "2026-12-14T07:15:00Z",
     "2026-12-14T17:15:00Z",
     "2026-12-14T18:15:00Z",
     "2026-12-14T21:15:00Z",
-    "2026-12-14T22:15:00Z"
+    "2026-12-14T22:15:00Z",
+    "2026-12-15T14:15:00Z"
    ],
    "title": "Super Touring",
    "track": "N\u00fcrburgring - Nordschleife - Nordschleife",
@@ -7322,25 +7252,26 @@
    "firstSeen": "2026-12-14T18:33:54Z",
    "game": "rr",
    "id": "rr-watkins-glen-international-short-circuit",
-   "lastSeen": "2026-12-14T22:36:26Z",
+   "lastSeen": "2026-12-15T14:30:50Z",
    "leadSec": 255,
    "pool": {
     "carIds": {
-     "5051": "2026-12-14T22:36:26Z"
+     "5051": "2026-12-15T14:30:50Z"
     },
     "cars": {
-     "Tatuus F4": "2026-12-14T22:36:26Z"
+     "Tatuus F4": "2026-12-15T14:30:50Z"
     },
     "classes": {
-     "Tatuus F4 Cup": "2026-12-14T22:36:26Z"
+     "Tatuus F4 Cup": "2026-12-15T14:30:50Z"
     }
    },
    "practiceMin": 5,
-   "servers": 5,
+   "servers": 3,
    "starts": [
     "2026-12-14T18:30:00Z",
     "2026-12-14T20:30:00Z",
-    "2026-12-14T22:30:00Z"
+    "2026-12-14T22:30:00Z",
+    "2026-12-15T14:30:00Z"
    ],
    "title": "Tatuus F4 Cup",
    "track": "Watkins Glen International - Short Circuit",
@@ -7349,9 +7280,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-15T14:15:44Z",
+   "checked": "2026-12-15T14:30:50Z",
    "found": 6,
-   "lastOk": "2026-12-15T14:15:44Z",
+   "lastOk": "2026-12-15T14:30:50Z",
    "ok": true
   },
   "ams2": {
@@ -7361,35 +7292,35 @@
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-15T14:00:25Z",
+   "checked": "2026-12-15T14:30:50Z",
    "found": 38,
-   "lastOk": "2026-12-15T14:00:25Z",
+   "lastOk": "2026-12-15T14:30:50Z",
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-15T14:15:44Z",
+   "checked": "2026-12-15T14:30:50Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-15T14:15:44Z",
+   "checked": "2026-12-15T14:30:50Z",
    "feedUpdated": "2026-12-15T13:06:33Z",
    "found": 7,
-   "lastOk": "2026-12-15T14:15:44Z",
+   "lastOk": "2026-12-15T14:30:50Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-15T14:00:25Z",
+    "checked": "2026-12-15T14:30:50Z",
     "found": 2,
     "leadSec": {
-     "N\u00fcrburgring - Grand Prix - Sprint Fast Chicane": 255,
-     "Red Bull Ring Spielberg - Grand Prix Circuit": 255
+     "N\u00fcrburgring - Nordschleife - Nordschleife": 255,
+     "Watkins Glen International - Short Circuit": 255
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-15T14:15:44Z",
+ "updated": "2026-12-15T14:30:50Z",
  "version": 1
 }
