@@ -1,11 +1,11 @@
 {
  "version": 2,
- "updated": "2026-12-16T21:17:39Z",
+ "updated": "2026-12-16T21:32:44Z",
  "sources": {
   "acevo": {
    "ok": true,
-   "checked": "2026-12-16T21:17:39Z",
-   "lastOk": "2026-12-16T21:17:39Z",
+   "checked": "2026-12-16T21:32:44Z",
+   "lastOk": "2026-12-16T21:32:44Z",
    "found": 6
   },
   "ams2": {
@@ -16,13 +16,13 @@
   },
   "lfm": {
    "ok": true,
-   "checked": "2026-12-16T21:02:23Z",
-   "lastOk": "2026-12-16T21:02:23Z",
+   "checked": "2026-12-16T21:32:44Z",
+   "lastOk": "2026-12-16T21:32:44Z",
    "found": 38
   },
   "lmu": {
    "ok": false,
-   "checked": "2026-12-16T21:17:39Z",
+   "checked": "2026-12-16T21:32:44Z",
    "lastOk": "2026-12-07T08:10:21Z",
    "error": "no race cards found; the page layout may have changed"
   },
@@ -31,15 +31,15 @@
    "via": "feed",
    "found": 7,
    "feedUpdated": "2026-12-16T20:07:55Z",
-   "checked": "2026-12-16T21:17:39Z",
-   "lastOk": "2026-12-16T21:17:39Z",
+   "checked": "2026-12-16T21:32:44Z",
+   "lastOk": "2026-12-16T21:32:44Z",
    "serverCheck": {
-    "checked": "2026-12-16T21:02:23Z",
+    "checked": "2026-12-16T21:32:44Z",
     "found": 3,
     "leadSec": {
-     "Brands Hatch Circuit - Grand Prix - Grand Prix": 247,
-     "N\u00fcrburgring - Grand Prix - Sprint Fast Chicane": 255,
-     "Red Bull Ring Spielberg - Grand Prix Circuit": 255
+     "N\u00fcrburgring - Nordschleife - Nordschleife": 255,
+     "RaceRoom Raceway - Bridge": 255,
+     "Brands Hatch Circuit - Grand Prix - Grand Prix": 247
     },
     "mismatch": []
    }
@@ -550,13 +550,21 @@
  },
  "series": [
   {
-   "cars": [
-    "Porsche 962 C Short Tail"
-   ],
+   "game": "ac",
+   "source": "lfm",
+   "id": "ac-lfm-1102",
+   "title": "Daily Dash",
+   "league": "LFM",
+   "daily": true,
+   "track": "Donington Park 2023 National LFM",
    "classes": [
     "ProtoC"
    ],
-   "daily": true,
+   "cars": [
+    "Porsche 962 C Short Tail"
+   ],
+   "durationMin": 23,
+   "format": "Q 8 min \u00b7 R 15 min",
    "dlc": [
     {
      "name": "LFM Livery script for AC Replays v1.5"
@@ -608,25 +616,17 @@
      "url": "https://api.livery.lowfuelmotorsport.com/api/v1/content/lfm/203/download"
     }
    ],
-   "durationMin": 23,
-   "format": "Q 8 min \u00b7 R 15 min",
-   "game": "ac",
-   "id": "ac-lfm-1102",
-   "league": "LFM",
    "license": "Rookie, SR E3",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/s24-daily-dash-ac",
    "starts": [
     "2026-12-16T23:00:00Z",
     "2026-12-17T01:00:00Z",
     "2026-12-17T03:00:00Z",
     "2026-12-17T05:00:00Z"
    ],
-   "title": "Daily Dash",
-   "track": "Donington Park 2023 National LFM",
-   "url": "https://lowfuelmotorsport.com/series/s24-daily-dash-ac",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Donington Park 2023 National LFM",
@@ -645,14 +645,22 @@
    }
   },
   {
+   "game": "ac",
+   "source": "lfm",
+   "id": "ac-lfm-1109",
+   "title": "Daytona Prototypes",
+   "league": "LFM",
+   "daily": true,
+   "track": "Circuit of the America LFM Rolling Start",
+   "classes": [
+    "DP"
+   ],
    "cars": [
     "Coyote Corvette Daytona Prototype",
     "Dallara Corvette Daytona Prototype"
    ],
-   "classes": [
-    "DP"
-   ],
-   "daily": true,
+   "durationMin": 32,
+   "format": "Q 10 min \u00b7 R 22 min",
    "dlc": [
     {
      "name": "AC Content Manager"
@@ -673,25 +681,17 @@
      "url": "https://api.livery.lowfuelmotorsport.com/api/v1/content/lfm/1406/download"
     }
    ],
-   "durationMin": 32,
-   "format": "Q 10 min \u00b7 R 22 min",
-   "game": "ac",
-   "id": "ac-lfm-1109",
-   "league": "LFM",
    "license": "Rookie, SR E3",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/ac-dp-s24",
    "starts": [
     "2026-12-16T21:40:00Z",
     "2026-12-16T23:40:00Z",
     "2026-12-17T01:40:00Z",
     "2026-12-17T03:40:00Z"
    ],
-   "title": "Daytona Prototypes",
-   "track": "Circuit of the America LFM Rolling Start",
-   "url": "https://lowfuelmotorsport.com/series/ac-dp-s24",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Circuit of the America LFM Rolling Start",
@@ -708,6 +708,17 @@
    }
   },
   {
+   "game": "ac",
+   "source": "lfm",
+   "id": "ac-lfm-1111",
+   "title": "Green Hell Cup",
+   "league": "LFM",
+   "daily": false,
+   "track": "Nordschleife 24h LFM",
+   "classes": [
+    "TCR",
+    "ACF GT3"
+   ],
    "cars": [
     "Aston Martin Vantage GT3 Evo",
     "Audi R8 LMS Evo II GT3",
@@ -727,11 +738,8 @@
     "Nissan GTR GT3",
     "Porsche 992 GT3R"
    ],
-   "classes": [
-    "TCR",
-    "ACF GT3"
-   ],
-   "daily": false,
+   "durationMin": 65,
+   "format": "Q 20 min \u00b7 R 45 min",
    "dlc": [
     {
      "name": "AC Content Manager"
@@ -767,22 +775,14 @@
      "url": "https://mega.nz/file/0Zt0nQ4B#dWLNc48j5eCJE43ZiAdYZRe3uwfGQzDk1ajvwGPA2sg"
     }
    ],
-   "durationMin": 65,
-   "format": "Q 20 min \u00b7 R 45 min",
-   "game": "ac",
-   "id": "ac-lfm-1111",
-   "league": "LFM",
    "license": "Iron, SR D3",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/ac-green-hell-s24",
    "starts": [
     "2026-12-19T19:00:00Z"
    ],
-   "title": "Green Hell Cup",
-   "track": "Nordschleife 24h LFM",
-   "url": "https://lowfuelmotorsport.com/series/ac-green-hell-s24",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Nordschleife 24h LFM",
@@ -802,13 +802,21 @@
    }
   },
   {
-   "cars": [
-    "Mazda MX5 Cup"
-   ],
+   "game": "ac",
+   "source": "lfm",
+   "id": "ac-lfm-1107",
+   "title": "Mazda Cup",
+   "league": "LFM",
+   "daily": true,
+   "track": "Zolder",
    "classes": [
     "MX5 Cup"
    ],
-   "daily": true,
+   "cars": [
+    "Mazda MX5 Cup"
+   ],
+   "durationMin": 30,
+   "format": "Q 10 min \u00b7 R 20 min",
    "dlc": [
     {
      "name": "AC Content Manager"
@@ -829,25 +837,17 @@
      "url": "https://api.livery.lowfuelmotorsport.com/api/v1/content/lfm/907/download"
     }
    ],
-   "durationMin": 30,
-   "format": "Q 10 min \u00b7 R 20 min",
-   "game": "ac",
-   "id": "ac-lfm-1107",
-   "league": "LFM",
    "license": "Rookie, SR F",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/ac-mazda-cup-s24",
    "starts": [
     "2026-12-16T22:20:00Z",
     "2026-12-17T00:20:00Z",
     "2026-12-17T02:20:00Z",
     "2026-12-17T04:20:00Z"
    ],
-   "title": "Mazda Cup",
-   "track": "Zolder",
-   "url": "https://lowfuelmotorsport.com/series/ac-mazda-cup-s24",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Zolder",
@@ -866,13 +866,21 @@
    }
   },
   {
-   "cars": [
-    "Tatuus FA01"
-   ],
+   "game": "ac",
+   "source": "lfm",
+   "id": "ac-lfm-1106",
+   "title": "Open Wheel Championship",
+   "league": "LFM",
+   "daily": true,
+   "track": "Portimao (LFM)",
    "classes": [
     "F4"
    ],
-   "daily": true,
+   "cars": [
+    "Tatuus FA01"
+   ],
+   "durationMin": 32,
+   "format": "Q 12 min \u00b7 R 20 min",
    "dlc": [
     {
      "name": "AC Content Manager"
@@ -889,25 +897,17 @@
      "url": "https://api.livery.lowfuelmotorsport.com/api/v1/content/lfm/173/download"
     }
    ],
-   "durationMin": 32,
-   "format": "Q 12 min \u00b7 R 20 min",
-   "game": "ac",
-   "id": "ac-lfm-1106",
-   "league": "LFM",
    "license": "Rookie, SR E3",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/ac-f4-s24",
    "starts": [
     "2026-12-16T22:20:00Z",
     "2026-12-17T00:20:00Z",
     "2026-12-17T02:20:00Z",
     "2026-12-17T04:20:00Z"
    ],
-   "title": "Open Wheel Championship",
-   "track": "Portimao (LFM)",
-   "url": "https://lowfuelmotorsport.com/series/ac-f4-s24",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Portimao (LFM)",
@@ -924,13 +924,21 @@
    }
   },
   {
-   "cars": [
-    "ACF Porsche 992 Cup 2021"
-   ],
+   "game": "ac",
+   "source": "lfm",
+   "id": "ac-lfm-1105",
+   "title": "Porsche Cup",
+   "league": "LFM",
+   "daily": false,
+   "track": "Croft",
    "classes": [
     "PCUP"
    ],
-   "daily": false,
+   "cars": [
+    "ACF Porsche 992 Cup 2021"
+   ],
+   "durationMin": 40,
+   "format": "Q 15 min \u00b7 R 25 min",
    "dlc": [
     {
      "name": "LFM Livery script for AC Replays v1.5"
@@ -942,22 +950,14 @@
      "name": "Croft LFM"
     }
    ],
-   "durationMin": 40,
-   "format": "Q 15 min \u00b7 R 25 min",
-   "game": "ac",
-   "id": "ac-lfm-1105",
-   "league": "LFM",
    "license": "Rookie, SR D3",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/ac-pcup-s24",
    "starts": [
     "2026-12-17T18:00:00Z"
    ],
-   "title": "Porsche Cup",
-   "track": "Croft",
-   "url": "https://lowfuelmotorsport.com/series/ac-pcup-s24",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Croft",
@@ -974,6 +974,17 @@
    }
   },
   {
+   "game": "ac",
+   "source": "lfm",
+   "id": "ac-lfm-1103",
+   "title": "Sportscar Series",
+   "league": "LFM",
+   "daily": false,
+   "track": "Circuit of the America LFM Rolling Start",
+   "classes": [
+    "ACF HY",
+    "ACF GT3"
+   ],
    "cars": [
     "Alpine A424 LMDh",
     "Aston Martin Vantage GT3 Evo",
@@ -998,11 +1009,8 @@
     "Porsche 992 GT3R",
     "Toyota GR010 LMH"
    ],
-   "classes": [
-    "ACF HY",
-    "ACF GT3"
-   ],
-   "daily": false,
+   "durationMin": 60,
+   "format": "Q 15 min \u00b7 R 45 min",
    "dlc": [
     {
      "name": "AC Content Manager"
@@ -1025,22 +1033,14 @@
      "url": "https://api.livery.lowfuelmotorsport.com/api/v1/content/lfm/1406/download"
     }
    ],
-   "durationMin": 60,
-   "format": "Q 15 min \u00b7 R 45 min",
-   "game": "ac",
-   "id": "ac-lfm-1103",
-   "league": "LFM",
    "license": "Iron, SR D2",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/ac-scs-s24",
    "starts": [
     "2026-12-20T19:15:00Z"
    ],
-   "title": "Sportscar Series",
-   "track": "Circuit of the America LFM Rolling Start",
-   "url": "https://lowfuelmotorsport.com/series/ac-scs-s24",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Circuit of the America LFM Rolling Start",
@@ -1058,13 +1058,21 @@
    }
   },
   {
-   "cars": [
-    "Nissan Primera BTCC 1999"
-   ],
+   "game": "ac",
+   "source": "lfm",
+   "id": "ac-lfm-1110",
+   "title": "Supertourers",
+   "league": "LFM",
+   "daily": false,
+   "track": "Zolder",
    "classes": [
     "BTCC99"
    ],
-   "daily": false,
+   "cars": [
+    "Nissan Primera BTCC 1999"
+   ],
+   "durationMin": 45,
+   "format": "Q 15 min \u00b7 R 30 min",
    "dlc": [
     {
      "name": "AC Content Manager"
@@ -1085,22 +1093,14 @@
      "url": "https://api.livery.lowfuelmotorsport.com/api/v1/content/lfm/907/download"
     }
    ],
-   "durationMin": 45,
-   "format": "Q 15 min \u00b7 R 30 min",
-   "game": "ac",
-   "id": "ac-lfm-1110",
-   "league": "LFM",
    "license": "Rookie, SR D3",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/ac-st-s24",
    "starts": [
     "2026-12-19T16:00:00Z"
    ],
-   "title": "Supertourers",
-   "track": "Zolder",
-   "url": "https://lowfuelmotorsport.com/series/ac-st-s24",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Zolder",
@@ -1117,13 +1117,21 @@
    }
   },
   {
-   "cars": [
-    "ACF Supra GT4 Cup Evo"
-   ],
+   "game": "ac",
+   "source": "lfm",
+   "id": "ac-lfm-1104",
+   "title": "Supra Cup",
+   "league": "LFM",
+   "daily": true,
+   "track": "Croft",
    "classes": [
     "ACF Supra"
    ],
-   "daily": true,
+   "cars": [
+    "ACF Supra GT4 Cup Evo"
+   ],
+   "durationMin": 30,
+   "format": "Q 10 min \u00b7 R 20 min",
    "dlc": [
     {
      "name": "LFM Livery script for AC Replays v1.5"
@@ -1135,25 +1143,17 @@
      "name": "Croft LFM"
     }
    ],
-   "durationMin": 30,
-   "format": "Q 10 min \u00b7 R 20 min",
-   "game": "ac",
-   "id": "ac-lfm-1104",
-   "league": "LFM",
    "license": "Rookie, SR F",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/ac-gt4supra-s24",
    "starts": [
     "2026-12-16T23:00:00Z",
     "2026-12-17T01:00:00Z",
     "2026-12-17T03:00:00Z",
     "2026-12-17T05:00:00Z"
    ],
-   "title": "Supra Cup",
-   "track": "Croft",
-   "url": "https://lowfuelmotorsport.com/series/ac-gt4supra-s24",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Croft",
@@ -1170,15 +1170,23 @@
    }
   },
   {
+   "game": "ac",
+   "source": "lfm",
+   "id": "ac-lfm-1108",
+   "title": "TCR Cup",
+   "league": "LFM",
+   "daily": true,
+   "track": "Zandvoort LFM",
+   "classes": [
+    "TCR"
+   ],
    "cars": [
     "Audi RS3 LMS 2024",
     "Cupra Leon TCR",
     "Hyundai Elantra N TCR"
    ],
-   "classes": [
-    "TCR"
-   ],
-   "daily": true,
+   "durationMin": 34,
+   "format": "Q 12 min \u00b7 R 22 min",
    "dlc": [
     {
      "name": "AC Content Manager"
@@ -1206,25 +1214,17 @@
      "name": "Zandvoort LFM"
     }
    ],
-   "durationMin": 34,
-   "format": "Q 12 min \u00b7 R 22 min",
-   "game": "ac",
-   "id": "ac-lfm-1108",
-   "league": "LFM",
    "license": "Rookie, SR F",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/ac-tcr-s24",
    "starts": [
     "2026-12-16T21:40:00Z",
     "2026-12-16T23:40:00Z",
     "2026-12-17T01:40:00Z",
     "2026-12-17T03:40:00Z"
    ],
-   "title": "TCR Cup",
-   "track": "Zandvoort LFM",
-   "url": "https://lowfuelmotorsport.com/series/ac-tcr-s24",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Zandvoort LFM",
@@ -1241,13 +1241,21 @@
    }
   },
   {
-   "cars": [
-    "Trabant 601"
-   ],
+   "game": "ac",
+   "source": "lfm",
+   "id": "ac-lfm-1101",
+   "title": "Trabant Cup",
+   "league": "LFM",
+   "daily": false,
+   "track": "Silverstone National",
    "classes": [
     "Trabant"
    ],
-   "daily": false,
+   "cars": [
+    "Trabant 601"
+   ],
+   "durationMin": 32,
+   "format": "P 2 min \u00b7 Q 10 min \u00b7 R 20 min",
    "dlc": [
     {
      "name": "LFM Livery script for AC Replays v1.5"
@@ -1261,22 +1269,14 @@
      "url": "https://api.livery.lowfuelmotorsport.com/api/v1/content/lfm/201/download"
     }
    ],
-   "durationMin": 32,
-   "format": "P 2 min \u00b7 Q 10 min \u00b7 R 20 min",
-   "game": "ac",
-   "id": "ac-lfm-1101",
-   "league": "LFM",
    "license": "Rookie, SR D3",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/s24-trabant-cup",
    "starts": [
     "2026-12-18T17:00:00Z"
    ],
-   "title": "Trabant Cup",
-   "track": "Silverstone National",
-   "url": "https://lowfuelmotorsport.com/series/s24-trabant-cup",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Silverstone National",
@@ -1315,7 +1315,7 @@
     "2026-12-16T21:45:00Z",
     "2026-12-16T23:45:00Z"
    ],
-   "lastSeen": "2026-12-16T21:17:39Z"
+   "lastSeen": "2026-12-16T21:32:44Z"
   },
   {
    "game": "acevo",
@@ -1332,7 +1332,6 @@
    "url": "https://acevo.gg/events/29866",
    "intervalMin": 30,
    "starts": [
-    "2026-12-16T09:30:00Z",
     "2026-12-16T10:00:00Z",
     "2026-12-16T10:30:00Z",
     "2026-12-16T11:00:00Z",
@@ -1348,11 +1347,22 @@
     "2026-12-16T20:30:00Z",
     "2026-12-16T21:00:00Z",
     "2026-12-16T21:30:00Z",
-    "2026-12-16T22:00:00Z"
+    "2026-12-16T22:00:00Z",
+    "2026-12-16T22:30:00Z"
    ],
-   "lastSeen": "2026-12-16T21:17:39Z"
+   "lastSeen": "2026-12-16T21:32:44Z"
   },
   {
+   "game": "acevo",
+   "source": "lfm",
+   "id": "acevo-lfm-1133",
+   "title": "GT3 Sprint Cup [BETA]",
+   "league": "LFM",
+   "daily": true,
+   "track": "Circuit Of The Americas / GP",
+   "classes": [
+    "GT3"
+   ],
    "cars": [
     "Audi R8 LMS GT3 Evo II - GT3",
     "BMW M4 GT3 Evo - GT3",
@@ -1360,63 +1370,53 @@
     "Ford Mustang GT3 - GT3",
     "KTM X-Bow GT4 - GT4"
    ],
-   "classes": [
-    "GT3"
-   ],
-   "daily": true,
-   "dlc": [],
    "durationMin": 36,
    "format": "P 2 min \u00b7 Q 9 min \u00b7 R 25 min",
-   "game": "acevo",
-   "id": "acevo-lfm-1133",
-   "league": "LFM",
+   "dlc": [],
    "license": "Rookie, SR F",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/acevo-gt3-sprint-s24",
    "starts": [
     "2026-12-16T23:00:00Z",
     "2026-12-17T01:00:00Z",
     "2026-12-17T03:00:00Z",
     "2026-12-17T05:00:00Z"
    ],
-   "title": "GT3 Sprint Cup [BETA]",
-   "track": "Circuit Of The Americas / GP",
-   "url": "https://lowfuelmotorsport.com/series/acevo-gt3-sprint-s24",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z"
+   "lastSeen": "2026-12-16T21:32:44Z"
   },
   {
+   "game": "acevo",
+   "source": "lfm",
+   "id": "acevo-lfm-1135",
+   "title": "GT4/TCX Sprint Series [BETA]",
+   "league": "LFM",
+   "daily": false,
+   "track": "Brands Hatch / GP",
+   "classes": [
+    "GT4",
+    "M2CS 450"
+   ],
    "cars": [
     "Audi R8 LMS GT4 Evo - GT4",
     "BMW M2 CS Racing - 450",
     "KTM X-Bow GT4 - GT4",
     "Porsche 718 Cayman GT4 Clubsport - GT4"
    ],
-   "classes": [
-    "GT4",
-    "M2CS 450"
-   ],
-   "daily": false,
-   "dlc": [],
    "durationMin": 36,
    "format": "P 2 min \u00b7 Q 9 min \u00b7 R 25 min",
-   "game": "acevo",
-   "id": "acevo-lfm-1135",
-   "league": "LFM",
+   "dlc": [],
    "license": "Rookie, SR F",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/acevo-gt4tcx-sprint-s24",
    "starts": [
     "2026-12-20T18:15:00Z",
     "2026-12-20T19:15:00Z",
     "2026-12-20T20:15:00Z",
     "2026-12-20T21:15:00Z"
    ],
-   "title": "GT4/TCX Sprint Series [BETA]",
-   "track": "Brands Hatch / GP",
-   "url": "https://lowfuelmotorsport.com/series/acevo-gt4tcx-sprint-s24",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z"
+   "lastSeen": "2026-12-16T21:32:44Z"
   },
   {
    "game": "acevo",
@@ -1440,9 +1440,21 @@
     "2026-12-16T23:00:00Z",
     "2026-12-18T11:00:00Z"
    ],
-   "lastSeen": "2026-12-16T21:17:39Z"
+   "lastSeen": "2026-12-16T21:32:44Z"
   },
   {
+   "game": "acevo",
+   "source": "lfm",
+   "id": "acevo-lfm-1134",
+   "title": "NOS Sprint",
+   "league": "LFM",
+   "daily": false,
+   "track": "Nurburgring / 24h",
+   "classes": [
+    "GT3",
+    "GT4",
+    "M2CS 450"
+   ],
    "cars": [
     "Audi R8 LMS GT3 Evo II - GT3",
     "Audi R8 LMS GT4 Evo - GT4",
@@ -1453,59 +1465,47 @@
     "KTM X-Bow GT4 - GT4",
     "Porsche 718 Cayman GT4 Clubsport - GT4"
    ],
-   "classes": [
-    "GT3",
-    "GT4",
-    "M2CS 450"
-   ],
-   "daily": false,
-   "dlc": [],
    "durationMin": 83,
    "format": "P 3 min \u00b7 Q 20 min \u00b7 R 60 min",
-   "game": "acevo",
-   "id": "acevo-lfm-1134",
-   "league": "LFM",
+   "dlc": [],
    "license": "Rookie, SR F",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/s24-acevo-nos",
    "starts": [
     "2026-12-17T19:15:00Z",
     "2026-12-19T19:15:00Z"
    ],
-   "title": "NOS Sprint",
-   "track": "Nurburgring / 24h",
-   "url": "https://lowfuelmotorsport.com/series/s24-acevo-nos",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z"
+   "lastSeen": "2026-12-16T21:32:44Z"
   },
   {
-   "cars": [
-    "Porsche 911 GT3 Cup (992) - ABS TC"
-   ],
+   "game": "acevo",
+   "source": "lfm",
+   "id": "acevo-lfm-1136",
+   "title": "Porsche Cup Series [BETA]",
+   "league": "LFM",
+   "daily": false,
+   "track": "Donington Park / GP",
    "classes": [
     "PCup"
    ],
-   "daily": false,
-   "dlc": [],
+   "cars": [
+    "Porsche 911 GT3 Cup (992) - ABS TC"
+   ],
    "durationMin": 41,
    "format": "P 2 min \u00b7 Q 9 min \u00b7 R 30 min",
-   "game": "acevo",
-   "id": "acevo-lfm-1136",
-   "league": "LFM",
+   "dlc": [],
    "license": "Rookie, SR F",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/acevo-Pcup-sprint-s24",
    "starts": [
     "2026-12-17T18:15:00Z",
     "2026-12-17T19:15:00Z",
     "2026-12-17T20:15:00Z",
     "2026-12-17T21:15:00Z"
    ],
-   "title": "Porsche Cup Series [BETA]",
-   "track": "Donington Park / GP",
-   "url": "https://lowfuelmotorsport.com/series/acevo-Pcup-sprint-s24",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z"
+   "lastSeen": "2026-12-16T21:32:44Z"
   },
   {
    "game": "acevo",
@@ -1525,7 +1525,7 @@
     "2026-12-17T09:45:00Z",
     "2026-12-17T11:45:00Z"
    ],
-   "lastSeen": "2026-12-16T21:17:39Z"
+   "lastSeen": "2026-12-16T21:32:44Z"
   },
   {
    "game": "acevo",
@@ -1560,39 +1560,39 @@
     "2026-12-16T21:45:00Z",
     "2026-12-16T22:15:00Z"
    ],
-   "lastSeen": "2026-12-16T21:17:39Z"
+   "lastSeen": "2026-12-16T21:32:44Z"
   },
   {
+   "game": "acevo",
+   "source": "lfm",
+   "id": "acevo-lfm-1137",
+   "title": "TOSS [BETA]",
+   "league": "LFM",
+   "daily": false,
+   "track": "Circuit de Spa Francorchamps / GP",
+   "classes": [
+    "GT3"
+   ],
    "cars": [
     "Audi R8 LMS GT3 Evo II - GT3",
     "BMW M4 GT3 Evo - GT3",
     "Ferrari 296 GT3 - GT3",
     "Ford Mustang GT3 - GT3"
    ],
-   "classes": [
-    "GT3"
-   ],
-   "daily": false,
-   "dlc": [],
    "durationMin": 42,
    "format": "P 2 min \u00b7 Q 10 min \u00b7 R 30 min",
-   "game": "acevo",
-   "id": "acevo-lfm-1137",
-   "league": "LFM",
+   "dlc": [],
    "license": "Rookie, SR F",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/acevo-toss-s24",
    "starts": [
-    "2026-12-16T21:15:00Z",
     "2026-12-18T18:15:00Z",
     "2026-12-18T19:15:00Z",
-    "2026-12-18T20:15:00Z"
+    "2026-12-18T20:15:00Z",
+    "2026-12-18T21:15:00Z"
    ],
-   "title": "TOSS [BETA]",
-   "track": "Circuit de Spa Francorchamps / GP",
-   "url": "https://lowfuelmotorsport.com/series/acevo-toss-s24",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z"
+   "lastSeen": "2026-12-16T21:32:44Z"
   },
   {
    "game": "acevo",
@@ -1617,7 +1617,7 @@
     "2026-12-16T22:30:00Z",
     "2026-12-17T00:30:00Z"
    ],
-   "lastSeen": "2026-12-16T21:17:39Z"
+   "lastSeen": "2026-12-16T21:32:44Z"
   },
   {
    "classes": [
@@ -1637,7 +1637,7 @@
    "track": "Montreal",
    "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Montreal",
@@ -1671,7 +1671,7 @@
    "track": "Kyalami Historic 1976",
    "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Kyalami Historic 1976",
@@ -1688,33 +1688,33 @@
    }
   },
   {
-   "cars": [
-    "Ginetta G55 GT4"
-   ],
+   "game": "ams2",
+   "source": "lfm",
+   "id": "ams2-lfm-1112",
+   "title": "Daily Tin Top",
+   "league": "LFM",
+   "daily": true,
+   "track": "Termas de R\u00edo Hondo",
    "classes": [
     "GT4"
    ],
-   "daily": true,
-   "dlc": [],
+   "cars": [
+    "Ginetta G55 GT4"
+   ],
    "durationMin": 24,
    "format": "P 2 min \u00b7 Q 7 min \u00b7 R 15 min",
-   "game": "ams2",
-   "id": "ams2-lfm-1112",
-   "league": "LFM",
+   "dlc": [],
    "license": "Rookie, SR F",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/s24-daily-tin-top",
    "starts": [
     "2026-12-16T22:15:00Z",
     "2026-12-16T23:00:00Z",
     "2026-12-16T23:45:00Z",
     "2026-12-17T11:00:00Z"
    ],
-   "title": "Daily Tin Top",
-   "track": "Termas de R\u00edo Hondo",
-   "url": "https://lowfuelmotorsport.com/series/s24-daily-tin-top",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Termas de R\u00edo Hondo",
@@ -1731,31 +1731,31 @@
    }
   },
   {
+   "game": "ams2",
+   "source": "lfm",
+   "id": "ams2-lfm-1122",
+   "title": "F1 V10 gen2",
+   "league": "LFM",
+   "daily": false,
+   "track": "Azure Circuit",
+   "classes": [
+    "F-V10 Gen2"
+   ],
    "cars": [
     "Formula V10 Gen2",
     "Formula V10 Gen2 (M)"
    ],
-   "classes": [
-    "F-V10 Gen2"
-   ],
-   "daily": false,
-   "dlc": [],
    "durationMin": 32,
    "format": "P 2 min \u00b7 Q 10 min \u00b7 R 20 min",
-   "game": "ams2",
-   "id": "ams2-lfm-1122",
-   "league": "LFM",
+   "dlc": [],
    "license": "Rookie, SR E2",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/s24-ams2-formulav10gen2",
    "starts": [
     "2026-12-17T20:00:00Z"
    ],
-   "title": "F1 V10 gen2",
-   "track": "Azure Circuit",
-   "url": "https://lowfuelmotorsport.com/series/s24-ams2-formulav10gen2",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Azure Circuit",
@@ -1772,32 +1772,32 @@
    }
   },
   {
+   "game": "ams2",
+   "source": "lfm",
+   "id": "ams2-lfm-1121",
+   "title": "F1 V10 gen2 - Sprint",
+   "league": "LFM",
+   "daily": false,
+   "track": "Azure Circuit",
+   "classes": [
+    "F-V10 Gen2"
+   ],
    "cars": [
     "Formula V10 Gen2",
     "Formula V10 Gen2 (M)"
    ],
-   "classes": [
-    "F-V10 Gen2"
-   ],
-   "daily": false,
-   "dlc": [],
    "durationMin": 32,
    "format": "P 2 min \u00b7 Q 10 min \u00b7 R 20 min",
-   "game": "ams2",
-   "id": "ams2-lfm-1121",
-   "league": "LFM",
+   "dlc": [],
    "license": "Rookie, SR E2",
-   "source": "lfm",
+   "week": 11,
+   "url": "https://lowfuelmotorsport.com/series/s24-ams2-formulav10gen2-sprint",
    "starts": [
     "2026-12-23T20:00:00Z",
     "2026-12-23T21:00:00Z"
    ],
-   "title": "F1 V10 gen2 - Sprint",
-   "track": "Azure Circuit",
-   "url": "https://lowfuelmotorsport.com/series/s24-ams2-formulav10gen2-sprint",
-   "week": 11,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Azure Circuit",
@@ -1814,33 +1814,33 @@
    }
   },
   {
-   "cars": [
-    "Formula Trainer"
-   ],
+   "game": "ams2",
+   "source": "lfm",
+   "id": "ams2-lfm-1113",
+   "title": "Formula Trainer",
+   "league": "LFM",
+   "daily": false,
+   "track": "Curvelo Short",
    "classes": [
     "F-Trainer"
    ],
-   "daily": false,
-   "dlc": [],
+   "cars": [
+    "Formula Trainer"
+   ],
    "durationMin": 24,
    "format": "P 2 min \u00b7 Q 7 min \u00b7 R 15 min",
-   "game": "ams2",
-   "id": "ams2-lfm-1113",
-   "league": "LFM",
+   "dlc": [],
    "license": "Rookie, SR F",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/s24-ams2-f-trainer",
    "starts": [
     "2026-12-18T20:00:00Z",
     "2026-12-18T20:45:00Z",
     "2026-12-18T21:30:00Z",
     "2026-12-19T20:00:00Z"
    ],
-   "title": "Formula Trainer",
-   "track": "Curvelo Short",
-   "url": "https://lowfuelmotorsport.com/series/s24-ams2-f-trainer",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Curvelo Short",
@@ -1857,6 +1857,16 @@
    }
   },
   {
+   "game": "ams2",
+   "source": "lfm",
+   "id": "ams2-lfm-1118",
+   "title": "GT Historic Endurance",
+   "league": "LFM",
+   "daily": false,
+   "track": "Sebring",
+   "classes": [
+    "GT1"
+   ],
    "cars": [
     "McLaren F1 GTR",
     "Mercedes-Benz CLK LM",
@@ -1864,27 +1874,17 @@
     "Panoz Esperante GTR-1",
     "Porsche 911 GT1-98"
    ],
-   "classes": [
-    "GT1"
-   ],
-   "daily": false,
-   "dlc": [],
    "durationMin": 72,
    "format": "P 2 min \u00b7 Q 10 min \u00b7 R 60 min",
-   "game": "ams2",
-   "id": "ams2-lfm-1118",
-   "league": "LFM",
+   "dlc": [],
    "license": "Rookie, SR F",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/s24-ams2-gt1-endu",
    "starts": [
     "2026-12-19T19:45:00Z"
    ],
-   "title": "GT Historic Endurance",
-   "track": "Sebring",
-   "url": "https://lowfuelmotorsport.com/series/s24-ams2-gt1-endu",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Sebring",
@@ -1903,6 +1903,16 @@
    }
   },
   {
+   "game": "ams2",
+   "source": "lfm",
+   "id": "ams2-lfm-1119",
+   "title": "GT Historic Sprint",
+   "league": "LFM",
+   "daily": false,
+   "track": "Sebring",
+   "classes": [
+    "GT1"
+   ],
    "cars": [
     "McLaren F1 GTR",
     "Mercedes-Benz CLK LM",
@@ -1910,30 +1920,20 @@
     "Panoz Esperante GTR-1",
     "Porsche 911 GT1-98"
    ],
-   "classes": [
-    "GT1"
-   ],
-   "daily": false,
-   "dlc": [],
    "durationMin": 24,
    "format": "P 2 min \u00b7 Q 7 min \u00b7 R 15 min",
-   "game": "ams2",
-   "id": "ams2-lfm-1119",
-   "league": "LFM",
+   "dlc": [],
    "license": "Rookie, SR F",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/s24-ams2-gt1-sprint",
    "starts": [
     "2026-12-17T20:00:00Z",
     "2026-12-17T20:45:00Z",
     "2026-12-17T21:30:00Z",
     "2026-12-18T20:00:00Z"
    ],
-   "title": "GT Historic Sprint",
-   "track": "Sebring",
-   "url": "https://lowfuelmotorsport.com/series/s24-ams2-gt1-sprint",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Sebring",
@@ -1952,6 +1952,16 @@
    }
   },
   {
+   "game": "ams2",
+   "source": "lfm",
+   "id": "ams2-lfm-1148",
+   "title": "GT1 2005",
+   "league": "LFM",
+   "daily": false,
+   "track": "Spielberg Historic 2001",
+   "classes": [
+    "GT1 05"
+   ],
    "cars": [
     "Aston Martin DBR9",
     "Chevrolet Corvette C5-R",
@@ -1962,27 +1972,17 @@
     "Milano GT55",
     "Saleen S7-R GT1"
    ],
-   "classes": [
-    "GT1 05"
-   ],
-   "daily": false,
-   "dlc": [],
    "durationMin": 72,
    "format": "P 2 min \u00b7 Q 10 min \u00b7 R 60 min",
-   "game": "ams2",
-   "id": "ams2-lfm-1148",
-   "league": "LFM",
+   "dlc": [],
    "license": "Rookie, SR F",
-   "source": "lfm",
+   "week": 2,
+   "url": "https://lowfuelmotorsport.com/series/s24-ams2-gt12005",
    "starts": [
     "2026-12-20T19:00:00Z"
    ],
-   "title": "GT1 2005",
-   "track": "Spielberg Historic 2001",
-   "url": "https://lowfuelmotorsport.com/series/s24-ams2-gt12005",
-   "week": 2,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Spielberg Historic 2001",
@@ -2002,6 +2002,16 @@
    }
   },
   {
+   "game": "ams2",
+   "source": "lfm",
+   "id": "ams2-lfm-1115",
+   "title": "GT3 Endurance Series",
+   "league": "LFM",
+   "daily": false,
+   "track": "Circuit de Barcelona-Catalunya GP (no chicane)",
+   "classes": [
+    "GT3 Gen2"
+   ],
    "cars": [
     "Aston Martin Vantage GT3 Evo",
     "Audi R8 GT3 evo II",
@@ -2012,27 +2022,17 @@
     "Mercedes-AMG GT3 Evo",
     "Porsche 992 GT3 R"
    ],
-   "classes": [
-    "GT3 Gen2"
-   ],
-   "daily": false,
-   "dlc": [],
    "durationMin": 71,
    "format": "P 1 min \u00b7 Q 10 min \u00b7 R 60 min",
-   "game": "ams2",
-   "id": "ams2-lfm-1115",
-   "league": "LFM",
+   "dlc": [],
    "license": "Rookie, SR F",
-   "source": "lfm",
+   "week": 11,
+   "url": "https://lowfuelmotorsport.com/series/s24-gt3-endu-ams2",
    "starts": [
     "2026-12-22T20:00:00Z"
    ],
-   "title": "GT3 Endurance Series",
-   "track": "Circuit de Barcelona-Catalunya GP (no chicane)",
-   "url": "https://lowfuelmotorsport.com/series/s24-gt3-endu-ams2",
-   "week": 11,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Circuit de Barcelona-Catalunya GP (no chicane)",
@@ -2056,6 +2056,16 @@
    }
   },
   {
+   "game": "ams2",
+   "source": "lfm",
+   "id": "ams2-lfm-1114",
+   "title": "GT3 Sprint Series",
+   "league": "LFM",
+   "daily": false,
+   "track": "Buenos Aires Circuito No.15",
+   "classes": [
+    "GT3 Gen2"
+   ],
    "cars": [
     "Aston Martin Vantage GT3 Evo",
     "Audi R8 GT3 evo II",
@@ -2066,27 +2076,20 @@
     "Mercedes-AMG GT3 Evo",
     "Porsche 992 GT3 R"
    ],
-   "classes": [
-    "GT3 Gen2"
-   ],
-   "daily": false,
-   "dlc": [],
    "durationMin": 26,
    "format": "P 1 min \u00b7 Q 10 min \u00b7 R 15 min",
-   "game": "ams2",
-   "id": "ams2-lfm-1114",
-   "league": "LFM",
+   "dlc": [],
    "license": "Rookie, SR F",
-   "source": "lfm",
-   "starts": [
-    "2026-12-16T21:30:00Z"
-   ],
-   "title": "GT3 Sprint Series",
-   "track": "Buenos Aires Circuito No.15",
+   "week": 11,
    "url": "https://lowfuelmotorsport.com/series/s24-gt3-sprint-ams2",
-   "week": 10,
+   "starts": [
+    "2026-12-21T20:00:00Z",
+    "2026-12-21T20:45:00Z",
+    "2026-12-21T21:30:00Z",
+    "2026-12-23T20:00:00Z"
+   ],
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Buenos Aires Circuito No.15",
@@ -2108,6 +2111,17 @@
    }
   },
   {
+   "game": "ams2",
+   "source": "lfm",
+   "id": "ams2-lfm-1117",
+   "title": "Multiclass Endurance",
+   "league": "LFM",
+   "daily": false,
+   "track": "Buenos Aires Circuito No.15",
+   "classes": [
+    "GT3 Gen2",
+    "LMP2 Gen1"
+   ],
    "cars": [
     "Aston Martin Vantage GT3 Evo",
     "Audi R8 GT3 evo II",
@@ -2120,28 +2134,17 @@
     "Oreca 07",
     "Porsche 992 GT3 R"
    ],
-   "classes": [
-    "GT3 Gen2",
-    "LMP2 Gen1"
-   ],
-   "daily": false,
-   "dlc": [],
    "durationMin": 76,
    "format": "P 1 min \u00b7 Q 15 min \u00b7 R 60 min",
-   "game": "ams2",
-   "id": "ams2-lfm-1117",
-   "league": "LFM",
+   "dlc": [],
    "license": "Rookie, SR F",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/s24-gt3-lmp2-endu-ams2",
    "starts": [
     "2026-12-20T17:00:00Z"
    ],
-   "title": "Multiclass Endurance",
-   "track": "Buenos Aires Circuito No.15",
-   "url": "https://lowfuelmotorsport.com/series/s24-gt3-lmp2-endu-ams2",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Buenos Aires Circuito No.15",
@@ -2164,6 +2167,17 @@
    }
   },
   {
+   "game": "ams2",
+   "source": "lfm",
+   "id": "ams2-lfm-1116",
+   "title": "Multiclass Sprint",
+   "league": "LFM",
+   "daily": false,
+   "track": "Buenos Aires Circuito No.15",
+   "classes": [
+    "GT3 Gen2",
+    "LMP2 Gen1"
+   ],
    "cars": [
     "Aston Martin Vantage GT3 Evo",
     "Audi R8 GT3 evo II",
@@ -2176,29 +2190,18 @@
     "Oreca 07",
     "Porsche 992 GT3 R"
    ],
-   "classes": [
-    "GT3 Gen2",
-    "LMP2 Gen1"
-   ],
-   "daily": false,
-   "dlc": [],
    "durationMin": 23,
    "format": "P 1 min \u00b7 Q 7 min \u00b7 R 15 min",
-   "game": "ams2",
-   "id": "ams2-lfm-1116",
-   "league": "LFM",
+   "dlc": [],
    "license": "Rookie, SR F",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/s24-gt3-lmp2-sprint-ams2",
    "starts": [
     "2026-12-19T21:30:00Z",
     "2026-12-19T22:15:00Z"
    ],
-   "title": "Multiclass Sprint",
-   "track": "Buenos Aires Circuito No.15",
-   "url": "https://lowfuelmotorsport.com/series/s24-gt3-lmp2-sprint-ams2",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Buenos Aires Circuito No.15",
@@ -2221,6 +2224,17 @@
    }
   },
   {
+   "game": "ams2",
+   "source": "lfm",
+   "id": "ams2-lfm-1139",
+   "title": "Nordschleife Sprint Cup",
+   "league": "LFM",
+   "daily": false,
+   "track": "Nordschleife 24 Hour 2025",
+   "classes": [
+    "GT3 Gen2",
+    "GT4"
+   ],
    "cars": [
     "Alpine A110 GT4 Evo",
     "Aston Martin Vantage GT3 Evo",
@@ -2240,28 +2254,17 @@
     "Porsche 992 GT3 R",
     "Porsche Cayman GT4 Clubsport MR"
    ],
-   "classes": [
-    "GT3 Gen2",
-    "GT4"
-   ],
-   "daily": false,
-   "dlc": [],
    "durationMin": 71,
    "format": "P 1 min \u00b7 Q 15 min \u00b7 R 55 min",
-   "game": "ams2",
-   "id": "ams2-lfm-1139",
-   "league": "LFM",
+   "dlc": [],
    "license": "Rookie, SR F",
-   "source": "lfm",
+   "week": 6,
+   "url": "https://lowfuelmotorsport.com/series/s24-ams2nordschleife",
    "starts": [
     "2026-12-26T17:15:00Z"
    ],
-   "title": "Nordschleife Sprint Cup",
-   "track": "Nordschleife 24 Hour 2025",
-   "url": "https://lowfuelmotorsport.com/series/s24-ams2nordschleife",
-   "week": 6,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Nordschleife 24 Hour 2025",
@@ -2286,31 +2289,31 @@
    }
   },
   {
-   "cars": [
-    "Chevrolet Cruze Stock Car 2019"
-   ],
+   "game": "ams2",
+   "source": "lfm",
+   "id": "ams2-lfm-1141",
+   "title": "Tour de Brazil",
+   "league": "LFM",
+   "daily": false,
+   "track": "Velo Citt\u00e0",
    "classes": [
     "StockCarV8"
    ],
-   "daily": false,
-   "dlc": [],
+   "cars": [
+    "Chevrolet Cruze Stock Car 2019"
+   ],
    "durationMin": 40,
    "format": "P 2 min \u00b7 Q 8 min \u00b7 R 30 min",
-   "game": "ams2",
-   "id": "ams2-lfm-1141",
-   "league": "LFM",
+   "dlc": [],
    "license": "Rookie, SR D3",
-   "source": "lfm",
+   "week": 5,
+   "url": "https://lowfuelmotorsport.com/series/s24-ams-brazil",
    "starts": [
     "2026-12-19T17:15:00Z",
     "2026-12-19T18:25:00Z"
    ],
-   "title": "Tour de Brazil",
-   "track": "Velo Citt\u00e0",
-   "url": "https://lowfuelmotorsport.com/series/s24-ams-brazil",
-   "week": 5,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Velo Citt\u00e0",
@@ -2344,7 +2347,7 @@
    "track": "Kyalami Historic 1976",
    "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Kyalami Historic 1976",
@@ -2378,7 +2381,7 @@
    "track": "Daytona Sports Car Course",
    "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Daytona Sports Car Course",
@@ -2418,7 +2421,7 @@
    "until": "2026-12-26T17:00:00Z",
    "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Oulton Park Classic",
@@ -2453,7 +2456,7 @@
    "until": "2027-01-02T17:00:00Z",
    "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Auto Club Speedway Sports Car Course",
@@ -2490,7 +2493,7 @@
    "until": "2027-01-15T13:30:00Z",
    "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "access": {
     "track": {
      "name": "Daytona Sports Car Course",
@@ -2553,7 +2556,7 @@
     "2026-12-17T23:30:00Z"
    ],
    "until": "2026-12-21T07:00:00Z",
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "free": true,
    "access": {
     "track": {
@@ -2638,7 +2641,7 @@
     "2026-12-17T23:45:00Z"
    ],
    "until": "2026-12-21T07:00:00Z",
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "free": false,
    "access": {
     "track": {
@@ -2660,6 +2663,16 @@
    }
   },
   {
+   "game": "rr",
+   "source": "lfm",
+   "id": "rr-lfm-1123",
+   "title": "Eifel Sprint Cup",
+   "league": "LFM",
+   "daily": false,
+   "track": "Nordschleife / NLS",
+   "classes": [
+    "GT3"
+   ],
    "cars": [
     "Aston Martin Vantage AMR GT3 EVO DTM",
     "Audi R8 LMS GT3 EVO II DTM",
@@ -2673,10 +2686,8 @@
     "Porsche 911 GT3 R (992) DTM",
     "Porsche 911 GT3 R (992.2) DTM"
    ],
-   "classes": [
-    "GT3"
-   ],
-   "daily": false,
+   "durationMin": 41,
+   "format": "P 4 min \u00b7 Q 17 min \u00b7 R 20 min",
    "dlc": [
     {
      "name": "DTM 2025 Cars",
@@ -2687,26 +2698,28 @@
      "url": "https://game.raceroom.com/store/tracks/all/nordschleife"
     }
    ],
-   "durationMin": 41,
-   "format": "P 4 min \u00b7 Q 17 min \u00b7 R 20 min",
-   "game": "rr",
-   "id": "rr-lfm-1123",
-   "league": "LFM",
    "license": "Rookie, SR D3",
-   "source": "lfm",
+   "week": 11,
+   "url": "https://lowfuelmotorsport.com/series/s24-r3e-nos-sprint",
    "starts": [
     "2026-12-23T16:00:00Z",
     "2026-12-23T17:00:00Z",
     "2026-12-23T18:00:00Z"
    ],
-   "title": "Eifel Sprint Cup",
-   "track": "Nordschleife / NLS",
-   "url": "https://lowfuelmotorsport.com/series/s24-r3e-nos-sprint",
-   "week": 11,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z"
+   "lastSeen": "2026-12-16T21:32:44Z"
   },
   {
+   "game": "rr",
+   "source": "lfm",
+   "id": "rr-lfm-1124",
+   "title": "Eifel Sprint Cup+",
+   "league": "LFM",
+   "daily": false,
+   "track": "Nordschleife / NLS",
+   "classes": [
+    "GT3"
+   ],
    "cars": [
     "Aston Martin Vantage AMR GT3 EVO DTM",
     "Audi R8 LMS GT3 EVO II DTM",
@@ -2720,10 +2733,8 @@
     "Porsche 911 GT3 R (992) DTM",
     "Porsche 911 GT3 R (992.2) DTM"
    ],
-   "classes": [
-    "GT3"
-   ],
-   "daily": false,
+   "durationMin": 69,
+   "format": "P 4 min \u00b7 Q 20 min \u00b7 R 45 min",
    "dlc": [
     {
      "name": "DTM 2025 Cars",
@@ -2734,24 +2745,27 @@
      "url": "https://game.raceroom.com/store/tracks/all/nordschleife"
     }
    ],
-   "durationMin": 69,
-   "format": "P 4 min \u00b7 Q 20 min \u00b7 R 45 min",
-   "game": "rr",
-   "id": "rr-lfm-1124",
-   "league": "LFM",
    "license": "Rookie, SR D3",
-   "source": "lfm",
+   "week": 11,
+   "url": "https://lowfuelmotorsport.com/series/s24-r3e-nos-sprint-plus",
    "starts": [
     "2026-12-23T19:00:00Z"
    ],
-   "title": "Eifel Sprint Cup+",
-   "track": "Nordschleife / NLS",
-   "url": "https://lowfuelmotorsport.com/series/s24-r3e-nos-sprint-plus",
-   "week": 11,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z"
+   "lastSeen": "2026-12-16T21:32:44Z"
   },
   {
+   "game": "rr",
+   "source": "lfm",
+   "id": "rr-lfm-1131",
+   "title": "Endurance Cup",
+   "league": "LFM",
+   "daily": false,
+   "track": "Estoril Circuit / Tanque",
+   "classes": [
+    "DTM 2026",
+    "WTCR 2022"
+   ],
    "cars": [
     "Aston Martin Vantage AMR GT3 EVO DTM",
     "Audi RS 3 LMS 2021",
@@ -2766,11 +2780,8 @@
     "Mercedes-AMG GT3 2020 DTM",
     "Porsche 911 GT3 R (992.2) DTM"
    ],
-   "classes": [
-    "DTM 2026",
-    "WTCR 2022"
-   ],
-   "daily": false,
+   "durationMin": 84,
+   "format": "P 4 min \u00b7 Q 20 min \u00b7 R 60 min",
    "dlc": [
     {
      "name": "Estoril Circuit Track",
@@ -2781,24 +2792,26 @@
      "url": "https://game.raceroom.com/store/cars/wtcr-2022"
     }
    ],
-   "durationMin": 84,
-   "format": "P 4 min \u00b7 Q 20 min \u00b7 R 60 min",
-   "game": "rr",
-   "id": "rr-lfm-1131",
-   "league": "LFM",
    "license": "Rookie, SR F",
-   "source": "lfm",
+   "week": 4,
+   "url": "https://lowfuelmotorsport.com/series/r3e-endurance-cup",
    "starts": [
     "2026-12-19T18:00:00Z"
    ],
-   "title": "Endurance Cup",
-   "track": "Estoril Circuit / Tanque",
-   "url": "https://lowfuelmotorsport.com/series/r3e-endurance-cup",
-   "week": 4,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z"
+   "lastSeen": "2026-12-16T21:32:44Z"
   },
   {
+   "game": "rr",
+   "source": "lfm",
+   "id": "rr-lfm-1129",
+   "title": "GT3 Sprint",
+   "league": "LFM",
+   "daily": false,
+   "track": "Hungaroring / Grand Prix",
+   "classes": [
+    "GT3"
+   ],
    "cars": [
     "Aston Martin Vantage AMR GT3 EVO DTM",
     "Audi R8 LMS GT3 EVO II DTM",
@@ -2812,10 +2825,8 @@
     "Porsche 911 GT3 R (992) DTM",
     "Porsche 911 GT3 R (992.2) DTM"
    ],
-   "classes": [
-    "GT3"
-   ],
-   "daily": false,
+   "durationMin": 34,
+   "format": "P 4 min \u00b7 Q 10 min \u00b7 R 20 min",
    "dlc": [
     {
      "name": "DTM 2025 Cars",
@@ -2826,23 +2837,15 @@
      "url": "https://game.raceroom.com/store/tracks/all/hungaroring"
     }
    ],
-   "durationMin": 34,
-   "format": "P 4 min \u00b7 Q 10 min \u00b7 R 20 min",
-   "game": "rr",
-   "id": "rr-lfm-1129",
-   "league": "LFM",
    "license": "Rookie, SR F",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/r3e-gt3-sprint-s24",
    "starts": [
     "2026-12-17T19:00:00Z",
     "2026-12-17T19:45:00Z"
    ],
-   "title": "GT3 Sprint",
-   "track": "Hungaroring / Grand Prix",
-   "url": "https://lowfuelmotorsport.com/series/r3e-gt3-sprint-s24",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z"
+   "lastSeen": "2026-12-16T21:32:44Z"
   },
   {
    "game": "rr",
@@ -2956,7 +2959,7 @@
     "2026-12-17T23:00:00Z"
    ],
    "until": "2026-12-21T07:00:00Z",
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "free": false,
    "access": {
     "track": {
@@ -2984,6 +2987,16 @@
    }
   },
   {
+   "game": "rr",
+   "source": "lfm",
+   "id": "rr-lfm-1127",
+   "title": "GT4 Championship",
+   "league": "LFM",
+   "daily": false,
+   "track": "Dubai Autodrome / National Circuit",
+   "classes": [
+    "GTR 4"
+   ],
    "cars": [
     "Alpine A110 GT4+",
     "Audi R8 LMS GT4 2020",
@@ -2996,10 +3009,8 @@
     "Porsche 718 Cayman GT4 Clubsport",
     "Porsche Cayman GT4 CS MR"
    ],
-   "classes": [
-    "GTR 4"
-   ],
-   "daily": false,
+   "durationMin": 46,
+   "format": "P 4 min \u00b7 Q 12 min \u00b7 R 30 min",
    "dlc": [
     {
      "name": "GTR 4 Cars",
@@ -3010,22 +3021,14 @@
      "url": "https://game.raceroom.com/store/tracks/all/dubai-autodrome"
     }
    ],
-   "durationMin": 46,
-   "format": "P 4 min \u00b7 Q 12 min \u00b7 R 30 min",
-   "game": "rr",
-   "id": "rr-lfm-1127",
-   "league": "LFM",
    "license": "Rookie, SR F",
-   "source": "lfm",
+   "week": 11,
+   "url": "https://lowfuelmotorsport.com/series/gt4-r3e-s24",
    "starts": [
     "2026-12-21T19:00:00Z"
    ],
-   "title": "GT4 Championship",
-   "track": "Dubai Autodrome / National Circuit",
-   "url": "https://lowfuelmotorsport.com/series/gt4-r3e-s24",
-   "week": 11,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z"
+   "lastSeen": "2026-12-16T21:32:44Z"
   },
   {
    "game": "rr",
@@ -3100,7 +3103,7 @@
     "2026-12-17T22:00:00Z"
    ],
    "until": "2026-12-21T07:00:00Z",
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "free": false,
    "access": {
     "track": {
@@ -3128,13 +3131,21 @@
    }
   },
   {
-   "cars": [
-    "Tatuus F4"
-   ],
+   "game": "rr",
+   "source": "lfm",
+   "id": "rr-lfm-1130",
+   "title": "Open Wheel Cup",
+   "league": "LFM",
+   "daily": false,
+   "track": "Motorsport Arena Oschersleben 2024 / Short",
    "classes": [
     "Tatuus F4 Cup"
    ],
-   "daily": false,
+   "cars": [
+    "Tatuus F4"
+   ],
+   "durationMin": 34,
+   "format": "P 4 min \u00b7 Q 10 min \u00b7 R 20 min",
    "dlc": [
     {
      "name": "FR3 Cup Cars",
@@ -3149,25 +3160,27 @@
      "url": "https://game.raceroom.com/store/tracks/all/motorsport-arena-oschersleben-2024"
     }
    ],
-   "durationMin": 34,
-   "format": "P 4 min \u00b7 Q 10 min \u00b7 R 20 min",
-   "game": "rr",
-   "id": "rr-lfm-1130",
-   "league": "LFM",
    "license": "Rookie, SR F",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/r3e-openwheel-s24",
    "starts": [
     "2026-12-18T19:00:00Z",
     "2026-12-18T19:45:00Z"
    ],
-   "title": "Open Wheel Cup",
-   "track": "Motorsport Arena Oschersleben 2024 / Short",
-   "url": "https://lowfuelmotorsport.com/series/r3e-openwheel-s24",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z"
+   "lastSeen": "2026-12-16T21:32:44Z"
   },
   {
+   "game": "rr",
+   "source": "lfm",
+   "id": "rr-lfm-1125",
+   "title": "Retro Eifel Sprint Cup",
+   "league": "LFM",
+   "daily": false,
+   "track": "Nordschleife / NLS",
+   "classes": [
+    "ADAC GT Masters 2015"
+   ],
    "cars": [
     "Audi R8 LMS Ultra",
     "BMW Z4 GT3",
@@ -3177,10 +3190,8 @@
     "Mercedes-Benz SLS AMG GT3",
     "Nissan GT-R GT3"
    ],
-   "classes": [
-    "ADAC GT Masters 2015"
-   ],
-   "daily": false,
+   "durationMin": 41,
+   "format": "P 4 min \u00b7 Q 17 min \u00b7 R 20 min",
    "dlc": [
     {
      "name": "ADAC GT Masters 2015 Cars",
@@ -3191,26 +3202,28 @@
      "url": "https://game.raceroom.com/store/tracks/all/nordschleife"
     }
    ],
-   "durationMin": 41,
-   "format": "P 4 min \u00b7 Q 17 min \u00b7 R 20 min",
-   "game": "rr",
-   "id": "rr-lfm-1125",
-   "league": "LFM",
    "license": "Rookie, SR D3",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/s24-r3e-nos-sprint-retro",
    "starts": [
     "2026-12-20T16:00:00Z",
     "2026-12-20T17:00:00Z",
     "2026-12-20T18:00:00Z"
    ],
-   "title": "Retro Eifel Sprint Cup",
-   "track": "Nordschleife / NLS",
-   "url": "https://lowfuelmotorsport.com/series/s24-r3e-nos-sprint-retro",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z"
+   "lastSeen": "2026-12-16T21:32:44Z"
   },
   {
+   "game": "rr",
+   "source": "lfm",
+   "id": "rr-lfm-1126",
+   "title": "Retro Eifel Sprint Cup+",
+   "league": "LFM",
+   "daily": false,
+   "track": "Nordschleife / NLS",
+   "classes": [
+    "ADAC GT Masters 2015"
+   ],
    "cars": [
     "Audi R8 LMS Ultra",
     "BMW Z4 GT3",
@@ -3220,10 +3233,8 @@
     "Mercedes-Benz SLS AMG GT3",
     "Nissan GT-R GT3"
    ],
-   "classes": [
-    "ADAC GT Masters 2015"
-   ],
-   "daily": false,
+   "durationMin": 69,
+   "format": "P 4 min \u00b7 Q 20 min \u00b7 R 45 min",
    "dlc": [
     {
      "name": "ADAC GT Masters 2015 Cars",
@@ -3234,22 +3245,14 @@
      "url": "https://game.raceroom.com/store/tracks/all/nordschleife"
     }
    ],
-   "durationMin": 69,
-   "format": "P 4 min \u00b7 Q 20 min \u00b7 R 45 min",
-   "game": "rr",
-   "id": "rr-lfm-1126",
-   "league": "LFM",
    "license": "Rookie, SR D3",
-   "source": "lfm",
+   "week": 10,
+   "url": "https://lowfuelmotorsport.com/series/s24-r3e-nos-sprint-plus-retro",
    "starts": [
     "2026-12-20T19:00:00Z"
    ],
-   "title": "Retro Eifel Sprint Cup+",
-   "track": "Nordschleife / NLS",
-   "url": "https://lowfuelmotorsport.com/series/s24-r3e-nos-sprint-plus-retro",
-   "week": 10,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z"
+   "lastSeen": "2026-12-16T21:32:44Z"
   },
   {
    "game": "rr",
@@ -3328,7 +3331,7 @@
     "2026-12-17T23:15:00Z"
    ],
    "until": "2026-12-21T07:00:00Z",
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "free": false,
    "access": {
     "track": {
@@ -3394,7 +3397,7 @@
     "2026-12-17T22:30:00Z"
    ],
    "until": "2026-12-21T07:00:00Z",
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "free": false,
    "access": {
     "track": {
@@ -3459,7 +3462,7 @@
     "2026-12-17T21:00:00Z"
    ],
    "until": "2026-12-21T07:00:00Z",
-   "lastSeen": "2026-12-16T21:17:39Z",
+   "lastSeen": "2026-12-16T21:32:44Z",
    "free": false,
    "access": {
     "track": {
@@ -3486,6 +3489,16 @@
    }
   },
   {
+   "game": "rr",
+   "source": "lfm",
+   "id": "rr-lfm-1128",
+   "title": "Touring Legends",
+   "league": "LFM",
+   "daily": false,
+   "track": "Silverstone Circuit Classic / Grand Prix",
+   "classes": [
+    "Super Touring"
+   ],
    "cars": [
     "Alfa Romeo 156 Super Touring",
     "Audi A4 Super Touring 1995",
@@ -3498,10 +3511,8 @@
     "Volvo 850 Super Touring",
     "Volvo S40 Super Touring"
    ],
-   "classes": [
-    "Super Touring"
-   ],
-   "daily": false,
+   "durationMin": 34,
+   "format": "P 4 min \u00b7 Q 10 min \u00b7 R 20 min",
    "dlc": [
     {
      "name": "Super Touring Cars",
@@ -3512,23 +3523,15 @@
      "url": "https://game.raceroom.com/store/tracks/all/silverstone-circuit-classic"
     }
    ],
-   "durationMin": 34,
-   "format": "P 4 min \u00b7 Q 10 min \u00b7 R 20 min",
-   "game": "rr",
-   "id": "rr-lfm-1128",
-   "league": "LFM",
    "license": "Rookie, SR F",
-   "source": "lfm",
+   "week": 11,
+   "url": "https://lowfuelmotorsport.com/series/stw-s24",
    "starts": [
     "2026-12-22T19:00:00Z",
     "2026-12-22T19:45:00Z"
    ],
-   "title": "Touring Legends",
-   "track": "Silverstone Circuit Classic / Grand Prix",
-   "url": "https://lowfuelmotorsport.com/series/stw-s24",
-   "week": 11,
    "event": true,
-   "lastSeen": "2026-12-16T21:17:39Z"
+   "lastSeen": "2026-12-16T21:32:44Z"
   }
  ]
 }
