@@ -299,8 +299,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-17T20:24:40Z",
-  "lastOk": "2026-12-17T20:24:40Z",
+  "fetched": "2026-12-17T20:55:01Z",
+  "lastOk": "2026-12-17T20:55:01Z",
   "rows": [
    {
     "cars": [
@@ -844,10 +844,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-17T20:45:00Z",
      "2026-12-17T21:30:00Z",
      "2026-12-18T20:00:00Z",
-     "2026-12-18T20:45:00Z"
+     "2026-12-18T20:45:00Z",
+     "2026-12-18T21:30:00Z"
     ],
     "title": "GT Historic Sprint",
     "track": "Sebring",
@@ -1305,8 +1305,8 @@
       "url": "https://game.raceroom.com/store/cars/dtm-2025"
      },
      {
-      "name": "Hungaroring Track",
-      "url": "https://game.raceroom.com/store/tracks/all/hungaroring"
+      "name": "Hockenheimring Track",
+      "url": "https://game.raceroom.com/store/tracks/all/hockenheimring"
      }
     ],
     "durationMin": 34,
@@ -1321,7 +1321,7 @@
      "2026-12-24T19:45:00Z"
     ],
     "title": "GT3 Sprint",
-    "track": "Hungaroring / Grand Prix",
+    "track": "Hockenheimring / Grand Prix",
     "url": "https://lowfuelmotorsport.com/series/r3e-gt3-sprint-s24",
     "week": 11
    },
@@ -5893,7 +5893,7 @@
   "Red Bull Ring Spielberg - Grand Prix Circuit": {
    "practiceMin": 5,
    "sec": 255,
-   "seen": "2026-12-17T19:54:28Z"
+   "seen": "2026-12-17T20:55:01Z"
   },
   "Road America - Grand Prix": {
    "practiceMin": 5,
@@ -5953,7 +5953,7 @@
    "game": "acevo",
    "id": "acevo-caterham-academy-laguna-seca-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-17T20:39:57Z",
+   "lastSeen": "2026-12-17T20:55:01Z",
    "starts": [
     "2026-12-14T21:45:00Z",
     "2026-12-14T23:45:00Z",
@@ -6016,7 +6016,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-sebring-international-raceway-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-17T20:39:57Z",
+   "lastSeen": "2026-12-17T20:55:01Z",
    "starts": [
     "2026-12-14T21:00:00Z",
     "2026-12-14T21:30:00Z",
@@ -6119,7 +6119,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-nurburgring-gp-strecke",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-17T20:39:57Z",
+   "lastSeen": "2026-12-17T20:55:01Z",
    "starts": [
     "2026-12-16T11:00:00Z",
     "2026-12-16T14:00:00Z",
@@ -6161,7 +6161,7 @@
    "game": "acevo",
    "id": "acevo-road-car-cup-imola-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-17T20:39:57Z",
+   "lastSeen": "2026-12-17T20:55:01Z",
    "starts": [
     "2026-12-15T09:45:00Z",
     "2026-12-15T11:45:00Z",
@@ -6210,9 +6210,8 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-road-atlanta-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-17T20:39:57Z",
+   "lastSeen": "2026-12-17T20:55:01Z",
    "starts": [
-    "2026-12-14T20:45:00Z",
     "2026-12-14T21:15:00Z",
     "2026-12-14T21:45:00Z",
     "2026-12-14T22:15:00Z",
@@ -6277,7 +6276,8 @@
     "2026-12-17T19:45:00Z",
     "2026-12-17T20:15:00Z",
     "2026-12-17T20:45:00Z",
-    "2026-12-17T21:15:00Z"
+    "2026-12-17T21:15:00Z",
+    "2026-12-17T21:45:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Road Atlanta - GP",
@@ -6294,7 +6294,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-17T20:39:57Z",
+   "lastSeen": "2026-12-17T20:55:01Z",
    "starts": [
     "2026-12-14T22:30:00Z",
     "2026-12-15T00:30:00Z",
@@ -7116,25 +7116,24 @@
    "firstSeen": "2026-12-07T14:40:24Z",
    "game": "rr",
    "id": "rr-red-bull-ring-spielberg-grand-prix-circuit",
-   "lastSeen": "2026-12-17T19:54:28Z",
+   "lastSeen": "2026-12-17T20:55:01Z",
    "leadSec": 255,
    "pool": {
     "carIds": {
-     "9206": "2026-12-17T19:54:28Z",
-     "9220": "2026-12-17T19:54:28Z"
+     "9206": "2026-12-17T20:55:01Z",
+     "9220": "2026-12-17T20:55:01Z"
     },
     "cars": {
-     "Audi RS 5 DTM 2020": "2026-12-17T19:54:28Z",
-     "BMW M4 DTM 2020": "2026-12-17T19:54:28Z"
+     "Audi RS 5 DTM 2020": "2026-12-17T20:55:01Z",
+     "BMW M4 DTM 2020": "2026-12-17T20:55:01Z"
     },
     "classes": {
-     "DTM 2020": "2026-12-17T19:54:28Z"
+     "DTM 2020": "2026-12-17T20:55:01Z"
     }
    },
    "practiceMin": 5,
    "servers": 2,
    "starts": [
-    "2026-12-14T20:45:00Z",
     "2026-12-14T21:45:00Z",
     "2026-12-15T13:45:00Z",
     "2026-12-15T14:45:00Z",
@@ -7169,7 +7168,8 @@
     "2026-12-17T16:45:00Z",
     "2026-12-17T17:45:00Z",
     "2026-12-17T18:45:00Z",
-    "2026-12-17T19:45:00Z"
+    "2026-12-17T19:45:00Z",
+    "2026-12-17T20:45:00Z"
    ],
    "title": "DTM 2020",
    "track": "Red Bull Ring Spielberg - Grand Prix Circuit",
@@ -7435,9 +7435,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-17T20:39:57Z",
+   "checked": "2026-12-17T20:55:01Z",
    "found": 6,
-   "lastOk": "2026-12-17T20:39:57Z",
+   "lastOk": "2026-12-17T20:55:01Z",
    "ok": true
   },
   "ams2": {
@@ -7447,38 +7447,34 @@
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-17T20:24:40Z",
+   "checked": "2026-12-17T20:55:01Z",
    "found": 38,
-   "lastOk": "2026-12-17T20:24:40Z",
+   "lastOk": "2026-12-17T20:55:01Z",
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-17T20:39:57Z",
+   "checked": "2026-12-17T20:55:01Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-17T20:39:57Z",
+   "checked": "2026-12-17T20:55:01Z",
    "feedUpdated": "2026-12-17T19:32:41Z",
    "found": 7,
-   "lastOk": "2026-12-17T20:39:57Z",
+   "lastOk": "2026-12-17T20:55:01Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-17T20:24:40Z",
-    "found": 3,
+    "checked": "2026-12-17T20:55:01Z",
+    "found": 1,
     "leadSec": {
-     "N\u00fcrburgring - Nordschleife - 24 Hours": 255,
-     "N\u00fcrburgring - Nordschleife - NLS": 855,
-     "N\u00fcrburgring - Nordschleife - Nordschleife": 255
+     "Red Bull Ring Spielberg - Grand Prix Circuit": 255
     },
-    "mismatch": [
-     "N\u00fcrburgring - Nordschleife - NLS 19:30Z"
-    ]
+    "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-17T20:39:57Z",
+ "updated": "2026-12-17T20:55:01Z",
  "version": 1
 }
