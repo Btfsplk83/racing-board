@@ -299,8 +299,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-17T06:17:22Z",
-  "lastOk": "2026-12-17T06:17:22Z",
+  "fetched": "2026-12-17T06:47:41Z",
+  "lastOk": "2026-12-17T06:47:41Z",
   "rows": [
    {
     "cars": [
@@ -1935,10 +1935,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-17T06:20:00Z",
      "2026-12-17T08:20:00Z",
      "2026-12-17T10:20:00Z",
-     "2026-12-17T12:20:00Z"
+     "2026-12-17T12:20:00Z",
+     "2026-12-17T14:20:00Z"
     ],
     "title": "Open Wheel Championship",
     "track": "Portimao (LFM)",
@@ -2001,10 +2001,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-17T06:20:00Z",
      "2026-12-17T08:20:00Z",
      "2026-12-17T10:20:00Z",
-     "2026-12-17T12:20:00Z"
+     "2026-12-17T12:20:00Z",
+     "2026-12-17T14:20:00Z"
     ],
     "title": "Mazda Cup",
     "track": "Zolder",
@@ -5929,7 +5929,7 @@
   "Watkins Glen International - Short Circuit": {
    "practiceMin": 5,
    "sec": 255,
-   "seen": "2026-12-17T04:46:18Z"
+   "seen": "2026-12-17T06:47:41Z"
   },
   "WeatherTech Raceway Laguna Seca - Modern - Grand Prix": {
    "practiceMin": 5,
@@ -5949,7 +5949,7 @@
    "game": "acevo",
    "id": "acevo-caterham-academy-laguna-seca-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-17T06:32:36Z",
+   "lastSeen": "2026-12-17T06:47:41Z",
    "starts": [
     "2026-12-14T17:45:00Z",
     "2026-12-14T19:45:00Z",
@@ -6017,7 +6017,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-sebring-international-raceway-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-17T06:32:36Z",
+   "lastSeen": "2026-12-17T06:47:41Z",
    "starts": [
     "2026-12-14T18:00:00Z",
     "2026-12-14T18:30:00Z",
@@ -6103,7 +6103,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-nurburgring-gp-strecke",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-17T06:32:36Z",
+   "lastSeen": "2026-12-17T06:47:41Z",
    "starts": [
     "2026-12-16T11:00:00Z",
     "2026-12-16T14:00:00Z",
@@ -6145,7 +6145,7 @@
    "game": "acevo",
    "id": "acevo-road-car-cup-imola-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-17T06:32:36Z",
+   "lastSeen": "2026-12-17T06:47:41Z",
    "starts": [
     "2026-12-15T09:45:00Z",
     "2026-12-15T11:45:00Z",
@@ -6191,7 +6191,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-road-atlanta-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-17T06:32:36Z",
+   "lastSeen": "2026-12-17T06:47:41Z",
    "starts": [
     "2026-12-14T17:45:00Z",
     "2026-12-14T18:15:00Z",
@@ -6260,7 +6260,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-17T06:32:36Z",
+   "lastSeen": "2026-12-17T06:47:41Z",
    "starts": [
     "2026-12-14T18:30:00Z",
     "2026-12-14T20:30:00Z",
@@ -6590,9 +6590,7 @@
    },
    "practiceMin": 5,
    "servers": 1,
-   "starts": [
-    "2026-12-14T06:45:00Z"
-   ],
+   "starts": [],
    "title": "DTM 2013 + DTM 2014 + DTM 2015 + DTM 2016",
    "track": "Motorsport Arena Oschersleben - Motorsport Arena Oschersleben - Grand Prix",
    "trackId": 12505
@@ -7356,17 +7354,17 @@
    "firstSeen": "2026-12-14T18:33:54Z",
    "game": "rr",
    "id": "rr-watkins-glen-international-short-circuit",
-   "lastSeen": "2026-12-17T04:46:18Z",
+   "lastSeen": "2026-12-17T06:47:41Z",
    "leadSec": 255,
    "pool": {
     "carIds": {
-     "5051": "2026-12-17T04:46:18Z"
+     "5051": "2026-12-17T06:47:41Z"
     },
     "cars": {
-     "Tatuus F4": "2026-12-17T04:46:18Z"
+     "Tatuus F4": "2026-12-17T06:47:41Z"
     },
     "classes": {
-     "Tatuus F4 Cup": "2026-12-17T04:46:18Z"
+     "Tatuus F4 Cup": "2026-12-17T06:47:41Z"
     }
    },
    "practiceMin": 5,
@@ -7386,7 +7384,8 @@
     "2026-12-16T22:30:00Z",
     "2026-12-17T00:30:00Z",
     "2026-12-17T02:30:00Z",
-    "2026-12-17T04:30:00Z"
+    "2026-12-17T04:30:00Z",
+    "2026-12-17T06:30:00Z"
    ],
    "title": "Tatuus F4 Cup",
    "track": "Watkins Glen International - Short Circuit",
@@ -7395,9 +7394,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-17T06:32:36Z",
+   "checked": "2026-12-17T06:47:41Z",
    "found": 6,
-   "lastOk": "2026-12-17T06:32:36Z",
+   "lastOk": "2026-12-17T06:47:41Z",
    "ok": true
   },
   "ams2": {
@@ -7407,34 +7406,34 @@
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-17T06:17:22Z",
+   "checked": "2026-12-17T06:47:41Z",
    "found": 38,
-   "lastOk": "2026-12-17T06:17:22Z",
+   "lastOk": "2026-12-17T06:47:41Z",
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-17T06:32:36Z",
+   "checked": "2026-12-17T06:47:41Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-17T06:32:36Z",
+   "checked": "2026-12-17T06:47:41Z",
    "feedUpdated": "2026-12-17T05:32:04Z",
    "found": 7,
-   "lastOk": "2026-12-17T06:32:36Z",
+   "lastOk": "2026-12-17T06:47:41Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-17T06:17:22Z",
+    "checked": "2026-12-17T06:47:41Z",
     "found": 1,
     "leadSec": {
-     "N\u00fcrburgring - Grand Prix - Sprint Fast Chicane": 255
+     "Watkins Glen International - Short Circuit": 255
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-17T06:32:36Z",
+ "updated": "2026-12-17T06:47:41Z",
  "version": 1
 }
