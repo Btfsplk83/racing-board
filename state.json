@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-12-16T23:03:32Z",
-  "lastOk": "2026-12-16T23:03:32Z",
+  "fetched": "2026-12-17T00:13:06Z",
+  "lastOk": "2026-12-17T00:13:06Z",
   "rows": [
    {
     "classes": [
@@ -299,8 +299,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-16T23:33:54Z",
-  "lastOk": "2026-12-16T23:33:54Z",
+  "fetched": "2026-12-17T00:13:06Z",
+  "lastOk": "2026-12-17T00:13:06Z",
   "rows": [
    {
     "cars": [
@@ -333,10 +333,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-16T23:45:00Z",
      "2026-12-17T11:00:00Z",
      "2026-12-17T11:45:00Z",
-     "2026-12-17T17:00:00Z"
+     "2026-12-17T17:00:00Z",
+     "2026-12-17T17:45:00Z"
     ],
     "title": "Daily Tin Top",
     "track": "Termas de R\u00edo Hondo",
@@ -2070,10 +2070,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-16T23:40:00Z",
      "2026-12-17T01:40:00Z",
      "2026-12-17T03:40:00Z",
-     "2026-12-17T05:40:00Z"
+     "2026-12-17T05:40:00Z",
+     "2026-12-17T07:40:00Z"
     ],
     "title": "TCR Cup",
     "track": "Zandvoort LFM",
@@ -2131,10 +2131,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-16T23:40:00Z",
      "2026-12-17T01:40:00Z",
      "2026-12-17T03:40:00Z",
-     "2026-12-17T05:40:00Z"
+     "2026-12-17T05:40:00Z",
+     "2026-12-17T07:40:00Z"
     ],
     "title": "Daytona Prototypes",
     "track": "Circuit of the America LFM Rolling Start",
@@ -2298,8 +2298,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-12-16T22:31:45Z",
-  "fetched": "2026-12-16T23:03:32Z",
+  "feedUpdated": "2026-12-16T23:31:48Z",
+  "fetched": "2026-12-17T00:13:06Z",
   "series": [
    {
     "anchors": [
@@ -5864,7 +5864,7 @@
   "N\u00fcrburgring - Grand Prix - Sprint Fast Chicane": {
    "practiceMin": 5,
    "sec": 255,
-   "seen": "2026-12-16T23:03:32Z"
+   "seen": "2026-12-17T00:13:06Z"
   },
   "N\u00fcrburgring - Nordschleife - 24 Hours": {
    "practiceMin": 10,
@@ -5879,7 +5879,7 @@
   "N\u00fcrburgring - Nordschleife - Nordschleife": {
    "practiceMin": 5,
    "sec": 255,
-   "seen": "2026-12-16T23:33:54Z"
+   "seen": "2026-12-17T00:13:06Z"
   },
   "RaceRoom Raceway - Bridge": {
    "practiceMin": 5,
@@ -5949,7 +5949,7 @@
    "game": "acevo",
    "id": "acevo-caterham-academy-laguna-seca-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-16T23:33:54Z",
+   "lastSeen": "2026-12-17T00:13:06Z",
    "starts": [
     "2026-12-14T17:45:00Z",
     "2026-12-14T19:45:00Z",
@@ -5962,7 +5962,8 @@
     "2026-12-16T19:45:00Z",
     "2026-12-16T21:45:00Z",
     "2026-12-16T23:45:00Z",
-    "2026-12-18T09:45:00Z"
+    "2026-12-18T09:45:00Z",
+    "2026-12-18T11:45:00Z"
    ],
    "title": "Caterham Academy",
    "track": "Laguna Seca - GP",
@@ -6016,7 +6017,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-sebring-international-raceway-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-16T23:33:54Z",
+   "lastSeen": "2026-12-17T00:13:06Z",
    "starts": [
     "2026-12-14T18:00:00Z",
     "2026-12-14T18:30:00Z",
@@ -6066,7 +6067,8 @@
     "2026-12-16T23:00:00Z",
     "2026-12-16T23:30:00Z",
     "2026-12-17T00:00:00Z",
-    "2026-12-17T00:30:00Z"
+    "2026-12-17T00:30:00Z",
+    "2026-12-17T09:00:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Sebring International Raceway - GP",
@@ -6100,7 +6102,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-nurburgring-gp-strecke",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-16T23:33:54Z",
+   "lastSeen": "2026-12-17T00:13:06Z",
    "starts": [
     "2026-12-16T11:00:00Z",
     "2026-12-16T14:00:00Z",
@@ -6142,7 +6144,7 @@
    "game": "acevo",
    "id": "acevo-road-car-cup-imola-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-16T23:33:54Z",
+   "lastSeen": "2026-12-17T00:13:06Z",
    "starts": [
     "2026-12-15T09:45:00Z",
     "2026-12-15T11:45:00Z",
@@ -6188,7 +6190,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-road-atlanta-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-16T23:33:54Z",
+   "lastSeen": "2026-12-17T00:13:06Z",
    "starts": [
     "2026-12-14T17:45:00Z",
     "2026-12-14T18:15:00Z",
@@ -6237,7 +6239,8 @@
     "2026-12-16T22:45:00Z",
     "2026-12-16T23:15:00Z",
     "2026-12-16T23:45:00Z",
-    "2026-12-17T00:15:00Z"
+    "2026-12-17T00:15:00Z",
+    "2026-12-17T00:45:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Road Atlanta - GP",
@@ -6254,7 +6257,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-16T23:33:54Z",
+   "lastSeen": "2026-12-17T00:13:06Z",
    "starts": [
     "2026-12-14T18:30:00Z",
     "2026-12-14T20:30:00Z",
@@ -6655,65 +6658,65 @@
    "firstSeen": "2026-12-14T18:03:41Z",
    "game": "rr",
    "id": "rr-n-rburgring-grand-prix-sprint-fast-chicane",
-   "lastSeen": "2026-12-16T23:03:32Z",
+   "lastSeen": "2026-12-17T00:13:06Z",
    "leadSec": 255,
    "pool": {
     "carIds": {
-     "11536": "2026-12-16T23:03:32Z",
-     "12090": "2026-12-16T23:03:32Z",
-     "12319": "2026-12-16T23:03:32Z",
-     "12405": "2026-12-16T23:03:32Z",
-     "12771": "2026-12-16T23:03:32Z",
-     "12790": "2026-12-16T23:03:32Z",
-     "12792": "2026-12-16T23:03:32Z",
+     "11536": "2026-12-17T00:13:06Z",
+     "12090": "2026-12-17T00:13:06Z",
+     "12319": "2026-12-17T00:13:06Z",
+     "12405": "2026-12-17T00:13:06Z",
+     "12771": "2026-12-17T00:13:06Z",
+     "12790": "2026-12-17T00:13:06Z",
+     "12792": "2026-12-17T00:13:06Z",
      "12800": "2026-12-16T22:02:57Z",
-     "12807": "2026-12-16T22:02:57Z",
+     "12807": "2026-12-17T00:13:06Z",
      "12815": "2026-12-16T21:02:23Z",
-     "13141": "2026-12-16T23:03:32Z",
-     "13150": "2026-12-16T23:03:32Z",
-     "13160": "2026-12-16T23:03:32Z",
-     "13164": "2026-12-16T23:03:32Z",
-     "13172": "2026-12-16T23:03:32Z",
+     "13141": "2026-12-17T00:13:06Z",
+     "13150": "2026-12-17T00:13:06Z",
+     "13160": "2026-12-17T00:13:06Z",
+     "13164": "2026-12-17T00:13:06Z",
+     "13172": "2026-12-17T00:13:06Z",
      "13174": "2026-12-16T22:02:57Z",
      "13190": "2026-12-16T23:03:32Z",
-     "13572": "2026-12-16T23:03:32Z",
+     "13572": "2026-12-17T00:13:06Z",
      "13591": "2026-12-16T23:03:32Z",
-     "13594": "2026-12-16T23:03:32Z",
-     "13597": "2026-12-16T23:03:32Z",
-     "13603": "2026-12-16T23:03:32Z",
-     "13617": "2026-12-16T23:03:32Z",
+     "13594": "2026-12-17T00:13:06Z",
+     "13597": "2026-12-17T00:13:06Z",
+     "13603": "2026-12-17T00:13:06Z",
+     "13617": "2026-12-17T00:13:06Z",
      "13620": "2026-12-16T22:02:57Z",
-     "9603": "2026-12-16T23:03:32Z"
+     "9603": "2026-12-17T00:13:06Z"
     },
     "cars": {
-     "Aston Martin Vantage AMR GT3 EVO DTM": "2026-12-16T23:03:32Z",
-     "Audi R8 LMS GT3 EVO II": "2026-12-16T23:03:32Z",
+     "Aston Martin Vantage AMR GT3 EVO DTM": "2026-12-17T00:13:06Z",
+     "Audi R8 LMS GT3 EVO II": "2026-12-17T00:13:06Z",
      "Audi R8 LMS GT3 EVO II DTM": "2026-12-16T23:03:32Z",
-     "BMW M4 GT3": "2026-12-16T23:03:32Z",
-     "BMW M4 GT3 DTM": "2026-12-16T23:03:32Z",
-     "BMW M4 GT3 EVO DTM": "2026-12-16T23:03:32Z",
-     "Ferrari 296 GT3": "2026-12-16T23:03:32Z",
-     "Ferrari 296 GT3 DTM": "2026-12-16T23:03:32Z",
+     "BMW M4 GT3": "2026-12-17T00:13:06Z",
+     "BMW M4 GT3 DTM": "2026-12-17T00:13:06Z",
+     "BMW M4 GT3 EVO DTM": "2026-12-17T00:13:06Z",
+     "Ferrari 296 GT3": "2026-12-17T00:13:06Z",
+     "Ferrari 296 GT3 DTM": "2026-12-17T00:13:06Z",
      "Ford Mustang GT3 EVO DTM": "2026-12-16T23:03:32Z",
-     "Lamborghini Hurac\u00e1n GT3 EVO II": "2026-12-16T23:03:32Z",
-     "Lamborghini Hurac\u00e1n GT3 EVO II DTM": "2026-12-16T23:03:32Z",
-     "Lamborghini Temerario GT3 DTM": "2026-12-16T23:03:32Z",
+     "Lamborghini Hurac\u00e1n GT3 EVO II": "2026-12-17T00:13:06Z",
+     "Lamborghini Hurac\u00e1n GT3 EVO II DTM": "2026-12-17T00:13:06Z",
+     "Lamborghini Temerario GT3 DTM": "2026-12-17T00:13:06Z",
      "McLaren 720S GT3 EVO DTM": "2026-12-16T22:02:57Z",
-     "Mercedes-AMG GT3 2020": "2026-12-16T23:03:32Z",
-     "Mercedes-AMG GT3 2020 DTM": "2026-12-16T23:03:32Z",
-     "Porsche 911 GT3 R (992)": "2026-12-16T23:03:32Z",
-     "Porsche 911 GT3 R (992) DTM": "2026-12-16T23:03:32Z",
-     "Porsche 911 GT3 R (992.2) DTM": "2026-12-16T23:03:32Z"
+     "Mercedes-AMG GT3 2020": "2026-12-17T00:13:06Z",
+     "Mercedes-AMG GT3 2020 DTM": "2026-12-17T00:13:06Z",
+     "Porsche 911 GT3 R (992)": "2026-12-17T00:13:06Z",
+     "Porsche 911 GT3 R (992) DTM": "2026-12-17T00:13:06Z",
+     "Porsche 911 GT3 R (992.2) DTM": "2026-12-17T00:13:06Z"
     },
     "classes": {
-     "DTM 2024": "2026-12-16T23:03:32Z",
-     "DTM 2025": "2026-12-16T23:03:32Z",
-     "DTM 2026": "2026-12-16T23:03:32Z",
-     "GTR 3": "2026-12-16T23:03:32Z"
+     "DTM 2024": "2026-12-17T00:13:06Z",
+     "DTM 2025": "2026-12-17T00:13:06Z",
+     "DTM 2026": "2026-12-17T00:13:06Z",
+     "GTR 3": "2026-12-17T00:13:06Z"
     }
    },
    "practiceMin": 5,
-   "servers": 3,
+   "servers": 2,
    "starts": [
     "2026-12-14T18:00:00Z",
     "2026-12-14T19:00:00Z",
@@ -6738,7 +6741,8 @@
     "2026-12-16T20:00:00Z",
     "2026-12-16T21:00:00Z",
     "2026-12-16T22:00:00Z",
-    "2026-12-16T23:00:00Z"
+    "2026-12-16T23:00:00Z",
+    "2026-12-17T00:00:00Z"
    ],
    "title": "DTM 2024 + DTM 2025 + DTM 2026 + GTR 3",
    "track": "N\u00fcrburgring - Grand Prix - Sprint Fast Chicane",
@@ -6947,41 +6951,41 @@
    "firstSeen": "2026-12-14T07:31:13Z",
    "game": "rr",
    "id": "rr-n-rburgring-nordschleife-nordschleife",
-   "lastSeen": "2026-12-16T23:33:54Z",
+   "lastSeen": "2026-12-17T00:13:06Z",
    "leadSec": 255,
    "pool": {
     "carIds": {
-     "12556": "2026-12-16T23:33:54Z",
-     "12561": "2026-12-16T23:33:54Z",
-     "12652": "2026-12-16T21:32:44Z",
-     "12829": "2026-12-16T23:33:54Z",
-     "13049": "2026-12-16T23:33:54Z",
+     "12556": "2026-12-17T00:13:06Z",
+     "12561": "2026-12-17T00:13:06Z",
+     "12652": "2026-12-17T00:13:06Z",
+     "12829": "2026-12-17T00:13:06Z",
+     "13049": "2026-12-17T00:13:06Z",
      "13065": "2026-12-16T22:33:19Z",
-     "13183": "2026-12-16T23:33:54Z",
-     "13539": "2026-12-16T22:33:19Z",
-     "13548": "2026-12-16T23:33:54Z",
-     "14155": "2026-12-16T23:33:54Z",
-     "8645": "2026-12-16T23:33:54Z"
+     "13183": "2026-12-17T00:13:06Z",
+     "13539": "2026-12-17T00:13:06Z",
+     "13548": "2026-12-17T00:13:06Z",
+     "14155": "2026-12-17T00:13:06Z",
+     "8645": "2026-12-17T00:13:06Z"
     },
     "cars": {
-     "Alfa Romeo 156 Super Touring": "2026-12-16T23:33:54Z",
-     "Audi A4 Super Touring 1995": "2026-12-16T23:33:54Z",
-     "BMW 320i E36 Super Touring": "2026-12-16T23:33:54Z",
-     "Ford Mondeo Super Touring": "2026-12-16T23:33:54Z",
-     "Honda Accord Super Touring": "2026-12-16T23:33:54Z",
-     "Katsura ST2000": "2026-12-16T23:33:54Z",
+     "Alfa Romeo 156 Super Touring": "2026-12-17T00:13:06Z",
+     "Audi A4 Super Touring 1995": "2026-12-17T00:13:06Z",
+     "BMW 320i E36 Super Touring": "2026-12-17T00:13:06Z",
+     "Ford Mondeo Super Touring": "2026-12-17T00:13:06Z",
+     "Honda Accord Super Touring": "2026-12-17T00:13:06Z",
+     "Katsura ST2000": "2026-12-17T00:13:06Z",
      "Opel Vectra Super Touring": "2026-12-16T22:33:19Z",
-     "Peugeot 406 Super Touring 1998": "2026-12-16T22:33:19Z",
-     "Renault Laguna Super Touring": "2026-12-16T23:33:54Z",
-     "Volvo 850 Super Touring": "2026-12-16T21:32:44Z",
-     "Volvo S40 Super Touring": "2026-12-16T23:33:54Z"
+     "Peugeot 406 Super Touring 1998": "2026-12-17T00:13:06Z",
+     "Renault Laguna Super Touring": "2026-12-17T00:13:06Z",
+     "Volvo 850 Super Touring": "2026-12-17T00:13:06Z",
+     "Volvo S40 Super Touring": "2026-12-17T00:13:06Z"
     },
     "classes": {
-     "Super Touring": "2026-12-16T23:33:54Z"
+     "Super Touring": "2026-12-17T00:13:06Z"
     }
    },
    "practiceMin": 5,
-   "servers": 1,
+   "servers": 2,
    "starts": [
     "2026-12-14T07:15:00Z",
     "2026-12-14T17:15:00Z",
@@ -7004,7 +7008,8 @@
     "2026-12-16T20:15:00Z",
     "2026-12-16T21:15:00Z",
     "2026-12-16T22:15:00Z",
-    "2026-12-16T23:15:00Z"
+    "2026-12-16T23:15:00Z",
+    "2026-12-17T00:15:00Z"
    ],
    "title": "Super Touring",
    "track": "N\u00fcrburgring - Nordschleife - Nordschleife",
@@ -7387,47 +7392,47 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-16T23:33:54Z",
+   "checked": "2026-12-17T00:13:06Z",
    "found": 6,
-   "lastOk": "2026-12-16T23:33:54Z",
+   "lastOk": "2026-12-17T00:13:06Z",
    "ok": true
   },
   "ams2": {
-   "checked": "2026-12-16T23:03:32Z",
+   "checked": "2026-12-17T00:13:06Z",
    "found": 7,
-   "lastOk": "2026-12-16T23:03:32Z",
+   "lastOk": "2026-12-17T00:13:06Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-16T23:33:54Z",
+   "checked": "2026-12-17T00:13:06Z",
    "found": 38,
-   "lastOk": "2026-12-16T23:33:54Z",
+   "lastOk": "2026-12-17T00:13:06Z",
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-16T23:39:00Z",
+   "checked": "2026-12-17T00:13:06Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-16T23:39:00Z",
-   "feedUpdated": "2026-12-16T22:31:45Z",
+   "checked": "2026-12-17T00:13:06Z",
+   "feedUpdated": "2026-12-16T23:31:48Z",
    "found": 7,
-   "lastOk": "2026-12-16T23:39:00Z",
+   "lastOk": "2026-12-17T00:13:06Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-16T23:33:54Z",
+    "checked": "2026-12-17T00:13:06Z",
     "found": 2,
     "leadSec": {
-     "N\u00fcrburgring - Nordschleife - Nordschleife": 255,
-     "RaceRoom Raceway - Bridge": 255
+     "N\u00fcrburgring - Grand Prix - Sprint Fast Chicane": 255,
+     "N\u00fcrburgring - Nordschleife - Nordschleife": 255
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-16T23:39:00Z",
+ "updated": "2026-12-17T00:13:06Z",
  "version": 1
 }
