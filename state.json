@@ -7515,16 +7515,16 @@
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-18T11:50:18Z",
+   "checked": "2026-12-18T12:00:22Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-18T11:50:18Z",
+   "checked": "2026-12-18T12:00:22Z",
    "feedUpdated": "2026-12-18T11:33:25Z",
    "found": 7,
-   "lastOk": "2026-12-18T11:50:18Z",
+   "lastOk": "2026-12-18T12:00:22Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-18T11:34:59Z",
@@ -7538,6 +7538,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-18T11:50:18Z",
+ "updated": "2026-12-18T12:00:22Z",
  "version": 1
 }
