@@ -5955,7 +5955,7 @@
    "game": "acevo",
    "id": "acevo-caterham-academy-laguna-seca-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-18T01:28:28Z",
+   "lastSeen": "2026-12-18T01:43:51Z",
    "starts": [
     "2026-12-16T09:45:00Z",
     "2026-12-16T11:45:00Z",
@@ -6016,7 +6016,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-sebring-international-raceway-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-18T01:28:28Z",
+   "lastSeen": "2026-12-18T01:43:51Z",
    "starts": [
     "2026-12-15T14:30:00Z",
     "2026-12-15T15:00:00Z",
@@ -6120,7 +6120,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-nurburgring-gp-strecke",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-18T01:28:28Z",
+   "lastSeen": "2026-12-18T01:43:51Z",
    "starts": [
     "2026-12-16T11:00:00Z",
     "2026-12-16T14:00:00Z",
@@ -6162,7 +6162,7 @@
    "game": "acevo",
    "id": "acevo-road-car-cup-imola-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-18T01:28:28Z",
+   "lastSeen": "2026-12-18T01:43:51Z",
    "starts": [
     "2026-12-15T09:45:00Z",
     "2026-12-15T11:45:00Z",
@@ -6213,7 +6213,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-road-atlanta-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-18T01:28:28Z",
+   "lastSeen": "2026-12-18T01:43:51Z",
    "starts": [
     "2026-12-15T14:15:00Z",
     "2026-12-15T14:45:00Z",
@@ -6299,7 +6299,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-18T01:28:28Z",
+   "lastSeen": "2026-12-18T01:43:51Z",
    "starts": [
     "2026-12-15T10:30:00Z",
     "2026-12-15T14:30:00Z",
@@ -7440,9 +7440,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-18T01:28:28Z",
+   "checked": "2026-12-18T01:43:51Z",
    "found": 6,
-   "lastOk": "2026-12-18T01:28:28Z",
+   "lastOk": "2026-12-18T01:43:51Z",
    "ok": true
   },
   "ams2": {
@@ -7458,16 +7458,16 @@
    "ok": true
   },
   "lmu": {
-   "checked": "2026-12-18T01:33:48Z",
+   "checked": "2026-12-18T01:48:53Z",
    "error": "no race cards found; the page layout may have changed",
    "lastOk": "2026-12-07T08:10:21Z",
    "ok": false
   },
   "rr": {
-   "checked": "2026-12-18T01:33:48Z",
+   "checked": "2026-12-18T01:48:53Z",
    "feedUpdated": "2026-12-18T00:32:55Z",
    "found": 7,
-   "lastOk": "2026-12-18T01:33:48Z",
+   "lastOk": "2026-12-18T01:48:53Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-18T01:28:28Z",
@@ -7482,6 +7482,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-18T01:33:48Z",
+ "updated": "2026-12-18T01:48:53Z",
  "version": 1
 }
