@@ -1,6 +1,6 @@
 """Dailies Board poller.
 
-Fetches the live LMU and RaceRoom daily-race data, merges what it sees into a
+Fetches the live RaceRoom and AC Evo daily-race data, merges what it sees into a
 running state file, and writes schedule.json for the board page.
 
 RaceRoom comes from the r3e-leaderboards.info ranked-series feed, which lists
@@ -8,12 +8,12 @@ each series' timetable and weekly track rounds. It is fetched at most hourly and
 cached in state.json. The live ranked server list is the fallback: it runs every
 pass when the feed is unusable, and every RR_CHECK_EVERY otherwise as a cross-check.
 
-LMU is fetched every LMU_EVERY (and right after the Tuesday reset).
-AC Evo daily races come from acevo.gg every ACEVO_EVERY, the same way as LMU.
+LMU is not polled: racecontrol.gg became a JavaScript app in Dec 2026, so the board only links to it.
+AC Evo daily races come from acevo.gg every ACEVO_EVERY, and its starts accumulate in state.json.
 League events (config.json "leagues") come from the JustRace API every JR_EVERY
 and are cached in state.json as jrFeed. LFM official series (AMS2, RaceRoom, AC Evo,
 Assetto Corsa) come from the public LFM API every LFM_EVERY, cached as lfmFeed.
-LMU and the RaceRoom fallback only show races that are about to start or are
+AC Evo and the RaceRoom fallback only show races that are about to start or are
 running, so each run adds the starts it sees and the page projects the rest
 from the interval between them.
 
@@ -33,7 +33,6 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 
 UA = "Mozilla/5.0 (compatible; dailies-board-poller/1.0)"
-LMU_URL = "https://racecontrol.gg/"
 RR_SERVERS_URL = "https://game.raceroom.com/multiplayer-rating/servers/"
 RR_DATA_URL = "https://raw.githubusercontent.com/sector3studios/r3e-spectator-overlay/master/r3e-data.json"
 RR_FEED_URL = "https://r3e-leaderboards.info/cache/ranked_series.json.gz"
@@ -44,7 +43,6 @@ LFM_API = "https://api3.lowfuelmotorsport.com/api"
 LFM_SIMS = {4: "ams2", 6: "rr", 8: "acevo", 3: "ac"}  # LFM sim id -> board game (ACC is 1, not shown)
 LFM_DLC = {4, 3}                        # sims whose races get an access check (AMS2, AC)
 
-LMU_EVERY = timedelta(minutes=15)       # racecontrol.gg lists ~6 h of starts, so this misses none
 RR_FEED_EVERY = timedelta(minutes=60)   # refetch the feed this often (it changes about daily)
 RR_CHECK_EVERY = timedelta(minutes=30)  # server-list cross-check while the feed works
 ACEVO_EVERY = timedelta(minutes=15)     # acevo.gg shows the next two starts per series
@@ -55,7 +53,7 @@ PAST = timedelta(hours=2)               # feed rows: starts from this long befor
 AHEAD = timedelta(hours=24)             # ...to this long after the next one (the page shows 24 h)
 
 KEEP_STARTS = timedelta(days=3)      # how far back observed starts are kept
-ACTIVE = {"lmu": timedelta(hours=6), "rr": timedelta(hours=8), "acevo": timedelta(hours=6)}  # unseen this long = out of rotation
+ACTIVE = {"rr": timedelta(hours=8), "acevo": timedelta(hours=6)}  # unseen this long = out of rotation
 DROP_AFTER = timedelta(days=8)       # forget a series entirely after this
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -89,73 +87,10 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
-# ---------- LMU (racecontrol.gg homepage) ----------
-
-MONTHS = {m: i for i, m in enumerate(
-    ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
-
+# ---------- HTML helper ----------
 
 def text(s):
     return html.unescape(re.sub(r"<[^>]+>", " ", s)).strip()
-
-
-def lmu_time(label, ref):
-    """'16 Nov at 10:45pm' (UTC) -> datetime. Picks the year nearest to ref."""
-    m = re.match(r"(\d{1,2})\s+([A-Za-z]{3})\w*\s+at\s+(\d{1,2}):(\d{2})\s*([ap]m)", label.strip(), re.I)
-    if not m:
-        return None
-    day, mon, hh, mm, ap = int(m[1]), MONTHS.get(m[2].lower()), int(m[3]), int(m[4]), m[5].lower()
-    if not mon:
-        return None
-    hh = hh % 12 + (12 if ap == "pm" else 0)
-    best = None
-    for y in (ref.year - 1, ref.year, ref.year + 1):
-        try:
-            dt = datetime(y, mon, day, hh, mm, tzinfo=timezone.utc)
-        except ValueError:
-            continue
-        if best is None or abs(dt - ref) < abs(best - ref):
-            best = dt
-    return best
-
-
-def lmu_duration(s):
-    s = s.lower()
-    h = re.search(r"(\d+)\s*h", s)
-    m = re.search(r"(\d+)\s*min", s)
-    total = (int(h[1]) * 60 if h else 0) + (int(m[1]) if m else 0)
-    return total or None
-
-
-def poll_lmu(ref):
-    page = fetch(LMU_URL)
-    cards = page.split('class="scheduled-race-card')[1:]
-    out = []
-    for c in cards:
-        c = c.split("</li>")[0]
-        tier = re.search(r'tier-badge">\s*<i[^>]*></i>\s*([^<]+)<', c)
-        title = re.search(r"<h4[^>]*>(.*?)</h4>", c, re.S)
-        fields = {}
-        for label, value in re.findall(r"</i>\s*(Duration|Track)\s*</span>\s*<hr[^>]*>\s*<span[^>]*>(.*?)</span>", c, re.S | re.I):
-            fields[label.lower()] = text(value)
-        times = [lmu_time(text(t), ref) for t in re.findall(r'text-yellow[^"]*">([^<]+)<', c)]
-        times = [t for t in times if t]
-        if not (tier and title and fields.get("track") and times):
-            continue
-        t = text(tier[1]).title()
-        name = text(title[1])
-        out.append({
-            "game": "lmu",
-            "id": "lmu-" + slug(t + "-" + name + "-" + fields["track"]),
-            "tier": t,
-            "title": name,
-            "track": fields["track"].title() if fields["track"].isupper() else fields["track"],
-            "durationMin": lmu_duration(fields.get("duration", "")),
-            "starts": [iso(x) for x in times],
-        })
-    if not out:
-        raise RuntimeError("no race cards found; the page layout may have changed")
-    return out
 
 
 # ---------- RaceRoom (ranked server list) ----------
@@ -864,7 +799,6 @@ def load_series_names():
 # ---------- content catalogs (packs, tracks, cars) ----------
 
 DATA_DIR = os.path.join(HERE, "..", "data")
-RANKS = {"beginner": "Bronze", "intermediate": "Silver", "advanced": "Gold"}
 
 
 def norm(s):
@@ -911,56 +845,6 @@ def track_out(name, t, cat):
     if free:
         packs = []
     return {"name": t["name"], "free": free, "packs": packs}, bool(t.get("check")) or packs_unsure(cat, packs)
-
-
-def lmu_find_track(cat, name):
-    n = norm(name)
-    if not n:
-        return None
-    best, rank = None, None
-    for t in cat.get("tracks", []):
-        for key in [norm(k) for k in t.get("aliases", [])] + [norm(t.get("name", ""))]:
-            if not key:
-                continue
-            if key == n:
-                r = (2, len(key))
-            elif key in n or n in key:
-                r = (1, len(key))
-            else:
-                continue
-            if rank is None or r > rank:
-                best, rank = t, r
-    return best
-
-
-def lmu_access(s, cat):
-    """Returns (classes, access) for an LMU series."""
-    title = s.get("title", "").lower()
-    entry = next((e for e in cat.get("series", []) if e.get("match", "").lower() in title), None)
-    classes = list(entry.get("classes", [])) if entry else []
-    acc = {}
-    rank = RANKS.get(str(s.get("tier", "")).lower())
-    if rank:
-        acc["rank"] = rank
-    track, unsure = track_out(s.get("track", ""), lmu_find_track(cat, s.get("track", "")), cat)
-    acc["track"] = track
-    unsure = unsure or bool(entry and entry.get("check"))
-    cars = []
-    if entry:
-        wanted = {norm(c) for c in entry.get("cars", [])}
-        for c in cat.get("classes", []):
-            if c.get("name") in classes:
-                cars += [x for x in c.get("cars", []) if not wanted or norm(x.get("name", "")) in wanted]
-    if cars:
-        packs = sorted({p for c in cars for p in c.get("packs", [])})
-        free = any(not c.get("packs") for c in cars)
-        acc["cars"] = {"free": free, "packs": [] if free else packs, "classes": classes}
-        unsure = unsure or any(c.get("check") for c in cars) or packs_unsure(cat, packs)
-    else:
-        acc["cars"] = {"free": False, "packs": [], "classes": [], "unknown": True}
-    if unsure:
-        acc["unsure"] = True
-    return classes, acc
 
 
 def rr_find_track(cat, s):
@@ -1037,7 +921,7 @@ def build_schedule(state, when, sources, rr_rows, league_rows=()):
     (a few known starts each, no interval)."""
     free = load_free()
     names = load_series_names()
-    cats = {g: load_catalog(g) for g in ("lmu", "rr", "ams2", "ac")}
+    cats = {g: load_catalog(g) for g in ("rr", "ams2", "ac")}
     extra = {g: {} for g in cats}
     out = []
     for row in rr_rows:
@@ -1049,18 +933,15 @@ def build_schedule(state, when, sources, rr_rows, league_rows=()):
             row.pop(k, None)
         out.append(row)
     for s in state.get("series", {}).values():
+        if s["game"] not in ACTIVE:  # LMU rows left over in state.json from before it became links-only
+            continue
         if parse_iso(s["lastSeen"]) < when - ACTIVE[s["game"]]:
             continue
         if s["game"] == "rr" and rr_rows:
             continue
         row = {k: s[k] for k in ("game", "id", "title", "track", "durationMin", "practiceMin") if k in s and s[k] is not None}
         cat = cats.get(s["game"])
-        if s["game"] == "lmu":
-            row["tier"] = s.get("tier")
-            row["classes"] = []
-            if cat:
-                row["classes"], row["access"] = lmu_access(s, cat)
-        elif s["game"] == "acevo":
+        if s["game"] == "acevo":
             row.update({k: s[k] for k in ("classes", "kind", "free", "format", "url") if k in s})
         else:
             row["classes"] = s.get("classes", [])
@@ -1087,32 +968,6 @@ def build_schedule(state, when, sources, rr_rows, league_rows=()):
     return {"version": 2, "updated": iso(when), "sources": sources, "packs": packs, "series": out}
 
 
-def last_lmu_reset(when):
-    """Most recent Tuesday 10:00 UTC, when LMU swaps its rotation."""
-    d = datetime(when.year, when.month, when.day, 10, tzinfo=timezone.utc)
-    d -= timedelta(days=(d.weekday() - 1) % 7)
-    return d if d <= when else d - timedelta(days=7)
-
-
-def lmu_due(prev, when):
-    """Poll LMU every LMU_EVERY, every pass after a failure, and on the first pass after the weekly reset."""
-    if not prev.get("ok") or not prev.get("checked"):
-        return True
-    last = parse_iso(prev["checked"])
-    return when - last >= LMU_EVERY - timedelta(minutes=2) or last < last_lmu_reset(when)
-
-
-def run_lmu(state, sources, prev, when):
-    try:
-        seen = poll_lmu(when)
-        merge(state, seen, "lmu", when)
-        sources["lmu"] = {"ok": True, "checked": iso(when), "lastOk": iso(when), "found": len(seen)}
-        print(f"lmu: {len(seen)} series")
-    except Exception as e:  # keep RaceRoom and the old data
-        sources["lmu"] = {"ok": False, "checked": iso(when), "lastOk": prev.get("lastOk"), "error": str(e)[:200]}
-        print(f"lmu: FAILED {e}", file=sys.stderr)
-
-
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", required=True, help="site folder holding state.json and schedule.json")
@@ -1129,11 +984,10 @@ def main():
     when = now_utc()
     sources = state.get("sources", {})
 
-    prev = sources.get("lmu", {})
-    if lmu_due(prev, when):
-        run_lmu(state, sources, prev, when)
-    else:
-        print("lmu: skipped, checked " + prev["checked"])
+    # LMU is links-only on the board (racecontrol.gg is a JS app now). Drop what older runs left behind.
+    sources.pop("lmu", None)
+    for k in [k for k, v in state.get("series", {}).items() if v.get("game") == "lmu"]:
+        del state["series"][k]
 
     # RaceRoom: feed first. The server list runs every pass without it, every RR_CHECK_EVERY with it.
     cache = rr_feed_refresh(state, when)

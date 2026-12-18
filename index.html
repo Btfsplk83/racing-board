@@ -273,6 +273,12 @@ h2.seclbl::before{height:22px}
 .row.compact.locked::before{width:22px;height:22px}
 .row.compact .reason{font-size:var(--t-sm);padding:4px var(--s4) 4px var(--s5)}
 .empty{padding:18px;border:1px dashed var(--line);color:var(--muted);text-align:center}
+.lmubox{border-left:6px solid var(--lmu);background:linear-gradient(var(--ang),var(--lmu-wash) 0,var(--surface) 55%);padding:var(--s3) 14px;margin-bottom:var(--s3)}
+.lmuhead{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s3);align-items:baseline}
+.lmuhead span,.lmunote{font-size:var(--t-sm);color:var(--muted);margin:0}
+.lmulinks{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4);font-size:var(--t-sm);margin-top:var(--s2)}
+.lmulinks a{display:inline-flex;align-items:center;min-height:44px}
+.lmunote{margin-top:var(--s1)}
 .links{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4);font-size:var(--t-sm)}
 a{color:var(--fg)}
 @media (min-width:520px){.tgrid{grid-template-columns:repeat(6,1fr)}}
@@ -407,17 +413,12 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
       <div class="fgroup">
         <span class="flbl">Games</span>
         <div class="frow" role="group" aria-label="Games">
-          <button class="chip lmu" id="gLmu" type="button">LMU</button>
           <button class="chip rr" id="gRr" type="button">RaceRoom</button>
           <button class="chip evo" id="gEvo" type="button">AC Evo</button>
           <button class="chip ams" id="gAms" type="button" aria-label="Automobilista 2 (LFM and Chill Apex)">AMS2</button>
           <button class="chip ac" id="gAc" type="button" aria-label="Assetto Corsa">AC</button>
           <button class="chip cls" id="lfmBtn" type="button" aria-label="Show LFM races">LFM</button>
         </div>
-      </div>
-      <div class="fgroup">
-        <span class="flbl">LMU tier</span>
-        <span id="tierChips" class="frow" role="group" aria-label="LMU tier"></span>
       </div>
       <div class="fgroup">
         <span class="flbl">Show</span>
@@ -430,12 +431,20 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
   </section>
 
   <h2 class="seclbl" id="viewHead">Next up</h2>
+  <aside class="lmubox" id="lmuBox" aria-label="Le Mans Ultimate">
+    <div class="lmuhead"><b>Le Mans Ultimate</b><span>No live times here. Check the schedule at:</span></div>
+    <div class="lmulinks">
+      <a href="https://discord.com/channels/1197577617482727514/1201913778665705472" target="_blank" rel="noopener">LMU Discord schedule</a>
+      <a href="https://racecontrol.gg/" target="_blank" rel="noopener">RaceControl</a>
+      <a href="https://lmuportal.com/" target="_blank" rel="noopener">LMU Portal</a>
+    </div>
+    <p class="lmunote">Discord needs the LMU server. RaceControl is official and shows the next race per tier. LMU Portal is unofficial, shows the full week and uses your time zone.</p>
+  </aside>
   <section id="viewPanel" role="tabpanel" aria-labelledby="tab-next">
     <ul class="list" id="list"></ul>
   </section>
 
   <div class="links">
-    <a href="https://racecontrol.gg/" target="_blank" rel="noopener">LMU on RaceControl</a>
     <a href="https://game.raceroom.com/multiplayer-rating/" target="_blank" rel="noopener">RaceRoom ranked</a>
     <a href="https://acevo.gg/daily-races" target="_blank" rel="noopener">AC Evo daily races</a>
     <a href="https://lowfuelmotorsport.com/racing/official" target="_blank" rel="noopener">LFM official races</a>
@@ -443,7 +452,7 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
   </div>
   <h2 class="seclbl">Sources</h2>
   <ul class="srclist">
-    <li><b>LMU:</b> racecontrol.gg, checked every 15 min and right after the Tuesday reset.</li>
+    <li><b>LMU:</b> links only. RaceControl now loads its schedule with scripts the board can't read.</li>
     <li><b>RaceRoom:</b> ranked timetable on r3e-leaderboards.info, checked hourly. Live ranked servers are checked every 30 min, and every 5 min if the timetable is down. Times shown are when joining closes, 5 min before the race slot.</li>
     <li><b>AC Evo:</b> acevo.gg daily races, checked every 15 min.</li>
     <li><b>LFM:</b> official AMS2, RaceRoom, AC Evo and Assetto Corsa series on lowfuelmotorsport.com, checked every 30 min. LFM lists the next few races of each series for this week's track. The LFM chip hides or shows them all. AMS2 and AC races lock by the DLC LFM lists for the track and cars. Free AC mods don't lock a race.</li>
@@ -466,7 +475,7 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
   /* Steam app ids, for "Launch in Steam" links (checked 2026-11-28) */
   var STEAM={lmu:2399420,rr:211500,acevo:3058630,ams2:1066890,ac:244210};
   /* Games with a content catalog: packs to tick in My content, and races that lock without them. */
-  var PACKGAMES=["lmu","rr","ams2","ac"];
+  var PACKGAMES=["rr","ams2","ac"];
   var PKEY="dailiesBoard.prefs.v3", OLDKEY="dailiesBoard.prefs.v2";
   var src=new URLSearchParams(location.search).get("src")||"schedule.json";
   var data=null, rows=[];
@@ -552,13 +561,6 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
     return out;
   }
 
-  /* LMU rotations change at the Tuesday 10:00 UTC reset, so projections stop there. */
-  function nextLmuReset(now){
-    var d=new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate(),10,0));
-    d=new Date(d.getTime()+((2-d.getUTCDay()+7)%7)*864e5);
-    if(d<=now)d=new Date(d.getTime()+7*864e5);
-    return d;
-  }
   /* RaceRoom ranked servers open about 4 min before the slot whatever the practice length (seen 236-256 s with 5, 10
      and 15 min practice), already split into grids, so joining closes before they appear. Seen 2026-12-02: the
      21:30 UTC servers spawned at 21:25:44 with 0 players, and the game already showed joining closed by about 21:27.
@@ -573,7 +575,7 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
   /* Starts: observed ones first, then projected from the interval, up to 24 h ahead.
      past holds starts from the last 2 h (observed, plus projected between observed ones), oldest first. */
   function upcoming(s,now){
-    var nowT=now.getTime(),horizon=nowT+(s.event?EVENT_DAYS:1)*864e5,limit=s.game==="lmu"?Math.min(horizon,nextLmuReset(now).getTime()):horizon;
+    var nowT=now.getTime(),horizon=nowT+(s.event?EVENT_DAYS:1)*864e5,limit=horizon;
     var until=Date.parse(s.until);if(!isNaN(until))limit=Math.min(limit,until);
     var lead=joinLead(s);
     var seen=(s.starts||[]).map(function(x){return Date.parse(x)-lead}).filter(function(t){return !isNaN(t)}).sort(function(a,b){return a-b});
@@ -662,7 +664,6 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
   function visible(s){
     if(s.source==="lfm"&&!p.lfm)return false;
     if(s.game==="ac")return p.ac;
-    if(s.game==="lmu")return p.lmu&&p.tiers.indexOf(s.tier)>-1;
     if(s.game==="rr")return p.rr;
     if(s.game==="acevo")return p.acevo;
     if(s.game==="ams2")return p.ams2;
@@ -726,7 +727,7 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
     }
     txt.textContent="Updated "+ago(data.updated);
     var bad=[],msgs=[];
-    [["lmu","LMU"],["rr","RaceRoom"],["acevo","AC Evo"],["lfm","LFM"],["ams2","Chill Apex"]].forEach(function(g){
+    [["rr","RaceRoom"],["acevo","AC Evo"],["lfm","LFM"],["ams2","Chill Apex"]].forEach(function(g){
       var s=(data.sources||{})[g[0]];if(!s)return;
       if(s.ok)det.appendChild(el("span","",g[1]+" checked "+ago(s.checked||s.lastOk||data.updated)));
       else{
@@ -745,11 +746,10 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
     btn.setAttribute("aria-expanded",det.hidden?"false":"true");
   }
   /* Collapsed Filters button: what is active, like "LMU, RR · Beginner". */
-  var GSHORT=[["lmu","LMU"],["rr","RR"],["acevo","EVO"],["ams2","AMS2"],["ac","AC"]];
+  var GSHORT=[["rr","RR"],["acevo","EVO"],["ams2","AMS2"],["ac","AC"]];
   function filterSummary(){
     var on=GSHORT.filter(function(g){return p[g[0]]}),out=[];
     out.push(on.length===GSHORT.length?"All games":on.length?on.map(function(g){return g[1]}).join(", "):"No games");
-    if(p.lmu)out.push(p.tiers.length===TIERS.length?"All tiers":p.tiers.length?TIERS.filter(function(t){return p.tiers.indexOf(t)>-1}).join(", "):"No tiers");
     if(!p.lfm)out.push("No LFM");
     if(p.favOnly)out.push("Favorites only");
     if(p.hideLocked&&hasPacks())out.push("Locked hidden");
@@ -762,16 +762,7 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
     $("filtBtn").setAttribute("aria-expanded",open?"true":"false");
   }
   function renderFilters(){
-    var box=$("tierChips");box.textContent="";
     $("filtSum").textContent=filterSummary();
-    TIERS.forEach(function(t){
-      var b=el("button","chip lmu tier",t);b.type="button";
-      b.setAttribute("aria-pressed",p.tiers.indexOf(t)>-1);
-      fid(b,"tier:"+t);
-      b.onclick=function(){var i=p.tiers.indexOf(t);if(i>-1)p.tiers.splice(i,1);else p.tiers.push(t);p.tiersManual=true;savePrefs();renderAll()};
-      box.appendChild(b);
-    });
-    $("gLmu").setAttribute("aria-pressed",p.lmu);
     $("gRr").setAttribute("aria-pressed",p.rr);
     $("gEvo").setAttribute("aria-pressed",p.acevo);
     $("gAms").setAttribute("aria-pressed",p.ams2);
@@ -788,6 +779,7 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
       b.tabIndex=on?0:-1;
     });
     $("viewHead").textContent=VIEWNAME[p.view];
+    $("lmuBox").hidden=p.view==="events";
     $("viewPanel").setAttribute("aria-labelledby","tab-"+p.view);
     $("tabs").setAttribute("data-v",p.view);
   }
@@ -844,14 +836,6 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
     var box=$("ownBody");box.textContent="";
     renderFavSection(box);
     if(!hasPacks())return;
-    var g=section(box,"LMU safety rank");
-    RANKS.forEach(function(r){
-      var b=el("button","chip lmu",r);b.type="button";b.setAttribute("aria-pressed",p.rank===r?"true":"false");
-      fid(b,"rank:"+r);
-      b.onclick=function(){p.rank=r;p.tiers=rankTiers(r);p.tiersManual=false;savePrefs();renderAll()};
-      g.appendChild(b);
-    });
-    g.parentNode.appendChild(el("p","note","Tier filters follow your rank. Tap a tier to override."));
     function packChips(game,title){
       var list=sortedPacks(game);
       if(!list.length)return;
@@ -864,7 +848,6 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
         },"pk:"+game+":"+pk.id));
       });
     }
-    packChips("lmu","LMU packs");
     packChips("rr","RaceRoom packs");
     packChips("ams2","AMS2 DLC");
     packChips("ac","Assetto Corsa DLC");
@@ -888,7 +871,7 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
     }
     var line=el("div","sumline");
     var items=countTrue(p.rrTracks)+countTrue(p.rrClasses);
-    line.appendChild(el("span","note","LMU: "+plural(countTrue(p.packs.lmu),"pack")+" · RaceRoom: "+plural(countTrue(p.packs.rr),"pack")+", "+plural(items,"item")+
+    line.appendChild(el("span","note","RaceRoom: "+plural(countTrue(p.packs.rr),"pack")+", "+plural(items,"item")+
       " · AMS2: "+countTrue(p.packs.ams2)+" · AC: "+countTrue(p.packs.ac)));
     var clr=el("button","linkbtn","Clear all");clr.type="button";
     /* Clears packs, tracks and classes only. Favorites are kept. */
@@ -1054,7 +1037,7 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
     return out.slice(0,4);
   }
   /* Where to go for this race: its page on the source site, then Steam (desktop only). */
-  var SRCLINK={lmu:["Open RaceControl","https://racecontrol.gg/"],rr:["RaceRoom ranked","https://game.raceroom.com/multiplayer-rating/"]};
+  var SRCLINK={rr:["RaceRoom ranked","https://game.raceroom.com/multiplayer-rating/"]};
   function links(s){
     var box=el("div","dlinks");
     var url=String(s.url||"");
@@ -1383,7 +1366,6 @@ header::after{z-index:1;--fx:60px;--fy:0;animation:hpIn var(--d-hdr) var(--ease)
     restoreFocus(f);wipeChip();
   }
 
-  $("gLmu").onclick=function(){p.lmu=!p.lmu;savePrefs();renderAll()};
   $("gRr").onclick=function(){p.rr=!p.rr;savePrefs();renderAll()};
   $("gEvo").onclick=function(){p.acevo=!p.acevo;savePrefs();renderAll()};
   $("gAms").onclick=function(){p.ams2=!p.ams2;savePrefs();renderAll()};
