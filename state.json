@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-12-19T06:46:39Z",
-  "lastOk": "2026-12-19T06:46:39Z",
+  "fetched": "2026-12-19T07:47:11Z",
+  "lastOk": "2026-12-19T07:47:11Z",
   "rows": [
    {
     "classes": [
@@ -258,8 +258,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-19T07:17:00Z",
-  "lastOk": "2026-12-19T07:17:00Z",
+  "fetched": "2026-12-19T07:47:11Z",
+  "lastOk": "2026-12-19T07:47:11Z",
   "rows": [
    {
     "cars": [
@@ -2035,10 +2035,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-19T07:40:00Z",
      "2026-12-19T09:40:00Z",
      "2026-12-19T11:40:00Z",
-     "2026-12-19T13:40:00Z"
+     "2026-12-19T13:40:00Z",
+     "2026-12-19T15:40:00Z"
     ],
     "title": "TCR Cup",
     "track": "Zandvoort LFM",
@@ -2096,10 +2096,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-19T07:40:00Z",
      "2026-12-19T09:40:00Z",
      "2026-12-19T11:40:00Z",
-     "2026-12-19T13:40:00Z"
+     "2026-12-19T13:40:00Z",
+     "2026-12-19T15:40:00Z"
     ],
     "title": "Daytona Prototypes",
     "track": "Circuit of the America LFM Rolling Start",
@@ -2263,8 +2263,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-12-19T06:34:18Z",
-  "fetched": "2026-12-19T06:46:39Z",
+  "feedUpdated": "2026-12-19T07:34:21Z",
+  "fetched": "2026-12-19T07:47:11Z",
   "series": [
    {
     "anchors": [
@@ -5854,12 +5854,12 @@
   "RaceRoom Raceway - Bridge": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2026-12-19T05:46:07Z"
+   "seen": "2026-12-19T07:47:11Z"
   },
   "Red Bull Ring Spielberg - Grand Prix Circuit": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2026-12-19T06:46:39Z"
+   "seen": "2026-12-19T07:47:11Z"
   },
   "Road America - Grand Prix": {
    "practiceMin": 5,
@@ -5919,7 +5919,7 @@
    "game": "acevo",
    "id": "acevo-caterham-academy-laguna-seca-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-19T07:32:08Z",
+   "lastSeen": "2026-12-19T07:47:11Z",
    "starts": [
     "2026-12-16T09:45:00Z",
     "2026-12-16T11:45:00Z",
@@ -5988,7 +5988,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-sebring-international-raceway-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-19T07:32:08Z",
+   "lastSeen": "2026-12-19T07:47:11Z",
    "starts": [
     "2026-12-16T09:00:00Z",
     "2026-12-16T09:30:00Z",
@@ -6111,7 +6111,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-nurburgring-gp-strecke",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-19T07:32:08Z",
+   "lastSeen": "2026-12-19T07:47:11Z",
    "starts": [
     "2026-12-16T11:00:00Z",
     "2026-12-16T14:00:00Z",
@@ -6158,7 +6158,7 @@
    "game": "acevo",
    "id": "acevo-road-car-cup-imola-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-19T07:32:08Z",
+   "lastSeen": "2026-12-19T07:47:11Z",
    "starts": [
     "2026-12-17T09:45:00Z",
     "2026-12-17T11:45:00Z",
@@ -6203,7 +6203,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-road-atlanta-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-19T07:32:08Z",
+   "lastSeen": "2026-12-19T07:47:11Z",
    "starts": [
     "2026-12-16T09:15:00Z",
     "2026-12-16T09:45:00Z",
@@ -6308,7 +6308,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-19T07:32:08Z",
+   "lastSeen": "2026-12-19T07:47:11Z",
    "starts": [
     "2026-12-16T10:30:00Z",
     "2026-12-16T12:30:00Z",
@@ -7258,21 +7258,21 @@
    "firstSeen": "2026-12-14T07:31:13Z",
    "game": "rr",
    "id": "rr-raceroom-raceway-bridge",
-   "lastSeen": "2026-12-19T05:46:07Z",
+   "lastSeen": "2026-12-19T07:47:11Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
-     "13394": "2026-12-19T05:46:07Z"
+     "13394": "2026-12-19T07:47:11Z"
     },
     "cars": {
-     "Alpine A110 Cup": "2026-12-19T05:46:07Z"
+     "Alpine A110 Cup": "2026-12-19T07:47:11Z"
     },
     "classes": {
-     "Alpine A110 Cup": "2026-12-19T05:46:07Z"
+     "Alpine A110 Cup": "2026-12-19T07:47:11Z"
     }
    },
    "practiceMin": 5,
-   "servers": 2,
+   "servers": 3,
    "starts": [
     "2026-12-16T09:30:00Z",
     "2026-12-16T11:30:00Z",
@@ -7300,7 +7300,8 @@
     "2026-12-18T23:30:00Z",
     "2026-12-19T01:30:00Z",
     "2026-12-19T03:30:00Z",
-    "2026-12-19T05:30:00Z"
+    "2026-12-19T05:30:00Z",
+    "2026-12-19T07:30:00Z"
    ],
    "title": "Alpine A110 Cup",
    "track": "RaceRoom Raceway - Bridge",
@@ -7322,25 +7323,24 @@
    "firstSeen": "2026-12-07T14:40:24Z",
    "game": "rr",
    "id": "rr-red-bull-ring-spielberg-grand-prix-circuit",
-   "lastSeen": "2026-12-19T06:46:39Z",
+   "lastSeen": "2026-12-19T07:47:11Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
-     "9206": "2026-12-19T06:46:39Z",
-     "9220": "2026-12-19T05:46:07Z"
+     "9206": "2026-12-19T07:47:11Z",
+     "9220": "2026-12-19T07:47:11Z"
     },
     "cars": {
-     "Audi RS 5 DTM 2020": "2026-12-19T06:46:39Z",
-     "BMW M4 DTM 2020": "2026-12-19T05:46:07Z"
+     "Audi RS 5 DTM 2020": "2026-12-19T07:47:11Z",
+     "BMW M4 DTM 2020": "2026-12-19T07:47:11Z"
     },
     "classes": {
-     "DTM 2020": "2026-12-19T06:46:39Z"
+     "DTM 2020": "2026-12-19T07:47:11Z"
     }
    },
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-16T07:45:00Z",
     "2026-12-16T08:45:00Z",
     "2026-12-16T09:45:00Z",
     "2026-12-16T10:45:00Z",
@@ -7387,7 +7387,8 @@
     "2026-12-19T03:45:00Z",
     "2026-12-19T04:45:00Z",
     "2026-12-19T05:45:00Z",
-    "2026-12-19T06:45:00Z"
+    "2026-12-19T06:45:00Z",
+    "2026-12-19T07:45:00Z"
    ],
    "title": "DTM 2020",
    "track": "Red Bull Ring Spielberg - Grand Prix Circuit",
@@ -7665,41 +7666,41 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-19T07:32:08Z",
+   "checked": "2026-12-19T07:47:11Z",
    "found": 6,
-   "lastOk": "2026-12-19T07:32:08Z",
+   "lastOk": "2026-12-19T07:47:11Z",
    "ok": true
   },
   "ams2": {
-   "checked": "2026-12-19T06:46:39Z",
+   "checked": "2026-12-19T07:47:11Z",
    "found": 7,
-   "lastOk": "2026-12-19T06:46:39Z",
+   "lastOk": "2026-12-19T07:47:11Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-19T07:17:00Z",
+   "checked": "2026-12-19T07:47:11Z",
    "found": 38,
-   "lastOk": "2026-12-19T07:17:00Z",
+   "lastOk": "2026-12-19T07:47:11Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-19T07:32:08Z",
-   "feedUpdated": "2026-12-19T06:34:18Z",
+   "checked": "2026-12-19T07:47:11Z",
+   "feedUpdated": "2026-12-19T07:34:21Z",
    "found": 7,
-   "lastOk": "2026-12-19T07:32:08Z",
+   "lastOk": "2026-12-19T07:47:11Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-19T07:17:00Z",
+    "checked": "2026-12-19T07:47:11Z",
     "found": 2,
     "leadSec": {
-     "N\u00fcrburgring - Grand Prix - Sprint Fast Chicane": 254,
-     "N\u00fcrburgring - Nordschleife - Nordschleife": 254
+     "RaceRoom Raceway - Bridge": 254,
+     "Red Bull Ring Spielberg - Grand Prix Circuit": 254
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-19T07:32:08Z",
+ "updated": "2026-12-19T07:47:11Z",
  "version": 1
 }
