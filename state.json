@@ -7592,10 +7592,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-19T12:35:00Z",
+   "checked": "2026-12-19T12:45:03Z",
    "feedUpdated": "2026-12-19T11:34:32Z",
    "found": 7,
-   "lastOk": "2026-12-19T12:35:00Z",
+   "lastOk": "2026-12-19T12:45:03Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-19T12:19:53Z",
@@ -7609,6 +7609,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-19T12:35:00Z",
+ "updated": "2026-12-19T12:45:03Z",
  "version": 1
 }
