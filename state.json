@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-12-19T22:55:21Z",
-  "lastOk": "2026-12-19T22:55:21Z",
+  "fetched": "2026-12-19T23:55:47Z",
+  "lastOk": "2026-12-19T23:55:47Z",
   "rows": [
    {
     "classes": [
@@ -266,8 +266,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-19T23:25:37Z",
-  "lastOk": "2026-12-19T23:25:37Z",
+  "fetched": "2026-12-19T23:55:47Z",
+  "lastOk": "2026-12-19T23:55:47Z",
   "rows": [
    {
     "cars": [
@@ -300,10 +300,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-19T23:45:00Z",
      "2026-12-20T11:00:00Z",
      "2026-12-20T11:45:00Z",
-     "2026-12-20T17:00:00Z"
+     "2026-12-20T17:00:00Z",
+     "2026-12-20T17:45:00Z"
     ],
     "title": "Daily Tin Top",
     "track": "Termas de R\u00edo Hondo",
@@ -2005,10 +2005,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-19T23:40:00Z",
      "2026-12-20T01:40:00Z",
      "2026-12-20T03:40:00Z",
-     "2026-12-20T05:40:00Z"
+     "2026-12-20T05:40:00Z",
+     "2026-12-20T07:40:00Z"
     ],
     "title": "TCR Cup",
     "track": "Zandvoort LFM",
@@ -2066,10 +2066,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-19T23:40:00Z",
      "2026-12-20T01:40:00Z",
      "2026-12-20T03:40:00Z",
-     "2026-12-20T05:40:00Z"
+     "2026-12-20T05:40:00Z",
+     "2026-12-20T07:40:00Z"
     ],
     "title": "Daytona Prototypes",
     "track": "Circuit of the America LFM Rolling Start",
@@ -2233,8 +2233,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-12-19T22:35:01Z",
-  "fetched": "2026-12-19T22:55:21Z",
+  "feedUpdated": "2026-12-19T23:35:04Z",
+  "fetched": "2026-12-19T23:55:47Z",
   "series": [
    {
     "anchors": [
@@ -5829,7 +5829,7 @@
   "Red Bull Ring Spielberg - Grand Prix Circuit": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2026-12-19T22:55:21Z"
+   "seen": "2026-12-19T23:55:47Z"
   },
   "Road America - Grand Prix": {
    "practiceMin": 5,
@@ -5889,9 +5889,8 @@
    "game": "acevo",
    "id": "acevo-caterham-academy-laguna-seca-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-19T23:40:43Z",
+   "lastSeen": "2026-12-19T23:55:47Z",
    "starts": [
-    "2026-12-16T23:45:00Z",
     "2026-12-18T09:45:00Z",
     "2026-12-18T11:45:00Z",
     "2026-12-18T13:45:00Z",
@@ -5952,7 +5951,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-sebring-international-raceway-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-19T23:40:43Z",
+   "lastSeen": "2026-12-19T23:55:47Z",
    "starts": [
     "2026-12-17T00:00:00Z",
     "2026-12-17T00:30:00Z",
@@ -6084,7 +6083,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-nurburgring-gp-strecke",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-19T23:40:43Z",
+   "lastSeen": "2026-12-19T23:55:47Z",
    "starts": [
     "2026-12-18T11:00:00Z",
     "2026-12-18T14:00:00Z",
@@ -6182,9 +6181,8 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-road-atlanta-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-19T23:40:43Z",
+   "lastSeen": "2026-12-19T23:55:47Z",
    "starts": [
-    "2026-12-16T23:45:00Z",
     "2026-12-17T00:15:00Z",
     "2026-12-17T00:45:00Z",
     "2026-12-17T09:15:00Z",
@@ -6279,7 +6277,8 @@
     "2026-12-19T22:45:00Z",
     "2026-12-19T23:15:00Z",
     "2026-12-19T23:45:00Z",
-    "2026-12-20T00:15:00Z"
+    "2026-12-20T00:15:00Z",
+    "2026-12-20T00:45:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Road Atlanta - GP",
@@ -6296,7 +6295,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-19T23:40:43Z",
+   "lastSeen": "2026-12-19T23:55:47Z",
    "starts": [
     "2026-12-17T00:30:00Z",
     "2026-12-17T10:30:00Z",
@@ -7326,19 +7325,19 @@
    "firstSeen": "2026-12-07T14:40:24Z",
    "game": "rr",
    "id": "rr-red-bull-ring-spielberg-grand-prix-circuit",
-   "lastSeen": "2026-12-19T22:55:21Z",
+   "lastSeen": "2026-12-19T23:55:47Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
-     "9206": "2026-12-19T22:55:21Z",
-     "9220": "2026-12-19T22:55:21Z"
+     "9206": "2026-12-19T23:55:47Z",
+     "9220": "2026-12-19T23:55:47Z"
     },
     "cars": {
-     "Audi RS 5 DTM 2020": "2026-12-19T22:55:21Z",
-     "BMW M4 DTM 2020": "2026-12-19T22:55:21Z"
+     "Audi RS 5 DTM 2020": "2026-12-19T23:55:47Z",
+     "BMW M4 DTM 2020": "2026-12-19T23:55:47Z"
     },
     "classes": {
-     "DTM 2020": "2026-12-19T22:55:21Z"
+     "DTM 2020": "2026-12-19T23:55:47Z"
     }
    },
    "practiceMin": 5,
@@ -7397,7 +7396,8 @@
     "2026-12-19T19:45:00Z",
     "2026-12-19T20:45:00Z",
     "2026-12-19T21:45:00Z",
-    "2026-12-19T22:45:00Z"
+    "2026-12-19T22:45:00Z",
+    "2026-12-19T23:45:00Z"
    ],
    "title": "DTM 2020",
    "track": "Red Bull Ring Spielberg - Grand Prix Circuit",
@@ -7673,40 +7673,40 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-19T23:40:43Z",
-   "found": 6,
-   "lastOk": "2026-12-19T23:40:43Z",
+   "checked": "2026-12-19T23:55:47Z",
+   "found": 5,
+   "lastOk": "2026-12-19T23:55:47Z",
    "ok": true
   },
   "ams2": {
-   "checked": "2026-12-19T22:55:21Z",
+   "checked": "2026-12-19T23:55:47Z",
    "found": 7,
-   "lastOk": "2026-12-19T22:55:21Z",
+   "lastOk": "2026-12-19T23:55:47Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-19T23:25:37Z",
+   "checked": "2026-12-19T23:55:47Z",
    "found": 37,
-   "lastOk": "2026-12-19T23:25:37Z",
+   "lastOk": "2026-12-19T23:55:47Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-19T23:45:45Z",
-   "feedUpdated": "2026-12-19T22:35:01Z",
+   "checked": "2026-12-19T23:55:47Z",
+   "feedUpdated": "2026-12-19T23:35:04Z",
    "found": 7,
-   "lastOk": "2026-12-19T23:45:45Z",
+   "lastOk": "2026-12-19T23:55:47Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-19T23:25:37Z",
+    "checked": "2026-12-19T23:55:47Z",
     "found": 1,
     "leadSec": {
-     "N\u00fcrburgring - Nordschleife - Nordschleife": 254
+     "Red Bull Ring Spielberg - Grand Prix Circuit": 254
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-19T23:45:45Z",
+ "updated": "2026-12-19T23:55:47Z",
  "version": 1
 }
