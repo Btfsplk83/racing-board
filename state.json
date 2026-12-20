@@ -266,8 +266,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-20T15:03:09Z",
-  "lastOk": "2026-12-20T15:03:09Z",
+  "fetched": "2026-12-20T15:33:29Z",
+  "lastOk": "2026-12-20T15:33:29Z",
   "rows": [
    {
     "cars": [
@@ -5816,12 +5816,12 @@
   "N\u00fcrburgring - Nordschleife - Nordschleife": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2026-12-20T14:32:33Z"
+   "seen": "2026-12-20T15:33:29Z"
   },
   "RaceRoom Raceway - Bridge": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2026-12-20T13:31:56Z"
+   "seen": "2026-12-20T15:33:29Z"
   },
   "Red Bull Ring Spielberg - Grand Prix Circuit": {
    "practiceMin": 5,
@@ -5886,7 +5886,7 @@
    "game": "acevo",
    "id": "acevo-caterham-academy-laguna-seca-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-20T15:18:27Z",
+   "lastSeen": "2026-12-20T15:33:29Z",
    "starts": [
     "2026-12-18T09:45:00Z",
     "2026-12-18T11:45:00Z",
@@ -5951,9 +5951,8 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-sebring-international-raceway-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-20T15:18:27Z",
+   "lastSeen": "2026-12-20T15:33:29Z",
    "starts": [
-    "2026-12-17T15:30:00Z",
     "2026-12-17T16:00:00Z",
     "2026-12-17T16:30:00Z",
     "2026-12-17T17:00:00Z",
@@ -6050,7 +6049,8 @@
     "2026-12-20T14:30:00Z",
     "2026-12-20T15:00:00Z",
     "2026-12-20T15:30:00Z",
-    "2026-12-20T16:00:00Z"
+    "2026-12-20T16:00:00Z",
+    "2026-12-20T16:30:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Sebring International Raceway - GP",
@@ -6084,7 +6084,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-nurburgring-gp-strecke",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-20T15:18:27Z",
+   "lastSeen": "2026-12-20T15:33:29Z",
    "starts": [
     "2026-12-18T11:00:00Z",
     "2026-12-18T14:00:00Z",
@@ -6181,7 +6181,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-road-atlanta-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-20T15:18:27Z",
+   "lastSeen": "2026-12-20T15:33:29Z",
    "starts": [
     "2026-12-17T15:45:00Z",
     "2026-12-17T16:15:00Z",
@@ -6297,7 +6297,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-20T15:18:27Z",
+   "lastSeen": "2026-12-20T15:33:29Z",
    "starts": [
     "2026-12-17T16:30:00Z",
     "2026-12-17T18:30:00Z",
@@ -7089,41 +7089,41 @@
    "firstSeen": "2026-12-14T07:31:13Z",
    "game": "rr",
    "id": "rr-n-rburgring-nordschleife-nordschleife",
-   "lastSeen": "2026-12-20T14:32:33Z",
+   "lastSeen": "2026-12-20T15:33:29Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
-     "12556": "2026-12-20T14:32:33Z",
-     "12561": "2026-12-20T14:32:33Z",
+     "12556": "2026-12-20T15:33:29Z",
+     "12561": "2026-12-20T15:33:29Z",
      "12652": "2026-12-20T14:32:33Z",
-     "12829": "2026-12-20T14:32:33Z",
-     "13049": "2026-12-20T14:32:33Z",
-     "13065": "2026-12-20T14:32:33Z",
-     "13183": "2026-12-20T14:32:33Z",
-     "13539": "2026-12-20T14:32:33Z",
-     "13548": "2026-12-20T14:32:33Z",
-     "14155": "2026-12-20T14:32:33Z",
-     "8645": "2026-12-20T14:32:33Z"
+     "12829": "2026-12-20T15:33:29Z",
+     "13049": "2026-12-20T15:33:29Z",
+     "13065": "2026-12-20T15:33:29Z",
+     "13183": "2026-12-20T15:33:29Z",
+     "13539": "2026-12-20T15:33:29Z",
+     "13548": "2026-12-20T15:33:29Z",
+     "14155": "2026-12-20T15:33:29Z",
+     "8645": "2026-12-20T15:33:29Z"
     },
     "cars": {
-     "Alfa Romeo 156 Super Touring": "2026-12-20T14:32:33Z",
-     "Audi A4 Super Touring 1995": "2026-12-20T14:32:33Z",
-     "BMW 320i E36 Super Touring": "2026-12-20T14:32:33Z",
-     "Ford Mondeo Super Touring": "2026-12-20T14:32:33Z",
-     "Honda Accord Super Touring": "2026-12-20T14:32:33Z",
-     "Katsura ST2000": "2026-12-20T14:32:33Z",
-     "Opel Vectra Super Touring": "2026-12-20T14:32:33Z",
-     "Peugeot 406 Super Touring 1998": "2026-12-20T14:32:33Z",
-     "Renault Laguna Super Touring": "2026-12-20T14:32:33Z",
+     "Alfa Romeo 156 Super Touring": "2026-12-20T15:33:29Z",
+     "Audi A4 Super Touring 1995": "2026-12-20T15:33:29Z",
+     "BMW 320i E36 Super Touring": "2026-12-20T15:33:29Z",
+     "Ford Mondeo Super Touring": "2026-12-20T15:33:29Z",
+     "Honda Accord Super Touring": "2026-12-20T15:33:29Z",
+     "Katsura ST2000": "2026-12-20T15:33:29Z",
+     "Opel Vectra Super Touring": "2026-12-20T15:33:29Z",
+     "Peugeot 406 Super Touring 1998": "2026-12-20T15:33:29Z",
+     "Renault Laguna Super Touring": "2026-12-20T15:33:29Z",
      "Volvo 850 Super Touring": "2026-12-20T14:32:33Z",
-     "Volvo S40 Super Touring": "2026-12-20T14:32:33Z"
+     "Volvo S40 Super Touring": "2026-12-20T15:33:29Z"
     },
     "classes": {
-     "Super Touring": "2026-12-20T14:32:33Z"
+     "Super Touring": "2026-12-20T15:33:29Z"
     }
    },
    "practiceMin": 5,
-   "servers": 2,
+   "servers": 3,
    "starts": [
     "2026-12-17T16:15:00Z",
     "2026-12-17T17:15:00Z",
@@ -7183,7 +7183,8 @@
     "2026-12-20T11:15:00Z",
     "2026-12-20T12:15:00Z",
     "2026-12-20T13:15:00Z",
-    "2026-12-20T14:15:00Z"
+    "2026-12-20T14:15:00Z",
+    "2026-12-20T15:15:00Z"
    ],
    "title": "Super Touring",
    "track": "N\u00fcrburgring - Nordschleife - Nordschleife",
@@ -7203,23 +7204,22 @@
    "firstSeen": "2026-12-14T07:31:13Z",
    "game": "rr",
    "id": "rr-raceroom-raceway-bridge",
-   "lastSeen": "2026-12-20T13:31:56Z",
+   "lastSeen": "2026-12-20T15:33:29Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
-     "13394": "2026-12-20T13:31:56Z"
+     "13394": "2026-12-20T15:33:29Z"
     },
     "cars": {
-     "Alpine A110 Cup": "2026-12-20T13:31:56Z"
+     "Alpine A110 Cup": "2026-12-20T15:33:29Z"
     },
     "classes": {
-     "Alpine A110 Cup": "2026-12-20T13:31:56Z"
+     "Alpine A110 Cup": "2026-12-20T15:33:29Z"
     }
    },
    "practiceMin": 5,
-   "servers": 7,
+   "servers": 8,
    "starts": [
-    "2026-12-17T15:30:00Z",
     "2026-12-17T17:30:00Z",
     "2026-12-18T01:30:00Z",
     "2026-12-18T03:30:00Z",
@@ -7246,7 +7246,8 @@
     "2026-12-20T07:30:00Z",
     "2026-12-20T09:30:00Z",
     "2026-12-20T11:30:00Z",
-    "2026-12-20T13:30:00Z"
+    "2026-12-20T13:30:00Z",
+    "2026-12-20T15:30:00Z"
    ],
    "title": "Alpine A110 Cup",
    "track": "RaceRoom Raceway - Bridge",
@@ -7620,9 +7621,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-20T15:18:27Z",
+   "checked": "2026-12-20T15:33:29Z",
    "found": 5,
-   "lastOk": "2026-12-20T15:18:27Z",
+   "lastOk": "2026-12-20T15:33:29Z",
    "ok": true
   },
   "ams2": {
@@ -7632,29 +7633,29 @@
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-20T15:03:09Z",
+   "checked": "2026-12-20T15:33:29Z",
    "found": 37,
-   "lastOk": "2026-12-20T15:03:09Z",
+   "lastOk": "2026-12-20T15:33:29Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-20T15:18:27Z",
+   "checked": "2026-12-20T15:33:29Z",
    "feedUpdated": "2026-12-20T14:35:44Z",
    "found": 7,
-   "lastOk": "2026-12-20T15:18:27Z",
+   "lastOk": "2026-12-20T15:33:29Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-20T15:03:09Z",
+    "checked": "2026-12-20T15:33:29Z",
     "found": 2,
     "leadSec": {
-     "N\u00fcrburgring - Grand Prix - Sprint Fast Chicane": 254,
-     "Red Bull Ring Spielberg - Grand Prix Circuit": 254
+     "N\u00fcrburgring - Nordschleife - Nordschleife": 254,
+     "RaceRoom Raceway - Bridge": 254
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-20T15:18:27Z",
+ "updated": "2026-12-20T15:33:29Z",
  "version": 1
 }
