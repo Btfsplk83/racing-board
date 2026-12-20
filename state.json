@@ -5910,7 +5910,7 @@
    "game": "acevo",
    "id": "acevo-caterham-academy-laguna-seca-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-20T23:07:09Z",
+   "lastSeen": "2026-12-20T23:22:28Z",
    "starts": [
     "2026-12-18T09:45:00Z",
     "2026-12-18T11:45:00Z",
@@ -5978,7 +5978,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-sebring-international-raceway-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-20T23:07:09Z",
+   "lastSeen": "2026-12-20T23:22:28Z",
    "starts": [
     "2026-12-17T23:30:00Z",
     "2026-12-18T00:00:00Z",
@@ -6205,9 +6205,8 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-road-atlanta-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-20T23:07:09Z",
+   "lastSeen": "2026-12-20T23:22:28Z",
    "starts": [
-    "2026-12-17T23:15:00Z",
     "2026-12-17T23:45:00Z",
     "2026-12-18T00:15:00Z",
     "2026-12-18T00:45:00Z",
@@ -6304,7 +6303,8 @@
     "2026-12-20T22:15:00Z",
     "2026-12-20T22:45:00Z",
     "2026-12-20T23:15:00Z",
-    "2026-12-20T23:45:00Z"
+    "2026-12-20T23:45:00Z",
+    "2026-12-21T00:15:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Road Atlanta - GP",
@@ -6321,7 +6321,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-20T23:07:09Z",
+   "lastSeen": "2026-12-20T23:22:28Z",
    "starts": [
     "2026-12-18T00:30:00Z",
     "2026-12-18T10:30:00Z",
@@ -7216,7 +7216,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-17T23:15:00Z",
     "2026-12-18T00:15:00Z",
     "2026-12-18T01:15:00Z",
     "2026-12-18T02:15:00Z",
@@ -7707,9 +7706,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-20T23:07:09Z",
+   "checked": "2026-12-20T23:22:28Z",
    "found": 4,
-   "lastOk": "2026-12-20T23:07:09Z",
+   "lastOk": "2026-12-20T23:22:28Z",
    "ok": true
   },
   "ams2": {
@@ -7725,10 +7724,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-20T23:17:26Z",
+   "checked": "2026-12-20T23:22:28Z",
    "feedUpdated": "2026-12-20T22:36:05Z",
    "found": 7,
-   "lastOk": "2026-12-20T23:17:26Z",
+   "lastOk": "2026-12-20T23:22:28Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-20T23:07:09Z",
@@ -7741,6 +7740,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-20T23:17:26Z",
+ "updated": "2026-12-20T23:22:28Z",
  "version": 1
 }
