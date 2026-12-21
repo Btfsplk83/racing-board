@@ -5978,7 +5978,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-sebring-international-raceway-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-21T01:08:12Z",
+   "lastSeen": "2026-12-21T01:23:31Z",
    "starts": [
     "2026-12-18T09:00:00Z",
     "2026-12-18T09:30:00Z",
@@ -6204,7 +6204,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-road-atlanta-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-21T01:08:12Z",
+   "lastSeen": "2026-12-21T01:23:31Z",
    "starts": [
     "2026-12-18T09:15:00Z",
     "2026-12-18T09:45:00Z",
@@ -6660,56 +6660,6 @@
    "title": "WTCR 2018 + WTCR 2019 + WTCR 2020 + WTCR 2021 + WTCR 2022",
    "track": "Brands Hatch Circuit - Grand Prix - Grand Prix",
    "trackId": 9472
-  },
-  "rr-mid-ohio-sports-car-course-chicane": {
-   "carIds": [
-    2705,
-    2728,
-    2804,
-    2842,
-    2846
-   ],
-   "cars": [
-    "BMW E90 320 TC",
-    "Chevrolet Cruze WTCC",
-    "Honda Civic WTCC",
-    "Lada Granta WTCC",
-    "SEAT Le\u00f3n WTCC"
-   ],
-   "classes": [
-    "WTCC 2013"
-   ],
-   "durationMin": 30,
-   "firstSeen": "2026-12-07T17:12:16Z",
-   "game": "rr",
-   "id": "rr-mid-ohio-sports-car-course-chicane",
-   "lastSeen": "2026-12-13T01:21:35Z",
-   "leadSec": 255,
-   "pool": {
-    "carIds": {
-     "2705": "2026-12-13T01:21:35Z",
-     "2728": "2026-12-13T01:21:35Z",
-     "2804": "2026-12-13T01:21:35Z",
-     "2842": "2026-12-13T01:21:35Z",
-     "2846": "2026-12-13T01:21:35Z"
-    },
-    "cars": {
-     "BMW E90 320 TC": "2026-12-13T01:21:35Z",
-     "Chevrolet Cruze WTCC": "2026-12-13T01:21:35Z",
-     "Honda Civic WTCC": "2026-12-13T01:21:35Z",
-     "Lada Granta WTCC": "2026-12-13T01:21:35Z",
-     "SEAT Le\u00f3n WTCC": "2026-12-13T01:21:35Z"
-    },
-    "classes": {
-     "WTCC 2013": "2026-12-13T01:21:35Z"
-    }
-   },
-   "practiceMin": 5,
-   "servers": 1,
-   "starts": [],
-   "title": "WTCC 2013",
-   "track": "Mid-Ohio Sports Car Course - Chicane",
-   "trackId": 1673
   },
   "rr-motorsport-arena-oschersleben-motorsport-arena-oschersleben-grand-prix": {
    "carIds": [
@@ -7214,7 +7164,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-18T01:15:00Z",
     "2026-12-18T02:15:00Z",
     "2026-12-18T03:15:00Z",
     "2026-12-18T04:15:00Z",
@@ -7702,9 +7651,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-21T01:08:12Z",
+   "checked": "2026-12-21T01:23:31Z",
    "found": 2,
-   "lastOk": "2026-12-21T01:08:12Z",
+   "lastOk": "2026-12-21T01:23:31Z",
    "ok": true
   },
   "ams2": {
@@ -7720,10 +7669,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-21T01:18:29Z",
+   "checked": "2026-12-21T01:33:31Z",
    "feedUpdated": "2026-12-21T00:36:11Z",
    "found": 7,
-   "lastOk": "2026-12-21T01:18:29Z",
+   "lastOk": "2026-12-21T01:33:31Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-21T01:08:12Z",
@@ -7737,6 +7686,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-21T01:18:29Z",
+ "updated": "2026-12-21T01:33:31Z",
  "version": 1
 }
