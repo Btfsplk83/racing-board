@@ -5978,7 +5978,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-sebring-international-raceway-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-21T03:39:56Z",
+   "lastSeen": "2026-12-21T03:55:03Z",
    "starts": [
     "2026-12-18T09:00:00Z",
     "2026-12-18T09:30:00Z",
@@ -6204,7 +6204,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-road-atlanta-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-21T03:39:56Z",
+   "lastSeen": "2026-12-21T03:55:03Z",
    "starts": [
     "2026-12-18T09:15:00Z",
     "2026-12-18T09:45:00Z",
@@ -7318,7 +7318,6 @@
    "practiceMin": 5,
    "servers": 2,
    "starts": [
-    "2026-12-18T03:45:00Z",
     "2026-12-18T04:45:00Z",
     "2026-12-18T09:45:00Z",
     "2026-12-18T11:45:00Z",
@@ -7647,9 +7646,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-21T03:39:56Z",
+   "checked": "2026-12-21T03:55:03Z",
    "found": 2,
-   "lastOk": "2026-12-21T03:39:56Z",
+   "lastOk": "2026-12-21T03:55:03Z",
    "ok": true
   },
   "ams2": {
@@ -7665,10 +7664,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-21T03:45:01Z",
+   "checked": "2026-12-21T04:00:04Z",
    "feedUpdated": "2026-12-21T02:36:16Z",
    "found": 7,
-   "lastOk": "2026-12-21T03:45:01Z",
+   "lastOk": "2026-12-21T04:00:04Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-21T03:39:56Z",
@@ -7681,6 +7680,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-21T03:45:01Z",
+ "updated": "2026-12-21T04:00:04Z",
  "version": 1
 }
