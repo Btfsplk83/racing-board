@@ -266,8 +266,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-21T00:07:42Z",
-  "lastOk": "2026-12-21T00:07:42Z",
+  "fetched": "2026-12-21T00:38:03Z",
+  "lastOk": "2026-12-21T00:38:03Z",
   "rows": [
    {
     "cars": [
@@ -1890,10 +1890,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-21T00:20:00Z",
      "2026-12-21T02:20:00Z",
      "2026-12-21T04:20:00Z",
-     "2026-12-21T06:20:00Z"
+     "2026-12-21T06:20:00Z",
+     "2026-12-21T08:20:00Z"
     ],
     "title": "Open Wheel Championship",
     "track": "Barcelona Moto 2023 (noDRS)",
@@ -1956,10 +1956,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-21T00:20:00Z",
      "2026-12-21T02:20:00Z",
      "2026-12-21T04:20:00Z",
-     "2026-12-21T06:20:00Z"
+     "2026-12-21T06:20:00Z",
+     "2026-12-21T08:20:00Z"
     ],
     "title": "Mazda Cup",
     "track": "Charade",
@@ -5890,7 +5890,7 @@
   "Watkins Glen International - Short Circuit": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2026-12-20T22:36:57Z"
+   "seen": "2026-12-21T00:38:03Z"
   },
   "WeatherTech Raceway Laguna Seca - Modern - Grand Prix": {
    "practiceMin": 5,
@@ -5978,9 +5978,8 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-sebring-international-raceway-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-21T00:22:59Z",
+   "lastSeen": "2026-12-21T00:38:03Z",
    "starts": [
-    "2026-12-18T00:30:00Z",
     "2026-12-18T09:00:00Z",
     "2026-12-18T09:30:00Z",
     "2026-12-18T10:00:00Z",
@@ -6077,7 +6076,8 @@
     "2026-12-20T23:30:00Z",
     "2026-12-21T00:00:00Z",
     "2026-12-21T00:30:00Z",
-    "2026-12-21T09:00:00Z"
+    "2026-12-21T09:00:00Z",
+    "2026-12-21T09:30:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Sebring International Raceway - GP",
@@ -6204,7 +6204,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-road-atlanta-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-21T00:22:59Z",
+   "lastSeen": "2026-12-21T00:38:03Z",
    "starts": [
     "2026-12-18T00:45:00Z",
     "2026-12-18T09:15:00Z",
@@ -6322,7 +6322,6 @@
    "kind": "Daily Race",
    "lastSeen": "2026-12-21T00:22:59Z",
    "starts": [
-    "2026-12-18T00:30:00Z",
     "2026-12-18T10:30:00Z",
     "2026-12-18T12:30:00Z",
     "2026-12-18T14:30:00Z",
@@ -7650,23 +7649,22 @@
    "firstSeen": "2026-12-14T18:33:54Z",
    "game": "rr",
    "id": "rr-watkins-glen-international-short-circuit",
-   "lastSeen": "2026-12-20T22:36:57Z",
+   "lastSeen": "2026-12-21T00:38:03Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
-     "5051": "2026-12-20T22:36:57Z"
+     "5051": "2026-12-21T00:38:03Z"
     },
     "cars": {
-     "Tatuus F4": "2026-12-20T22:36:57Z"
+     "Tatuus F4": "2026-12-21T00:38:03Z"
     },
     "classes": {
-     "Tatuus F4 Cup": "2026-12-20T22:36:57Z"
+     "Tatuus F4 Cup": "2026-12-21T00:38:03Z"
     }
    },
    "practiceMin": 5,
-   "servers": 4,
+   "servers": 3,
    "starts": [
-    "2026-12-18T00:30:00Z",
     "2026-12-18T02:30:00Z",
     "2026-12-18T04:30:00Z",
     "2026-12-18T06:30:00Z",
@@ -7696,7 +7694,8 @@
     "2026-12-20T16:30:00Z",
     "2026-12-20T18:30:00Z",
     "2026-12-20T20:30:00Z",
-    "2026-12-20T22:30:00Z"
+    "2026-12-20T22:30:00Z",
+    "2026-12-21T00:30:00Z"
    ],
    "title": "Tatuus F4 Cup",
    "track": "Watkins Glen International - Short Circuit",
@@ -7705,9 +7704,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-21T00:22:59Z",
-   "found": 3,
-   "lastOk": "2026-12-21T00:22:59Z",
+   "checked": "2026-12-21T00:38:03Z",
+   "found": 2,
+   "lastOk": "2026-12-21T00:38:03Z",
    "ok": true
   },
   "ams2": {
@@ -7717,31 +7716,28 @@
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-21T00:07:42Z",
+   "checked": "2026-12-21T00:38:03Z",
    "found": 37,
-   "lastOk": "2026-12-21T00:07:42Z",
+   "lastOk": "2026-12-21T00:38:03Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-21T00:33:01Z",
+   "checked": "2026-12-21T00:38:03Z",
    "feedUpdated": "2026-12-20T23:36:08Z",
    "found": 7,
-   "lastOk": "2026-12-21T00:33:01Z",
+   "lastOk": "2026-12-21T00:38:03Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-21T00:07:42Z",
-    "found": 2,
+    "checked": "2026-12-21T00:38:03Z",
+    "found": 1,
     "leadSec": {
-     "Aut\u00f3dromo Jos\u00e9 Carlos Pace - Grand Prix": 254,
-     "N\u00fcrburgring - Grand Prix - Sprint Fast Chicane": 245
+     "Watkins Glen International - Short Circuit": 254
     },
-    "mismatch": [
-     "Aut\u00f3dromo Jos\u00e9 Carlos Pace - Grand Prix 00:00Z"
-    ]
+    "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-21T00:33:01Z",
+ "updated": "2026-12-21T00:38:03Z",
  "version": 1
 }
