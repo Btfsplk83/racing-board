@@ -5978,7 +5978,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-sebring-international-raceway-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-21T00:07:42Z",
+   "lastSeen": "2026-12-21T00:22:59Z",
    "starts": [
     "2026-12-18T00:30:00Z",
     "2026-12-18T09:00:00Z",
@@ -6204,9 +6204,8 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-road-atlanta-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-21T00:07:42Z",
+   "lastSeen": "2026-12-21T00:22:59Z",
    "starts": [
-    "2026-12-18T00:15:00Z",
     "2026-12-18T00:45:00Z",
     "2026-12-18T09:15:00Z",
     "2026-12-18T09:45:00Z",
@@ -6303,7 +6302,8 @@
     "2026-12-20T23:15:00Z",
     "2026-12-20T23:45:00Z",
     "2026-12-21T00:15:00Z",
-    "2026-12-21T00:45:00Z"
+    "2026-12-21T00:45:00Z",
+    "2026-12-21T09:15:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Road Atlanta - GP",
@@ -6320,7 +6320,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-21T00:07:42Z",
+   "lastSeen": "2026-12-21T00:22:59Z",
    "starts": [
     "2026-12-18T00:30:00Z",
     "2026-12-18T10:30:00Z",
@@ -7216,7 +7216,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-18T00:15:00Z",
     "2026-12-18T01:15:00Z",
     "2026-12-18T02:15:00Z",
     "2026-12-18T03:15:00Z",
@@ -7706,9 +7705,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-21T00:07:42Z",
+   "checked": "2026-12-21T00:22:59Z",
    "found": 3,
-   "lastOk": "2026-12-21T00:07:42Z",
+   "lastOk": "2026-12-21T00:22:59Z",
    "ok": true
   },
   "ams2": {
@@ -7724,10 +7723,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-21T00:17:57Z",
+   "checked": "2026-12-21T00:22:59Z",
    "feedUpdated": "2026-12-20T23:36:08Z",
    "found": 7,
-   "lastOk": "2026-12-21T00:17:57Z",
+   "lastOk": "2026-12-21T00:22:59Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-21T00:07:42Z",
@@ -7743,6 +7742,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-21T00:17:57Z",
+ "updated": "2026-12-21T00:22:59Z",
  "version": 1
 }
