@@ -299,8 +299,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-21T06:11:19Z",
-  "lastOk": "2026-12-21T06:11:19Z",
+  "fetched": "2026-12-21T06:41:44Z",
+  "lastOk": "2026-12-21T06:41:44Z",
   "rows": [
    {
     "cars": [
@@ -1923,10 +1923,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-21T06:20:00Z",
      "2026-12-21T08:20:00Z",
      "2026-12-21T10:20:00Z",
-     "2026-12-21T12:20:00Z"
+     "2026-12-21T12:20:00Z",
+     "2026-12-21T14:20:00Z"
     ],
     "title": "Open Wheel Championship",
     "track": "Barcelona Moto 2023 (noDRS)",
@@ -1989,10 +1989,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-21T06:20:00Z",
      "2026-12-21T08:20:00Z",
      "2026-12-21T10:20:00Z",
-     "2026-12-21T12:20:00Z"
+     "2026-12-21T12:20:00Z",
+     "2026-12-21T14:20:00Z"
     ],
     "title": "Mazda Cup",
     "track": "Charade",
@@ -5873,7 +5873,7 @@
   "N\u00fcrburgring - Nordschleife - Nordschleife": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2026-12-21T06:11:19Z"
+   "seen": "2026-12-21T06:41:44Z"
   },
   "RaceRoom Raceway - Bridge": {
    "practiceMin": 5,
@@ -5883,7 +5883,7 @@
   "Red Bull Ring Spielberg - Grand Prix Circuit": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2026-12-20T21:06:04Z"
+   "seen": "2026-12-21T06:41:44Z"
   },
   "Road America - Grand Prix": {
    "practiceMin": 5,
@@ -5923,7 +5923,7 @@
   "Watkins Glen International - Short Circuit": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2026-12-21T04:40:30Z"
+   "seen": "2026-12-21T06:41:44Z"
   },
   "WeatherTech Raceway Laguna Seca - Modern - Grand Prix": {
    "practiceMin": 5,
@@ -6011,7 +6011,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-sebring-international-raceway-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-21T06:26:39Z",
+   "lastSeen": "2026-12-21T06:41:44Z",
    "starts": [
     "2026-12-18T09:00:00Z",
     "2026-12-18T09:30:00Z",
@@ -6237,7 +6237,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-road-atlanta-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-21T06:26:39Z",
+   "lastSeen": "2026-12-21T06:41:44Z",
    "starts": [
     "2026-12-18T09:15:00Z",
     "2026-12-18T09:45:00Z",
@@ -7151,31 +7151,31 @@
    "firstSeen": "2026-12-14T07:31:13Z",
    "game": "rr",
    "id": "rr-n-rburgring-nordschleife-nordschleife",
-   "lastSeen": "2026-12-21T06:11:19Z",
+   "lastSeen": "2026-12-21T06:41:44Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
-     "12556": "2026-12-21T06:11:19Z",
-     "12561": "2026-12-21T06:11:19Z",
-     "12829": "2026-12-21T06:11:19Z",
+     "12556": "2026-12-21T06:41:44Z",
+     "12561": "2026-12-21T06:41:44Z",
+     "12829": "2026-12-21T06:41:44Z",
      "13049": "2026-12-21T05:41:08Z",
-     "13065": "2026-12-21T06:11:19Z",
-     "13183": "2026-12-21T06:11:19Z",
-     "14155": "2026-12-21T06:11:19Z",
-     "8645": "2026-12-21T06:11:19Z"
+     "13065": "2026-12-21T06:41:44Z",
+     "13183": "2026-12-21T06:41:44Z",
+     "14155": "2026-12-21T06:41:44Z",
+     "8645": "2026-12-21T06:41:44Z"
     },
     "cars": {
      "Alfa Romeo 156 Super Touring": "2026-12-21T05:41:08Z",
-     "Audi A4 Super Touring 1995": "2026-12-21T06:11:19Z",
-     "BMW 320i E36 Super Touring": "2026-12-21T06:11:19Z",
-     "Honda Accord Super Touring": "2026-12-21T06:11:19Z",
-     "Katsura ST2000": "2026-12-21T06:11:19Z",
-     "Opel Vectra Super Touring": "2026-12-21T06:11:19Z",
-     "Renault Laguna Super Touring": "2026-12-21T06:11:19Z",
-     "Volvo S40 Super Touring": "2026-12-21T06:11:19Z"
+     "Audi A4 Super Touring 1995": "2026-12-21T06:41:44Z",
+     "BMW 320i E36 Super Touring": "2026-12-21T06:41:44Z",
+     "Honda Accord Super Touring": "2026-12-21T06:41:44Z",
+     "Katsura ST2000": "2026-12-21T06:41:44Z",
+     "Opel Vectra Super Touring": "2026-12-21T06:41:44Z",
+     "Renault Laguna Super Touring": "2026-12-21T06:41:44Z",
+     "Volvo S40 Super Touring": "2026-12-21T06:41:44Z"
     },
     "classes": {
-     "Super Touring": "2026-12-21T06:11:19Z"
+     "Super Touring": "2026-12-21T06:41:44Z"
     }
    },
    "practiceMin": 5,
@@ -7316,23 +7316,23 @@
    "firstSeen": "2026-12-07T14:40:24Z",
    "game": "rr",
    "id": "rr-red-bull-ring-spielberg-grand-prix-circuit",
-   "lastSeen": "2026-12-20T21:06:04Z",
+   "lastSeen": "2026-12-21T06:41:44Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
-     "9206": "2026-12-20T21:06:04Z",
-     "9220": "2026-12-20T21:06:04Z"
+     "9206": "2026-12-21T06:41:44Z",
+     "9220": "2026-12-21T06:41:44Z"
     },
     "cars": {
-     "Audi RS 5 DTM 2020": "2026-12-20T21:06:04Z",
-     "BMW M4 DTM 2020": "2026-12-20T21:06:04Z"
+     "Audi RS 5 DTM 2020": "2026-12-21T06:41:44Z",
+     "BMW M4 DTM 2020": "2026-12-21T06:41:44Z"
     },
     "classes": {
-     "DTM 2020": "2026-12-20T21:06:04Z"
+     "DTM 2020": "2026-12-21T06:41:44Z"
     }
    },
    "practiceMin": 5,
-   "servers": 2,
+   "servers": 1,
    "starts": [
     "2026-12-18T09:45:00Z",
     "2026-12-18T11:45:00Z",
@@ -7382,7 +7382,8 @@
     "2026-12-20T16:45:00Z",
     "2026-12-20T17:45:00Z",
     "2026-12-20T18:45:00Z",
-    "2026-12-20T20:45:00Z"
+    "2026-12-20T20:45:00Z",
+    "2026-12-21T06:45:00Z"
    ],
    "title": "DTM 2020",
    "track": "Red Bull Ring Spielberg - Grand Prix Circuit",
@@ -7606,23 +7607,22 @@
    "firstSeen": "2026-12-14T18:33:54Z",
    "game": "rr",
    "id": "rr-watkins-glen-international-short-circuit",
-   "lastSeen": "2026-12-21T04:40:30Z",
+   "lastSeen": "2026-12-21T06:41:44Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
-     "5051": "2026-12-21T04:40:30Z"
+     "5051": "2026-12-21T06:41:44Z"
     },
     "cars": {
-     "Tatuus F4": "2026-12-21T04:40:30Z"
+     "Tatuus F4": "2026-12-21T06:41:44Z"
     },
     "classes": {
-     "Tatuus F4 Cup": "2026-12-21T04:40:30Z"
+     "Tatuus F4 Cup": "2026-12-21T06:41:44Z"
     }
    },
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-18T06:30:00Z",
     "2026-12-18T08:30:00Z",
     "2026-12-18T10:30:00Z",
     "2026-12-18T12:30:00Z",
@@ -7652,7 +7652,8 @@
     "2026-12-20T22:30:00Z",
     "2026-12-21T00:30:00Z",
     "2026-12-21T02:30:00Z",
-    "2026-12-21T04:30:00Z"
+    "2026-12-21T04:30:00Z",
+    "2026-12-21T06:30:00Z"
    ],
    "title": "Tatuus F4 Cup",
    "track": "Watkins Glen International - Short Circuit",
@@ -7661,9 +7662,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-21T06:26:39Z",
+   "checked": "2026-12-21T06:41:44Z",
    "found": 2,
-   "lastOk": "2026-12-21T06:26:39Z",
+   "lastOk": "2026-12-21T06:41:44Z",
    "ok": true
   },
   "ams2": {
@@ -7673,29 +7674,30 @@
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-21T06:11:19Z",
+   "checked": "2026-12-21T06:41:44Z",
    "found": 37,
-   "lastOk": "2026-12-21T06:11:19Z",
+   "lastOk": "2026-12-21T06:41:44Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-21T06:31:42Z",
+   "checked": "2026-12-21T06:41:44Z",
    "feedUpdated": "2026-12-21T05:36:24Z",
    "found": 7,
-   "lastOk": "2026-12-21T06:31:42Z",
+   "lastOk": "2026-12-21T06:41:44Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-21T06:11:19Z",
-    "found": 2,
+    "checked": "2026-12-21T06:41:44Z",
+    "found": 3,
     "leadSec": {
-     "N\u00fcrburgring - Grand Prix - Sprint Fast Chicane": 254,
-     "N\u00fcrburgring - Nordschleife - Nordschleife": 254
+     "N\u00fcrburgring - Nordschleife - Nordschleife": 254,
+     "Red Bull Ring Spielberg - Grand Prix Circuit": 254,
+     "Watkins Glen International - Short Circuit": 254
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-21T06:31:42Z",
+ "updated": "2026-12-21T06:41:44Z",
  "version": 1
 }
