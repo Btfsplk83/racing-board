@@ -299,8 +299,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-22T16:52:48Z",
-  "lastOk": "2026-12-22T16:52:48Z",
+  "fetched": "2026-12-22T17:23:10Z",
+  "lastOk": "2026-12-22T17:23:10Z",
   "rows": [
    {
     "cars": [
@@ -333,10 +333,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-22T17:00:00Z",
      "2026-12-22T17:45:00Z",
      "2026-12-22T18:30:00Z",
-     "2026-12-22T19:15:00Z"
+     "2026-12-22T19:15:00Z",
+     "2026-12-22T22:15:00Z"
     ],
     "title": "Daily Tin Top",
     "track": "Interlagos GP",
@@ -1401,10 +1401,10 @@
     "license": "Rookie, SR F",
     "source": "lfm",
     "starts": [
-     "2026-12-22T17:00:00Z",
      "2026-12-22T19:00:00Z",
      "2026-12-22T21:00:00Z",
-     "2026-12-22T23:00:00Z"
+     "2026-12-22T23:00:00Z",
+     "2026-12-23T01:00:00Z"
     ],
     "title": "GT3 Sprint Cup [BETA]",
     "track": "Kyalami / GP",
@@ -1670,10 +1670,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-22T17:00:00Z",
      "2026-12-22T19:00:00Z",
      "2026-12-22T21:00:00Z",
-     "2026-12-22T23:00:00Z"
+     "2026-12-22T23:00:00Z",
+     "2026-12-23T01:00:00Z"
     ],
     "title": "Daily Dash",
     "track": "Hockenheim (noDRS)",
@@ -1811,10 +1811,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-22T17:00:00Z",
      "2026-12-22T19:00:00Z",
      "2026-12-22T21:00:00Z",
-     "2026-12-22T23:00:00Z"
+     "2026-12-22T23:00:00Z",
+     "2026-12-23T01:00:00Z"
     ],
     "title": "Supra Cup",
     "track": "Kyalami",
@@ -5821,7 +5821,7 @@
   "Circuit Zolder - Grand Prix": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2026-12-22T14:33:50Z"
+   "seen": "2026-12-22T17:23:10Z"
   },
   "Circuit de Spa-Francorchamps - Modern - Grand Prix": {
    "practiceMin": 10,
@@ -5925,8 +5925,8 @@
   },
   "Suzuka International Racing Course - Grand Prix": {
    "practiceMin": 5,
-   "sec": 254,
-   "seen": "2026-12-22T01:31:00Z"
+   "sec": 246,
+   "seen": "2026-12-22T17:23:10Z"
   },
   "Twin Ring Motegi - Road Course": {
    "practiceMin": 5,
@@ -5987,7 +5987,7 @@
    "game": "acevo",
    "id": "acevo-gp-evo-red-bull-ring-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-22T17:08:06Z",
+   "lastSeen": "2026-12-22T17:23:10Z",
    "starts": [
     "2026-12-21T11:45:00Z",
     "2026-12-21T13:45:00Z",
@@ -6014,7 +6014,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-circuit-of-the-americas-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-22T17:08:06Z",
+   "lastSeen": "2026-12-22T17:23:10Z",
    "starts": [
     "2026-12-21T10:00:00Z",
     "2026-12-21T10:30:00Z",
@@ -6172,7 +6172,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-sebring-international-raceway-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-22T17:08:06Z",
+   "lastSeen": "2026-12-22T17:23:10Z",
    "starts": [
     "2026-12-21T14:00:00Z",
     "2026-12-21T17:00:00Z",
@@ -6195,7 +6195,7 @@
    "game": "acevo",
    "id": "acevo-racing-legends-brands-hatch-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-22T17:08:06Z",
+   "lastSeen": "2026-12-22T17:23:10Z",
    "starts": [
     "2026-12-22T09:45:00Z",
     "2026-12-22T11:45:00Z",
@@ -6241,7 +6241,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-22T17:08:06Z",
+   "lastSeen": "2026-12-22T17:23:10Z",
    "starts": [
     "2026-12-21T10:15:00Z",
     "2026-12-21T10:45:00Z",
@@ -6287,7 +6287,8 @@
     "2026-12-22T14:45:00Z",
     "2026-12-22T15:15:00Z",
     "2026-12-22T17:15:00Z",
-    "2026-12-22T17:45:00Z"
+    "2026-12-22T17:45:00Z",
+    "2026-12-22T18:15:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Donington Park - GP",
@@ -6306,7 +6307,6 @@
    "kind": "Quick Race",
    "lastSeen": "2026-12-21T09:13:22Z",
    "starts": [
-    "2026-12-19T17:15:00Z",
     "2026-12-19T17:45:00Z",
     "2026-12-19T18:15:00Z",
     "2026-12-19T18:45:00Z",
@@ -6372,7 +6372,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-22T17:08:06Z",
+   "lastSeen": "2026-12-22T17:23:10Z",
    "starts": [
     "2026-12-19T18:30:00Z",
     "2026-12-19T20:30:00Z",
@@ -6714,41 +6714,41 @@
    "firstSeen": "2026-12-21T07:11:55Z",
    "game": "rr",
    "id": "rr-circuit-zolder-grand-prix",
-   "lastSeen": "2026-12-22T14:33:50Z",
+   "lastSeen": "2026-12-22T17:23:10Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
-     "12556": "2026-12-22T14:33:50Z",
-     "12561": "2026-12-22T14:33:50Z",
+     "12556": "2026-12-22T17:23:10Z",
+     "12561": "2026-12-22T17:23:10Z",
      "12652": "2026-12-22T14:33:50Z",
-     "12829": "2026-12-22T14:33:50Z",
-     "13049": "2026-12-22T14:33:50Z",
-     "13065": "2026-12-22T14:33:50Z",
-     "13183": "2026-12-22T14:33:50Z",
-     "13539": "2026-12-22T13:33:22Z",
-     "13548": "2026-12-22T14:33:50Z",
-     "14155": "2026-12-22T14:33:50Z",
-     "8645": "2026-12-22T14:33:50Z"
+     "12829": "2026-12-22T17:23:10Z",
+     "13049": "2026-12-22T17:23:10Z",
+     "13065": "2026-12-22T17:23:10Z",
+     "13183": "2026-12-22T17:23:10Z",
+     "13539": "2026-12-22T17:23:10Z",
+     "13548": "2026-12-22T17:23:10Z",
+     "14155": "2026-12-22T17:23:10Z",
+     "8645": "2026-12-22T17:23:10Z"
     },
     "cars": {
-     "Alfa Romeo 156 Super Touring": "2026-12-22T14:33:50Z",
-     "Audi A4 Super Touring 1995": "2026-12-22T14:33:50Z",
-     "BMW 320i E36 Super Touring": "2026-12-22T14:33:50Z",
-     "Ford Mondeo Super Touring": "2026-12-22T14:33:50Z",
-     "Honda Accord Super Touring": "2026-12-22T14:33:50Z",
-     "Katsura ST2000": "2026-12-22T14:33:50Z",
-     "Opel Vectra Super Touring": "2026-12-22T14:33:50Z",
-     "Peugeot 406 Super Touring 1998": "2026-12-22T13:33:22Z",
-     "Renault Laguna Super Touring": "2026-12-22T14:33:50Z",
+     "Alfa Romeo 156 Super Touring": "2026-12-22T17:23:10Z",
+     "Audi A4 Super Touring 1995": "2026-12-22T17:23:10Z",
+     "BMW 320i E36 Super Touring": "2026-12-22T17:23:10Z",
+     "Ford Mondeo Super Touring": "2026-12-22T17:23:10Z",
+     "Honda Accord Super Touring": "2026-12-22T17:23:10Z",
+     "Katsura ST2000": "2026-12-22T17:23:10Z",
+     "Opel Vectra Super Touring": "2026-12-22T17:23:10Z",
+     "Peugeot 406 Super Touring 1998": "2026-12-22T17:23:10Z",
+     "Renault Laguna Super Touring": "2026-12-22T17:23:10Z",
      "Volvo 850 Super Touring": "2026-12-22T14:33:50Z",
-     "Volvo S40 Super Touring": "2026-12-22T14:33:50Z"
+     "Volvo S40 Super Touring": "2026-12-22T17:23:10Z"
     },
     "classes": {
-     "Super Touring": "2026-12-22T14:33:50Z"
+     "Super Touring": "2026-12-22T17:23:10Z"
     }
    },
    "practiceMin": 5,
-   "servers": 2,
+   "servers": 3,
    "starts": [
     "2026-12-21T07:15:00Z",
     "2026-12-21T08:15:00Z",
@@ -6776,7 +6776,8 @@
     "2026-12-22T11:15:00Z",
     "2026-12-22T12:15:00Z",
     "2026-12-22T13:15:00Z",
-    "2026-12-22T14:15:00Z"
+    "2026-12-22T14:15:00Z",
+    "2026-12-22T17:15:00Z"
    ],
    "title": "Super Touring",
    "track": "Circuit Zolder - Grand Prix",
@@ -7358,7 +7359,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-19T17:15:00Z",
     "2026-12-19T18:15:00Z",
     "2026-12-19T19:15:00Z",
     "2026-12-19T20:15:00Z",
@@ -7649,12 +7649,12 @@
   },
   "rr-suzuka-international-racing-course-grand-prix": {
    "carIds": [
-    3899,
     4046,
-    4554,
-    6002,
+    4579,
+    6011,
     6017,
     6024,
+    6031,
     6310,
     6314,
     6321,
@@ -7663,13 +7663,14 @@
    ],
    "cars": [
     "Chevrolet RML Cruze TC1",
+    "Chevrolet RML Cruze TC1 2015",
+    "Chevrolet RML Cruze TC1 2016",
     "Chevrolet RML Cruze TC1 2017",
-    "Citroen C Elysee WTCC",
     "Citroen C Elysee WTCC 2016",
     "Citroen C Elysee WTCC 2017",
-    "Honda Civic WTCC 2015",
     "Honda Civic WTCC 2016",
     "Honda Civic WTCC 2017",
+    "Lada Vesta WTCC 2016",
     "Lada Vesta WTCC 2017",
     "Volvo S60 Polestar TC1"
    ],
@@ -7683,39 +7684,40 @@
    "firstSeen": "2026-12-21T08:12:49Z",
    "game": "rr",
    "id": "rr-suzuka-international-racing-course-grand-prix",
-   "lastSeen": "2026-12-22T01:31:00Z",
-   "leadSec": 254,
+   "lastSeen": "2026-12-22T17:23:10Z",
+   "leadSec": 246,
    "pool": {
     "carIds": {
-     "3899": "2026-12-21T21:21:38Z",
-     "4046": "2026-12-21T21:21:38Z",
-     "4554": "2026-12-21T19:20:42Z",
-     "6002": "2026-12-21T21:21:38Z",
-     "6017": "2026-12-21T21:21:38Z",
-     "6024": "2026-12-21T19:20:42Z",
-     "6310": "2026-12-22T01:31:00Z",
-     "6314": "2026-12-21T21:21:38Z",
-     "6321": "2026-12-21T21:21:38Z",
-     "6329": "2026-12-22T01:31:00Z",
-     "6334": "2026-12-21T21:21:38Z"
+     "4046": "2026-12-22T17:23:10Z",
+     "4579": "2026-12-22T17:23:10Z",
+     "6011": "2026-12-22T17:23:10Z",
+     "6017": "2026-12-22T17:23:10Z",
+     "6024": "2026-12-22T17:23:10Z",
+     "6031": "2026-12-22T17:23:10Z",
+     "6310": "2026-12-22T17:23:10Z",
+     "6314": "2026-12-22T17:23:10Z",
+     "6321": "2026-12-22T17:23:10Z",
+     "6329": "2026-12-22T17:23:10Z",
+     "6334": "2026-12-22T17:23:10Z"
     },
     "cars": {
-     "Chevrolet RML Cruze TC1": "2026-12-21T21:21:38Z",
-     "Chevrolet RML Cruze TC1 2017": "2026-12-22T01:31:00Z",
-     "Citroen C Elysee WTCC": "2026-12-21T21:21:38Z",
-     "Citroen C Elysee WTCC 2016": "2026-12-21T21:21:38Z",
-     "Citroen C Elysee WTCC 2017": "2026-12-21T21:21:38Z",
-     "Honda Civic WTCC 2015": "2026-12-21T19:20:42Z",
-     "Honda Civic WTCC 2016": "2026-12-21T19:20:42Z",
-     "Honda Civic WTCC 2017": "2026-12-21T21:21:38Z",
-     "Lada Vesta WTCC 2017": "2026-12-22T01:31:00Z",
-     "Volvo S60 Polestar TC1": "2026-12-21T21:21:38Z"
+     "Chevrolet RML Cruze TC1": "2026-12-22T17:23:10Z",
+     "Chevrolet RML Cruze TC1 2015": "2026-12-22T17:23:10Z",
+     "Chevrolet RML Cruze TC1 2016": "2026-12-22T17:23:10Z",
+     "Chevrolet RML Cruze TC1 2017": "2026-12-22T17:23:10Z",
+     "Citroen C Elysee WTCC 2016": "2026-12-22T17:23:10Z",
+     "Citroen C Elysee WTCC 2017": "2026-12-22T17:23:10Z",
+     "Honda Civic WTCC 2016": "2026-12-22T17:23:10Z",
+     "Honda Civic WTCC 2017": "2026-12-22T17:23:10Z",
+     "Lada Vesta WTCC 2016": "2026-12-22T17:23:10Z",
+     "Lada Vesta WTCC 2017": "2026-12-22T17:23:10Z",
+     "Volvo S60 Polestar TC1": "2026-12-22T17:23:10Z"
     },
     "classes": {
-     "WTCC 2014": "2026-12-21T21:21:38Z",
-     "WTCC 2015": "2026-12-21T19:20:42Z",
-     "WTCC 2016": "2026-12-21T21:21:38Z",
-     "WTCC 2017": "2026-12-22T01:31:00Z"
+     "WTCC 2014": "2026-12-22T17:23:10Z",
+     "WTCC 2015": "2026-12-22T17:23:10Z",
+     "WTCC 2016": "2026-12-22T17:23:10Z",
+     "WTCC 2017": "2026-12-22T17:23:10Z"
     }
    },
    "practiceMin": 5,
@@ -7725,7 +7727,8 @@
     "2026-12-21T17:00:00Z",
     "2026-12-21T19:00:00Z",
     "2026-12-21T21:00:00Z",
-    "2026-12-22T01:00:00Z"
+    "2026-12-22T01:00:00Z",
+    "2026-12-22T17:00:00Z"
    ],
    "title": "WTCC 2014 + WTCC 2015 + WTCC 2016 + WTCC 2017",
    "track": "Suzuka International Racing Course - Grand Prix",
@@ -7784,9 +7787,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-22T17:08:06Z",
+   "checked": "2026-12-22T17:23:10Z",
    "found": 6,
-   "lastOk": "2026-12-22T17:08:06Z",
+   "lastOk": "2026-12-22T17:23:10Z",
    "ok": true
   },
   "ams2": {
@@ -7796,29 +7799,29 @@
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-22T16:52:48Z",
+   "checked": "2026-12-22T17:23:10Z",
    "found": 37,
-   "lastOk": "2026-12-22T16:52:48Z",
+   "lastOk": "2026-12-22T17:23:10Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-22T17:08:06Z",
+   "checked": "2026-12-22T17:23:10Z",
    "feedUpdated": "2026-12-22T16:38:00Z",
    "found": 7,
-   "lastOk": "2026-12-22T17:08:06Z",
+   "lastOk": "2026-12-22T17:23:10Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-22T16:52:48Z",
+    "checked": "2026-12-22T17:23:10Z",
     "found": 2,
     "leadSec": {
-     "Circuit Zandvoort - Modern - Grand Prix": 254,
-     "Sachsenring - Grand Prix": 254
+     "Circuit Zolder - Grand Prix": 254,
+     "Suzuka International Racing Course - Grand Prix": 246
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-22T17:08:06Z",
+ "updated": "2026-12-22T17:23:10Z",
  "version": 1
 }
