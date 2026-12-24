@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-12-24T13:37:47Z",
-  "lastOk": "2026-12-24T13:37:47Z",
+  "fetched": "2026-12-24T14:38:28Z",
+  "lastOk": "2026-12-24T14:38:28Z",
   "rows": [
    {
     "classes": [
@@ -267,8 +267,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-24T14:08:13Z",
-  "lastOk": "2026-12-24T14:08:13Z",
+  "fetched": "2026-12-24T14:38:28Z",
+  "lastOk": "2026-12-24T14:38:28Z",
   "rows": [
    {
     "cars": [
@@ -1888,10 +1888,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-24T14:20:00Z",
      "2026-12-24T16:20:00Z",
      "2026-12-24T18:20:00Z",
-     "2026-12-24T20:20:00Z"
+     "2026-12-24T20:20:00Z",
+     "2026-12-24T22:20:00Z"
     ],
     "title": "Open Wheel Championship",
     "track": "Barcelona Moto 2023 (noDRS)",
@@ -1954,10 +1954,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-24T14:20:00Z",
      "2026-12-24T16:20:00Z",
      "2026-12-24T18:20:00Z",
-     "2026-12-24T20:20:00Z"
+     "2026-12-24T20:20:00Z",
+     "2026-12-24T22:20:00Z"
     ],
     "title": "Mazda Cup",
     "track": "Charade",
@@ -2251,8 +2251,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-12-24T13:30:05Z",
-  "fetched": "2026-12-24T13:37:47Z",
+  "feedUpdated": "2026-12-24T14:30:08Z",
+  "fetched": "2026-12-24T14:38:28Z",
   "series": [
    {
     "anchors": [
@@ -5782,7 +5782,7 @@
   "Circuit Zandvoort - Modern - Grand Prix": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2026-12-24T12:37:08Z"
+   "seen": "2026-12-24T14:38:28Z"
   },
   "Circuit Zolder - Grand Prix": {
    "practiceMin": 5,
@@ -5944,7 +5944,7 @@
    "game": "acevo",
    "id": "acevo-gp-evo-red-bull-ring-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-24T14:23:23Z",
+   "lastSeen": "2026-12-24T14:38:28Z",
    "starts": [
     "2026-12-21T15:45:00Z",
     "2026-12-21T17:45:00Z",
@@ -5977,9 +5977,8 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-circuit-of-the-americas-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-24T14:23:23Z",
+   "lastSeen": "2026-12-24T14:38:28Z",
    "starts": [
-    "2026-12-21T14:30:00Z",
     "2026-12-21T15:00:00Z",
     "2026-12-21T15:30:00Z",
     "2026-12-21T16:00:00Z",
@@ -6088,7 +6087,8 @@
     "2026-12-24T13:30:00Z",
     "2026-12-24T14:00:00Z",
     "2026-12-24T14:30:00Z",
-    "2026-12-24T15:00:00Z"
+    "2026-12-24T15:00:00Z",
+    "2026-12-24T15:30:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Circuit Of The Americas - GP",
@@ -6139,7 +6139,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-sebring-international-raceway-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-24T14:23:23Z",
+   "lastSeen": "2026-12-24T14:38:28Z",
    "starts": [
     "2026-12-21T17:00:00Z",
     "2026-12-21T20:00:00Z",
@@ -6164,7 +6164,7 @@
    "game": "acevo",
    "id": "acevo-racing-legends-brands-hatch-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-24T14:23:23Z",
+   "lastSeen": "2026-12-24T14:38:28Z",
    "starts": [
     "2026-12-22T09:45:00Z",
     "2026-12-22T11:45:00Z",
@@ -6216,7 +6216,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-24T14:23:23Z",
+   "lastSeen": "2026-12-24T14:38:28Z",
    "starts": [
     "2026-12-21T14:45:00Z",
     "2026-12-21T15:15:00Z",
@@ -6361,9 +6361,8 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-24T14:23:23Z",
+   "lastSeen": "2026-12-24T14:38:28Z",
    "starts": [
-    "2026-12-21T14:30:00Z",
     "2026-12-21T16:30:00Z",
     "2026-12-21T18:30:00Z",
     "2026-12-21T20:30:00Z",
@@ -6392,7 +6391,8 @@
     "2026-12-24T10:30:00Z",
     "2026-12-24T12:30:00Z",
     "2026-12-24T14:30:00Z",
-    "2026-12-24T16:30:00Z"
+    "2026-12-24T16:30:00Z",
+    "2026-12-24T18:30:00Z"
    ],
    "title": "The Ring",
    "track": "Nurburgring - 24h",
@@ -6622,23 +6622,22 @@
    "firstSeen": "2026-12-21T08:43:10Z",
    "game": "rr",
    "id": "rr-circuit-zandvoort-modern-grand-prix",
-   "lastSeen": "2026-12-24T12:37:08Z",
+   "lastSeen": "2026-12-24T14:38:28Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
-     "5051": "2026-12-24T12:37:08Z"
+     "5051": "2026-12-24T14:38:28Z"
     },
     "cars": {
-     "Tatuus F4": "2026-12-24T12:37:08Z"
+     "Tatuus F4": "2026-12-24T14:38:28Z"
     },
     "classes": {
-     "Tatuus F4 Cup": "2026-12-24T12:37:08Z"
+     "Tatuus F4 Cup": "2026-12-24T14:38:28Z"
     }
    },
    "practiceMin": 5,
-   "servers": 3,
+   "servers": 4,
    "starts": [
-    "2026-12-21T14:30:00Z",
     "2026-12-21T16:30:00Z",
     "2026-12-22T02:30:00Z",
     "2026-12-22T04:30:00Z",
@@ -6664,7 +6663,8 @@
     "2026-12-24T04:30:00Z",
     "2026-12-24T06:30:00Z",
     "2026-12-24T08:30:00Z",
-    "2026-12-24T12:30:00Z"
+    "2026-12-24T12:30:00Z",
+    "2026-12-24T14:30:00Z"
    ],
    "title": "Tatuus F4 Cup",
    "track": "Circuit Zandvoort - Modern - Grand Prix",
@@ -7739,40 +7739,40 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-24T14:23:23Z",
+   "checked": "2026-12-24T14:38:28Z",
    "found": 6,
-   "lastOk": "2026-12-24T14:23:23Z",
+   "lastOk": "2026-12-24T14:38:28Z",
    "ok": true
   },
   "ams2": {
-   "checked": "2026-12-24T13:37:47Z",
+   "checked": "2026-12-24T14:38:28Z",
    "found": 6,
-   "lastOk": "2026-12-24T13:37:47Z",
+   "lastOk": "2026-12-24T14:38:28Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-24T14:08:13Z",
+   "checked": "2026-12-24T14:38:28Z",
    "found": 37,
-   "lastOk": "2026-12-24T14:08:13Z",
+   "lastOk": "2026-12-24T14:38:28Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-24T14:33:26Z",
-   "feedUpdated": "2026-12-24T13:30:05Z",
+   "checked": "2026-12-24T14:38:28Z",
+   "feedUpdated": "2026-12-24T14:30:08Z",
    "found": 7,
-   "lastOk": "2026-12-24T14:33:26Z",
+   "lastOk": "2026-12-24T14:38:28Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-24T14:08:13Z",
+    "checked": "2026-12-24T14:38:28Z",
     "found": 1,
     "leadSec": {
-     "Daytona International Speedway - Road Course": 254
+     "Circuit Zandvoort - Modern - Grand Prix": 254
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-24T14:33:26Z",
+ "updated": "2026-12-24T14:38:28Z",
  "version": 1
 }
