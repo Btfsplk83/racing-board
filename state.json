@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-12-24T00:31:27Z",
-  "lastOk": "2026-12-24T00:31:27Z",
+  "fetched": "2026-12-24T01:31:58Z",
+  "lastOk": "2026-12-24T01:31:58Z",
   "rows": [
    {
     "classes": [
@@ -267,8 +267,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-24T01:01:47Z",
-  "lastOk": "2026-12-24T01:01:47Z",
+  "fetched": "2026-12-24T01:31:58Z",
+  "lastOk": "2026-12-24T01:31:58Z",
   "rows": [
    {
     "cars": [
@@ -2251,8 +2251,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-12-24T00:29:30Z",
-  "fetched": "2026-12-24T00:31:27Z",
+  "feedUpdated": "2026-12-24T01:29:33Z",
+  "fetched": "2026-12-24T01:31:58Z",
   "series": [
    {
     "anchors": [
@@ -5787,7 +5787,7 @@
   "Circuit Zolder - Grand Prix": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2026-12-24T00:31:27Z"
+   "seen": "2026-12-24T01:31:58Z"
   },
   "Circuit de Spa-Francorchamps - Modern - Grand Prix": {
    "practiceMin": 10,
@@ -5817,7 +5817,7 @@
   "Mantorp Park - Short Circuit": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2026-12-23T23:30:57Z"
+   "seen": "2026-12-24T01:31:58Z"
   },
   "Mid-Ohio Sports Car Course - Chicane": {
    "practiceMin": 5,
@@ -5892,7 +5892,7 @@
   "Suzuka International Racing Course - Grand Prix": {
    "practiceMin": 5,
    "sec": 246,
-   "seen": "2026-12-24T01:01:47Z"
+   "seen": "2026-12-24T01:31:58Z"
   },
   "Twin Ring Motegi - Road Course": {
    "practiceMin": 5,
@@ -5944,7 +5944,7 @@
    "game": "acevo",
    "id": "acevo-gp-evo-red-bull-ring-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-24T01:16:55Z",
+   "lastSeen": "2026-12-24T01:31:58Z",
    "starts": [
     "2026-12-21T11:45:00Z",
     "2026-12-21T13:45:00Z",
@@ -5979,7 +5979,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-circuit-of-the-americas-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-24T01:16:55Z",
+   "lastSeen": "2026-12-24T01:31:58Z",
    "starts": [
     "2026-12-21T10:00:00Z",
     "2026-12-21T10:30:00Z",
@@ -6074,7 +6074,8 @@
     "2026-12-24T00:30:00Z",
     "2026-12-24T01:00:00Z",
     "2026-12-24T01:30:00Z",
-    "2026-12-24T02:00:00Z"
+    "2026-12-24T02:00:00Z",
+    "2026-12-24T02:30:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Circuit Of The Americas - GP",
@@ -6129,7 +6130,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-sebring-international-raceway-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-24T01:16:55Z",
+   "lastSeen": "2026-12-24T01:31:58Z",
    "starts": [
     "2026-12-21T14:00:00Z",
     "2026-12-21T17:00:00Z",
@@ -6155,7 +6156,7 @@
    "game": "acevo",
    "id": "acevo-racing-legends-brands-hatch-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-24T01:16:55Z",
+   "lastSeen": "2026-12-24T01:31:58Z",
    "starts": [
     "2026-12-22T09:45:00Z",
     "2026-12-22T11:45:00Z",
@@ -6202,7 +6203,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-24T01:16:55Z",
+   "lastSeen": "2026-12-24T01:31:58Z",
    "starts": [
     "2026-12-21T10:15:00Z",
     "2026-12-21T10:45:00Z",
@@ -6333,7 +6334,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-24T01:16:55Z",
+   "lastSeen": "2026-12-24T01:31:58Z",
    "starts": [
     "2026-12-21T10:30:00Z",
     "2026-12-21T12:30:00Z",
@@ -6670,41 +6671,41 @@
    "firstSeen": "2026-12-21T07:11:55Z",
    "game": "rr",
    "id": "rr-circuit-zolder-grand-prix",
-   "lastSeen": "2026-12-24T00:31:27Z",
+   "lastSeen": "2026-12-24T01:31:58Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
-     "12556": "2026-12-24T00:31:27Z",
-     "12561": "2026-12-24T00:31:27Z",
+     "12556": "2026-12-24T01:31:58Z",
+     "12561": "2026-12-24T01:31:58Z",
      "12652": "2026-12-23T22:30:07Z",
-     "12829": "2026-12-24T00:31:27Z",
-     "13049": "2026-12-24T00:31:27Z",
-     "13065": "2026-12-23T22:30:07Z",
-     "13183": "2026-12-24T00:31:27Z",
+     "12829": "2026-12-24T01:31:58Z",
+     "13049": "2026-12-24T01:31:58Z",
+     "13065": "2026-12-24T01:31:58Z",
+     "13183": "2026-12-24T01:31:58Z",
      "13539": "2026-12-24T00:31:27Z",
-     "13548": "2026-12-24T00:31:27Z",
-     "14155": "2026-12-24T00:31:27Z",
+     "13548": "2026-12-24T01:31:58Z",
+     "14155": "2026-12-24T01:31:58Z",
      "8645": "2026-12-24T00:31:27Z"
     },
     "cars": {
-     "Alfa Romeo 156 Super Touring": "2026-12-24T00:31:27Z",
-     "Audi A4 Super Touring 1995": "2026-12-24T00:31:27Z",
-     "BMW 320i E36 Super Touring": "2026-12-24T00:31:27Z",
-     "Ford Mondeo Super Touring": "2026-12-24T00:31:27Z",
+     "Alfa Romeo 156 Super Touring": "2026-12-24T01:31:58Z",
+     "Audi A4 Super Touring 1995": "2026-12-24T01:31:58Z",
+     "BMW 320i E36 Super Touring": "2026-12-24T01:31:58Z",
+     "Ford Mondeo Super Touring": "2026-12-24T01:31:58Z",
      "Honda Accord Super Touring": "2026-12-24T00:31:27Z",
-     "Katsura ST2000": "2026-12-24T00:31:27Z",
-     "Opel Vectra Super Touring": "2026-12-23T22:30:07Z",
+     "Katsura ST2000": "2026-12-24T01:31:58Z",
+     "Opel Vectra Super Touring": "2026-12-24T01:31:58Z",
      "Peugeot 406 Super Touring 1998": "2026-12-24T00:31:27Z",
-     "Renault Laguna Super Touring": "2026-12-24T00:31:27Z",
+     "Renault Laguna Super Touring": "2026-12-24T01:31:58Z",
      "Volvo 850 Super Touring": "2026-12-23T22:30:07Z",
-     "Volvo S40 Super Touring": "2026-12-24T00:31:27Z"
+     "Volvo S40 Super Touring": "2026-12-24T01:31:58Z"
     },
     "classes": {
-     "Super Touring": "2026-12-24T00:31:27Z"
+     "Super Touring": "2026-12-24T01:31:58Z"
     }
    },
    "practiceMin": 5,
-   "servers": 2,
+   "servers": 1,
    "starts": [
     "2026-12-21T07:15:00Z",
     "2026-12-21T08:15:00Z",
@@ -6762,7 +6763,8 @@
     "2026-12-23T21:15:00Z",
     "2026-12-23T22:15:00Z",
     "2026-12-23T23:15:00Z",
-    "2026-12-24T00:15:00Z"
+    "2026-12-24T00:15:00Z",
+    "2026-12-24T01:15:00Z"
    ],
    "title": "Super Touring",
    "track": "Circuit Zolder - Grand Prix",
@@ -6961,21 +6963,21 @@
    "firstSeen": "2026-12-21T07:42:33Z",
    "game": "rr",
    "id": "rr-mantorp-park-short-circuit",
-   "lastSeen": "2026-12-23T23:30:57Z",
+   "lastSeen": "2026-12-24T01:31:58Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
-     "13394": "2026-12-23T23:30:57Z"
+     "13394": "2026-12-24T01:31:58Z"
     },
     "cars": {
-     "Alpine A110 Cup": "2026-12-23T23:30:57Z"
+     "Alpine A110 Cup": "2026-12-24T01:31:58Z"
     },
     "classes": {
-     "Alpine A110 Cup": "2026-12-23T23:30:57Z"
+     "Alpine A110 Cup": "2026-12-24T01:31:58Z"
     }
    },
    "practiceMin": 5,
-   "servers": 5,
+   "servers": 3,
    "starts": [
     "2026-12-21T07:30:00Z",
     "2026-12-21T09:30:00Z",
@@ -7001,7 +7003,8 @@
     "2026-12-23T17:30:00Z",
     "2026-12-23T19:30:00Z",
     "2026-12-23T21:30:00Z",
-    "2026-12-23T23:30:00Z"
+    "2026-12-23T23:30:00Z",
+    "2026-12-24T01:30:00Z"
    ],
    "title": "Alpine A110 Cup",
    "track": "Mantorp Park - Short Circuit",
@@ -7403,7 +7406,6 @@
    "practiceMin": 5,
    "servers": 2,
    "starts": [
-    "2026-12-21T01:30:00Z",
     "2026-12-21T03:30:00Z",
     "2026-12-21T05:30:00Z"
    ],
@@ -7641,15 +7643,11 @@
   },
   "rr-suzuka-international-racing-course-grand-prix": {
    "carIds": [
-    3899,
     4046,
-    4197,
     4554,
     4579,
     4720,
-    6002,
     6011,
-    6017,
     6310,
     6314,
     6321,
@@ -7661,10 +7659,7 @@
     "Chevrolet RML Cruze TC1 2015",
     "Chevrolet RML Cruze TC1 2016",
     "Chevrolet RML Cruze TC1 2017",
-    "Citroen C Elysee WTCC",
-    "Citroen C Elysee WTCC 2016",
     "Citroen C Elysee WTCC 2017",
-    "Honda Civic WTCC 2014",
     "Honda Civic WTCC 2015",
     "Honda Civic WTCC 2017",
     "Lada Vesta WTCC 2015",
@@ -7681,45 +7676,38 @@
    "firstSeen": "2026-12-21T08:12:49Z",
    "game": "rr",
    "id": "rr-suzuka-international-racing-course-grand-prix",
-   "lastSeen": "2026-12-24T01:01:47Z",
+   "lastSeen": "2026-12-24T01:31:58Z",
    "leadSec": 246,
    "pool": {
     "carIds": {
-     "3899": "2026-12-23T17:27:01Z",
      "4046": "2026-12-23T21:29:23Z",
-     "4197": "2026-12-23T17:27:01Z",
      "4554": "2026-12-23T21:29:23Z",
      "4579": "2026-12-23T21:29:23Z",
      "4720": "2026-12-23T21:29:23Z",
-     "6002": "2026-12-23T17:27:01Z",
      "6011": "2026-12-23T21:29:23Z",
-     "6017": "2026-12-23T17:27:01Z",
-     "6310": "2026-12-24T01:01:47Z",
+     "6310": "2026-12-24T01:31:58Z",
      "6314": "2026-12-23T21:29:23Z",
      "6321": "2026-12-23T19:28:11Z",
      "6329": "2026-12-23T19:28:11Z",
-     "6334": "2026-12-24T01:01:47Z"
+     "6334": "2026-12-24T01:31:58Z"
     },
     "cars": {
      "Chevrolet RML Cruze TC1": "2026-12-23T21:29:23Z",
      "Chevrolet RML Cruze TC1 2015": "2026-12-23T21:29:23Z",
      "Chevrolet RML Cruze TC1 2016": "2026-12-23T21:29:23Z",
-     "Chevrolet RML Cruze TC1 2017": "2026-12-24T01:01:47Z",
-     "Citroen C Elysee WTCC": "2026-12-23T17:27:01Z",
-     "Citroen C Elysee WTCC 2016": "2026-12-23T17:27:01Z",
+     "Chevrolet RML Cruze TC1 2017": "2026-12-24T01:31:58Z",
      "Citroen C Elysee WTCC 2017": "2026-12-23T21:29:23Z",
-     "Honda Civic WTCC 2014": "2026-12-23T17:27:01Z",
      "Honda Civic WTCC 2015": "2026-12-23T21:29:23Z",
      "Honda Civic WTCC 2017": "2026-12-23T19:28:11Z",
      "Lada Vesta WTCC 2015": "2026-12-23T21:29:23Z",
      "Lada Vesta WTCC 2017": "2026-12-23T19:28:11Z",
-     "Volvo S60 Polestar TC1": "2026-12-24T01:01:47Z"
+     "Volvo S60 Polestar TC1": "2026-12-24T01:31:58Z"
     },
     "classes": {
      "WTCC 2014": "2026-12-23T21:29:23Z",
      "WTCC 2015": "2026-12-23T21:29:23Z",
      "WTCC 2016": "2026-12-23T21:29:23Z",
-     "WTCC 2017": "2026-12-24T01:01:47Z"
+     "WTCC 2017": "2026-12-24T01:31:58Z"
     }
    },
    "practiceMin": 5,
@@ -7785,35 +7773,35 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-24T01:16:55Z",
+   "checked": "2026-12-24T01:31:58Z",
    "found": 6,
-   "lastOk": "2026-12-24T01:16:55Z",
+   "lastOk": "2026-12-24T01:31:58Z",
    "ok": true
   },
   "ams2": {
-   "checked": "2026-12-24T00:31:27Z",
+   "checked": "2026-12-24T01:31:58Z",
    "found": 6,
-   "lastOk": "2026-12-24T00:31:27Z",
+   "lastOk": "2026-12-24T01:31:58Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-24T01:01:47Z",
+   "checked": "2026-12-24T01:31:58Z",
    "found": 37,
-   "lastOk": "2026-12-24T01:01:47Z",
+   "lastOk": "2026-12-24T01:31:58Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-24T01:16:55Z",
-   "feedUpdated": "2026-12-24T00:29:30Z",
+   "checked": "2026-12-24T01:31:58Z",
+   "feedUpdated": "2026-12-24T01:29:33Z",
    "found": 7,
-   "lastOk": "2026-12-24T01:16:55Z",
+   "lastOk": "2026-12-24T01:31:58Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-24T01:01:47Z",
+    "checked": "2026-12-24T01:31:58Z",
     "found": 3,
     "leadSec": {
-     "Daytona International Speedway - Road Course": 254,
-     "Sachsenring - Grand Prix": 254,
+     "Circuit Zolder - Grand Prix": 254,
+     "Mantorp Park - Short Circuit": 254,
      "Suzuka International Racing Course - Grand Prix": 246
     },
     "mismatch": []
@@ -7821,6 +7809,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-24T01:16:55Z",
+ "updated": "2026-12-24T01:31:58Z",
  "version": 1
 }
