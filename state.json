@@ -5944,7 +5944,7 @@
    "game": "acevo",
    "id": "acevo-gp-evo-red-bull-ring-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-24T06:04:35Z",
+   "lastSeen": "2026-12-24T06:19:41Z",
    "starts": [
     "2026-12-21T11:45:00Z",
     "2026-12-21T13:45:00Z",
@@ -5979,7 +5979,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-circuit-of-the-americas-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-24T06:04:35Z",
+   "lastSeen": "2026-12-24T06:19:41Z",
    "starts": [
     "2026-12-21T10:00:00Z",
     "2026-12-21T10:30:00Z",
@@ -6139,7 +6139,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-sebring-international-raceway-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-24T06:04:35Z",
+   "lastSeen": "2026-12-24T06:19:41Z",
    "starts": [
     "2026-12-21T14:00:00Z",
     "2026-12-21T17:00:00Z",
@@ -6165,7 +6165,7 @@
    "game": "acevo",
    "id": "acevo-racing-legends-brands-hatch-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-24T06:04:35Z",
+   "lastSeen": "2026-12-24T06:19:41Z",
    "starts": [
     "2026-12-22T09:45:00Z",
     "2026-12-22T11:45:00Z",
@@ -6214,7 +6214,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-24T06:04:35Z",
+   "lastSeen": "2026-12-24T06:19:41Z",
    "starts": [
     "2026-12-21T10:15:00Z",
     "2026-12-21T10:45:00Z",
@@ -6317,7 +6317,8 @@
     "2026-12-24T05:15:00Z",
     "2026-12-24T05:45:00Z",
     "2026-12-24T06:15:00Z",
-    "2026-12-24T06:45:00Z"
+    "2026-12-24T06:45:00Z",
+    "2026-12-24T07:15:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Donington Park - GP",
@@ -6354,7 +6355,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-24T06:04:35Z",
+   "lastSeen": "2026-12-24T06:19:41Z",
    "starts": [
     "2026-12-21T10:30:00Z",
     "2026-12-21T12:30:00Z",
@@ -7392,9 +7393,7 @@
    },
    "practiceMin": 5,
    "servers": 1,
-   "starts": [
-    "2026-12-21T06:15:00Z"
-   ],
+   "starts": [],
    "title": "Super Touring",
    "track": "N\u00fcrburgring - Nordschleife - Nordschleife",
    "trackId": 2812
@@ -7776,9 +7775,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-24T06:04:35Z",
+   "checked": "2026-12-24T06:19:41Z",
    "found": 6,
-   "lastOk": "2026-12-24T06:04:35Z",
+   "lastOk": "2026-12-24T06:19:41Z",
    "ok": true
   },
   "ams2": {
@@ -7794,10 +7793,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-24T06:04:35Z",
+   "checked": "2026-12-24T06:19:41Z",
    "feedUpdated": "2026-12-24T05:29:43Z",
    "found": 7,
-   "lastOk": "2026-12-24T06:04:35Z",
+   "lastOk": "2026-12-24T06:19:41Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-24T06:04:35Z",
@@ -7811,6 +7810,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-24T06:04:35Z",
+ "updated": "2026-12-24T06:19:41Z",
  "version": 1
 }
