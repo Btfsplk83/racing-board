@@ -299,8 +299,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-25T22:05:59Z",
-  "lastOk": "2026-12-25T22:05:59Z",
+  "fetched": "2026-12-25T22:36:24Z",
+  "lastOk": "2026-12-25T22:36:24Z",
   "rows": [
    {
     "cars": [
@@ -333,10 +333,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-25T22:15:00Z",
      "2026-12-25T23:00:00Z",
      "2026-12-25T23:45:00Z",
-     "2026-12-26T11:00:00Z"
+     "2026-12-26T11:00:00Z",
+     "2026-12-26T11:45:00Z"
     ],
     "title": "Daily Tin Top",
     "track": "Interlagos GP",
@@ -1529,7 +1529,7 @@
      "2026-12-30T21:15:00Z"
     ],
     "title": "TOSS [BETA]",
-    "track": "Monza / GP",
+    "track": "Circuit de Spa Francorchamps / GP",
     "url": "https://lowfuelmotorsport.com/series/acevo-toss-s24",
     "week": 12
    },
@@ -1914,10 +1914,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-25T22:20:00Z",
      "2026-12-26T00:20:00Z",
      "2026-12-26T02:20:00Z",
-     "2026-12-26T04:20:00Z"
+     "2026-12-26T04:20:00Z",
+     "2026-12-26T06:20:00Z"
     ],
     "title": "Open Wheel Championship",
     "track": "Barcelona Moto 2023 (noDRS)",
@@ -1980,10 +1980,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-25T22:20:00Z",
      "2026-12-26T00:20:00Z",
      "2026-12-26T02:20:00Z",
-     "2026-12-26T04:20:00Z"
+     "2026-12-26T04:20:00Z",
+     "2026-12-26T06:20:00Z"
     ],
     "title": "Mazda Cup",
     "track": "Charade",
@@ -5813,7 +5813,7 @@
   "Circuit Zandvoort - Modern - Grand Prix": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2026-12-25T20:35:02Z"
+   "seen": "2026-12-25T22:36:24Z"
   },
   "Circuit Zolder - Grand Prix": {
    "practiceMin": 5,
@@ -6016,7 +6016,6 @@
    "kind": "Quick Race",
    "lastSeen": "2026-12-25T22:26:20Z",
    "starts": [
-    "2026-12-22T22:30:00Z",
     "2026-12-22T23:00:00Z",
     "2026-12-22T23:30:00Z",
     "2026-12-23T00:00:00Z",
@@ -6428,7 +6427,6 @@
    "kind": "Daily Race",
    "lastSeen": "2026-12-25T22:26:20Z",
    "starts": [
-    "2026-12-22T22:30:00Z",
     "2026-12-23T00:30:00Z",
     "2026-12-23T10:30:00Z",
     "2026-12-23T12:30:00Z",
@@ -6823,23 +6821,22 @@
    "firstSeen": "2026-12-21T08:43:10Z",
    "game": "rr",
    "id": "rr-circuit-zandvoort-modern-grand-prix",
-   "lastSeen": "2026-12-25T20:35:02Z",
+   "lastSeen": "2026-12-25T22:36:24Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
-     "5051": "2026-12-25T20:35:02Z"
+     "5051": "2026-12-25T22:36:24Z"
     },
     "cars": {
-     "Tatuus F4": "2026-12-25T20:35:02Z"
+     "Tatuus F4": "2026-12-25T22:36:24Z"
     },
     "classes": {
-     "Tatuus F4 Cup": "2026-12-25T20:35:02Z"
+     "Tatuus F4 Cup": "2026-12-25T22:36:24Z"
     }
    },
    "practiceMin": 5,
-   "servers": 3,
+   "servers": 4,
    "starts": [
-    "2026-12-22T22:30:00Z",
     "2026-12-23T00:30:00Z",
     "2026-12-23T02:30:00Z",
     "2026-12-23T04:30:00Z",
@@ -6866,7 +6863,8 @@
     "2026-12-25T14:30:00Z",
     "2026-12-25T16:30:00Z",
     "2026-12-25T18:30:00Z",
-    "2026-12-25T20:30:00Z"
+    "2026-12-25T20:30:00Z",
+    "2026-12-25T22:30:00Z"
    ],
    "title": "Tatuus F4 Cup",
    "track": "Circuit Zandvoort - Modern - Grand Prix",
@@ -7983,32 +7981,28 @@
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-25T22:05:59Z",
+   "checked": "2026-12-25T22:36:24Z",
    "found": 37,
-   "lastOk": "2026-12-25T22:05:59Z",
+   "lastOk": "2026-12-25T22:36:24Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-25T22:31:22Z",
+   "checked": "2026-12-25T22:36:24Z",
    "feedUpdated": "2026-12-25T21:31:35Z",
    "found": 7,
-   "lastOk": "2026-12-25T22:31:22Z",
+   "lastOk": "2026-12-25T22:36:24Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-25T22:05:59Z",
-    "found": 3,
+    "checked": "2026-12-25T22:36:24Z",
+    "found": 1,
     "leadSec": {
-     "Autodromo di Monza - Grand Prix": 254,
-     "Daytona International Speedway - Road Course": 246,
-     "N\u00fcrburgring - Nordschleife - NLS": 254
+     "Circuit Zandvoort - Modern - Grand Prix": 254
     },
-    "mismatch": [
-     "Autodromo di Monza - Grand Prix 20:45Z"
-    ]
+    "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-25T22:31:22Z",
+ "updated": "2026-12-25T22:36:24Z",
  "version": 1
 }
