@@ -1,12 +1,12 @@
 {
  "version": 2,
- "updated": "2026-12-25T22:41:29Z",
+ "updated": "2026-12-25T22:46:32Z",
  "sources": {
   "acevo": {
-   "ok": true,
    "checked": "2026-12-25T22:41:29Z",
+   "found": 6,
    "lastOk": "2026-12-25T22:41:29Z",
-   "found": 6
+   "ok": true
   },
   "ams2": {
    "ok": true,
@@ -25,8 +25,8 @@
    "via": "feed",
    "found": 7,
    "feedUpdated": "2026-12-25T21:31:35Z",
-   "checked": "2026-12-25T22:41:29Z",
-   "lastOk": "2026-12-25T22:41:29Z",
+   "checked": "2026-12-25T22:46:32Z",
+   "lastOk": "2026-12-25T22:46:32Z",
    "serverCheck": {
     "checked": "2026-12-25T22:36:24Z",
     "found": 1,
@@ -481,7 +481,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-daily-dash-ac",
    "week": 11,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Hockenheim (noDRS)",
@@ -546,7 +546,7 @@
    "url": "https://lowfuelmotorsport.com/series/ac-dp-s24",
    "week": 11,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Paul Ricard LFM Rolling Start",
@@ -637,7 +637,7 @@
    "url": "https://lowfuelmotorsport.com/series/ac-green-hell-s24",
    "week": 11,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Nordschleife 24h LFM",
@@ -702,7 +702,7 @@
    "url": "https://lowfuelmotorsport.com/series/ac-mazda-cup-s24",
    "week": 11,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Charade",
@@ -761,7 +761,7 @@
    "url": "https://lowfuelmotorsport.com/series/ac-f4-s24",
    "week": 11,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Barcelona Moto 2023 (noDRS)",
@@ -812,7 +812,7 @@
    "url": "https://lowfuelmotorsport.com/series/ac-pcup-s24",
    "week": 12,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Spa Francorchamps (Standing)",
@@ -895,7 +895,7 @@
    "url": "https://lowfuelmotorsport.com/series/ac-scs-s24",
    "week": 11,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Paul Ricard LFM Rolling Start",
@@ -954,7 +954,7 @@
    "url": "https://lowfuelmotorsport.com/series/ac-st-s24",
    "week": 11,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Tsukuba",
@@ -1014,7 +1014,7 @@
    "url": "https://lowfuelmotorsport.com/series/ac-gt4supra-s24",
    "week": 11,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Kyalami",
@@ -1086,7 +1086,7 @@
    "url": "https://lowfuelmotorsport.com/series/ac-tcr-s24",
    "week": 11,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Suzuka (noDRS)",
@@ -1138,7 +1138,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-trabant-cup",
    "week": 12,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "N\u00fcrburgring GT (noDRS)",
@@ -1252,7 +1252,7 @@
    "url": "https://lowfuelmotorsport.com/series/acevo-gt3-sprint-s24",
    "week": 11,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z"
+   "lastSeen": "2026-12-25T22:46:32Z"
   },
   {
    "cars": [
@@ -1285,7 +1285,7 @@
    "url": "https://lowfuelmotorsport.com/series/acevo-gt4tcx-sprint-s24",
    "week": 11,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z"
+   "lastSeen": "2026-12-25T22:46:32Z"
   },
   {
    "game": "acevo",
@@ -1343,7 +1343,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-acevo-nos",
    "week": 11,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z"
+   "lastSeen": "2026-12-25T22:46:32Z"
   },
   {
    "cars": [
@@ -1372,7 +1372,7 @@
    "url": "https://lowfuelmotorsport.com/series/acevo-Pcup-sprint-s24",
    "week": 12,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z"
+   "lastSeen": "2026-12-25T22:46:32Z"
   },
   {
    "game": "acevo",
@@ -1409,7 +1409,6 @@
    "url": "https://acevo.gg/events/29867",
    "intervalMin": 30,
    "starts": [
-    "2026-12-25T10:45:00Z",
     "2026-12-25T11:15:00Z",
     "2026-12-25T11:45:00Z",
     "2026-12-25T12:15:00Z",
@@ -1466,7 +1465,7 @@
    "url": "https://lowfuelmotorsport.com/series/acevo-toss-s24",
    "week": 12,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z"
+   "lastSeen": "2026-12-25T22:46:32Z"
   },
   {
    "game": "acevo",
@@ -1511,7 +1510,7 @@
    "track": "Montreal",
    "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Montreal",
@@ -1545,7 +1544,7 @@
    "track": "Kyalami Historic 1976",
    "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Kyalami Historic 1976",
@@ -1588,7 +1587,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-daily-tin-top",
    "week": 11,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Interlagos GP",
@@ -1629,7 +1628,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-ams2-formulav10gen2",
    "week": 12,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Spielberg Historic 2001",
@@ -1671,7 +1670,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-ams2-formulav10gen2-sprint",
    "week": 12,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Spielberg Historic 2001",
@@ -1714,7 +1713,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-ams2-f-trainer",
    "week": 11,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Sebring Club",
@@ -1760,7 +1759,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-ams2-gt1-endu",
    "week": 11,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Daytona Sports Car Course",
@@ -1809,7 +1808,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-ams2-gt1-sprint",
    "week": 12,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Laguna Seca 2020",
@@ -1858,7 +1857,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-ams2-gt12005",
    "week": 3,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Adelaide Historic 1988",
@@ -1908,7 +1907,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-gt3-endu-ams2",
    "week": 12,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Silverstone",
@@ -1965,7 +1964,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-gt3-sprint-ams2",
    "week": 12,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Silverstone",
@@ -2022,7 +2021,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-gt3-lmp2-endu-ams2",
    "week": 11,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Circuit de Barcelona-Catalunya GP (no chicane)",
@@ -2081,7 +2080,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-gt3-lmp2-sprint-ams2",
    "week": 11,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Circuit de Barcelona-Catalunya GP (no chicane)",
@@ -2146,7 +2145,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-ams2nordschleife",
    "week": 6,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Nordschleife 24 Hour 2025",
@@ -2195,7 +2194,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-ams-brazil",
    "week": 6,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Curitiba",
@@ -2229,7 +2228,7 @@
    "track": "Daytona Sports Car Course",
    "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Daytona Sports Car Course",
@@ -2268,7 +2267,7 @@
    "track": "Spielberg",
    "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Spielberg",
@@ -2303,7 +2302,7 @@
    "until": "2027-01-02T17:00:00Z",
    "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Auto Club Speedway Sports Car Course",
@@ -2340,7 +2339,7 @@
    "until": "2027-01-15T13:30:00Z",
    "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Daytona Sports Car Course",
@@ -2380,7 +2379,7 @@
    "until": "2027-01-29T13:30:00Z",
    "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "access": {
     "track": {
      "name": "Spielberg",
@@ -2438,7 +2437,7 @@
     "2026-12-26T23:30:00Z"
    ],
    "until": "2026-12-28T07:00:00Z",
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "free": true,
    "access": {
     "track": {
@@ -2542,7 +2541,7 @@
     "2026-12-26T23:45:00Z"
    ],
    "until": "2026-12-28T07:00:00Z",
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "free": false,
    "access": {
     "track": {
@@ -2613,7 +2612,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-r3e-nos-sprint",
    "week": 12,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z"
+   "lastSeen": "2026-12-25T22:46:32Z"
   },
   {
    "cars": [
@@ -2658,7 +2657,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-r3e-nos-sprint-plus",
    "week": 12,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z"
+   "lastSeen": "2026-12-25T22:46:32Z"
   },
   {
    "cars": [
@@ -2704,7 +2703,7 @@
    "url": "https://lowfuelmotorsport.com/series/r3e-gt3-sprint-s24",
    "week": 12,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z"
+   "lastSeen": "2026-12-25T22:46:32Z"
   },
   {
    "game": "rr",
@@ -2818,7 +2817,7 @@
     "2026-12-26T23:00:00Z"
    ],
    "until": "2026-12-28T07:00:00Z",
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "free": false,
    "access": {
     "track": {
@@ -2885,7 +2884,7 @@
    "url": "https://lowfuelmotorsport.com/series/gt4-r3e-s24",
    "week": 12,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z"
+   "lastSeen": "2026-12-25T22:46:32Z"
   },
   {
    "game": "rr",
@@ -2915,7 +2914,7 @@
     "2026-12-26T22:00:00Z"
    ],
    "until": "2026-12-28T07:00:00Z",
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "free": false,
    "access": {
     "track": {
@@ -2976,7 +2975,7 @@
    "url": "https://lowfuelmotorsport.com/series/r3e-openwheel-s24",
    "week": 12,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z"
+   "lastSeen": "2026-12-25T22:46:32Z"
   },
   {
    "cars": [
@@ -3019,7 +3018,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-r3e-nos-sprint-retro",
    "week": 11,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z"
+   "lastSeen": "2026-12-25T22:46:32Z"
   },
   {
    "cars": [
@@ -3060,7 +3059,7 @@
    "url": "https://lowfuelmotorsport.com/series/s24-r3e-nos-sprint-plus-retro",
    "week": 11,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z"
+   "lastSeen": "2026-12-25T22:46:32Z"
   },
   {
    "game": "rr",
@@ -3139,7 +3138,7 @@
     "2026-12-26T23:15:00Z"
    ],
    "until": "2026-12-28T07:00:00Z",
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "free": false,
    "access": {
     "track": {
@@ -3203,7 +3202,7 @@
     "2026-12-26T22:30:00Z"
    ],
    "until": "2026-12-28T07:00:00Z",
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "free": false,
    "access": {
     "track": {
@@ -3272,7 +3271,7 @@
     "2026-12-26T21:00:00Z"
    ],
    "until": "2026-12-28T07:00:00Z",
-   "lastSeen": "2026-12-25T22:41:29Z",
+   "lastSeen": "2026-12-25T22:46:32Z",
    "free": false,
    "access": {
     "track": {
@@ -3339,7 +3338,7 @@
    "url": "https://lowfuelmotorsport.com/series/stw-s24",
    "week": 12,
    "event": true,
-   "lastSeen": "2026-12-25T22:41:29Z"
+   "lastSeen": "2026-12-25T22:46:32Z"
   }
  ]
 }
