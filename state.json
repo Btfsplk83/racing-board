@@ -5943,7 +5943,7 @@
    "game": "acevo",
    "id": "acevo-gp-evo-red-bull-ring-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-26T16:47:56Z",
+   "lastSeen": "2026-12-26T17:03:01Z",
    "starts": [
     "2026-12-23T17:45:00Z",
     "2026-12-23T19:45:00Z",
@@ -5979,7 +5979,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-circuit-of-the-americas-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-26T16:47:56Z",
+   "lastSeen": "2026-12-26T17:03:01Z",
    "starts": [
     "2026-12-23T17:30:00Z",
     "2026-12-23T18:00:00Z",
@@ -6120,7 +6120,8 @@
     "2026-12-26T16:00:00Z",
     "2026-12-26T16:30:00Z",
     "2026-12-26T17:00:00Z",
-    "2026-12-26T17:30:00Z"
+    "2026-12-26T17:30:00Z",
+    "2026-12-26T18:00:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Circuit Of The Americas - GP",
@@ -6171,16 +6172,16 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-sebring-international-raceway-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-26T16:47:56Z",
+   "lastSeen": "2026-12-26T17:03:01Z",
    "starts": [
-    "2026-12-23T17:00:00Z",
     "2026-12-23T20:00:00Z",
     "2026-12-25T14:00:00Z",
     "2026-12-25T17:00:00Z",
     "2026-12-25T20:00:00Z",
     "2026-12-26T14:00:00Z",
     "2026-12-26T17:00:00Z",
-    "2026-12-26T20:00:00Z"
+    "2026-12-26T20:00:00Z",
+    "2026-12-27T14:00:00Z"
    ],
    "title": "Mini Enduro",
    "track": "Sebring International Raceway - GP",
@@ -6197,7 +6198,7 @@
    "game": "acevo",
    "id": "acevo-racing-legends-brands-hatch-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-26T16:47:56Z",
+   "lastSeen": "2026-12-26T17:03:01Z",
    "starts": [
     "2026-12-24T01:45:00Z",
     "2026-12-24T03:45:00Z",
@@ -6254,7 +6255,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-26T16:47:56Z",
+   "lastSeen": "2026-12-26T17:03:01Z",
    "starts": [
     "2026-12-23T17:45:00Z",
     "2026-12-23T18:15:00Z",
@@ -6430,7 +6431,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-26T16:47:56Z",
+   "lastSeen": "2026-12-26T17:03:01Z",
    "starts": [
     "2026-12-23T18:30:00Z",
     "2026-12-23T20:30:00Z",
@@ -7865,7 +7866,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-23T17:00:00Z",
     "2026-12-23T19:00:00Z",
     "2026-12-23T21:00:00Z",
     "2026-12-24T01:00:00Z",
@@ -7922,9 +7922,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-26T16:47:56Z",
+   "checked": "2026-12-26T17:03:01Z",
    "found": 6,
-   "lastOk": "2026-12-26T16:47:56Z",
+   "lastOk": "2026-12-26T17:03:01Z",
    "ok": true
   },
   "ams2": {
@@ -7940,10 +7940,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-26T16:47:56Z",
+   "checked": "2026-12-26T17:03:01Z",
    "feedUpdated": "2026-12-26T15:32:23Z",
    "found": 7,
-   "lastOk": "2026-12-26T16:47:56Z",
+   "lastOk": "2026-12-26T17:03:01Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-26T16:47:56Z",
@@ -7956,6 +7956,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-26T16:47:56Z",
+ "updated": "2026-12-26T17:03:01Z",
  "version": 1
 }
