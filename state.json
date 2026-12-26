@@ -5942,9 +5942,8 @@
    "game": "acevo",
    "id": "acevo-gp-evo-red-bull-ring-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-26T11:33:29Z",
+   "lastSeen": "2026-12-26T11:48:36Z",
    "starts": [
-    "2026-12-23T11:45:00Z",
     "2026-12-23T13:45:00Z",
     "2026-12-23T15:45:00Z",
     "2026-12-23T17:45:00Z",
@@ -5981,7 +5980,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-circuit-of-the-americas-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-26T11:33:29Z",
+   "lastSeen": "2026-12-26T11:48:36Z",
    "starts": [
     "2026-12-23T12:00:00Z",
     "2026-12-23T12:30:00Z",
@@ -6173,7 +6172,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-sebring-international-raceway-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-26T11:33:29Z",
+   "lastSeen": "2026-12-26T11:48:36Z",
    "starts": [
     "2026-12-23T14:00:00Z",
     "2026-12-23T17:00:00Z",
@@ -6199,7 +6198,7 @@
    "game": "acevo",
    "id": "acevo-racing-legends-brands-hatch-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-26T11:33:29Z",
+   "lastSeen": "2026-12-26T11:48:36Z",
    "starts": [
     "2026-12-24T01:45:00Z",
     "2026-12-24T03:45:00Z",
@@ -6219,7 +6218,8 @@
     "2026-12-26T07:45:00Z",
     "2026-12-26T09:45:00Z",
     "2026-12-26T11:45:00Z",
-    "2026-12-26T13:45:00Z"
+    "2026-12-26T13:45:00Z",
+    "2026-12-26T15:45:00Z"
    ],
    "title": "Racing Legends",
    "track": "Brands Hatch - GP",
@@ -6253,9 +6253,8 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-26T11:33:29Z",
+   "lastSeen": "2026-12-26T11:48:36Z",
    "starts": [
-    "2026-12-23T11:45:00Z",
     "2026-12-23T12:15:00Z",
     "2026-12-23T12:45:00Z",
     "2026-12-23T13:15:00Z",
@@ -6395,7 +6394,8 @@
     "2026-12-26T10:45:00Z",
     "2026-12-26T11:15:00Z",
     "2026-12-26T11:45:00Z",
-    "2026-12-26T12:15:00Z"
+    "2026-12-26T12:15:00Z",
+    "2026-12-26T12:45:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Donington Park - GP",
@@ -6429,7 +6429,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-26T11:33:29Z",
+   "lastSeen": "2026-12-26T11:48:36Z",
    "starts": [
     "2026-12-23T12:30:00Z",
     "2026-12-23T14:30:00Z",
@@ -7752,7 +7752,6 @@
    "practiceMin": 5,
    "servers": 2,
    "starts": [
-    "2026-12-23T11:45:00Z",
     "2026-12-23T12:45:00Z",
     "2026-12-23T13:45:00Z",
     "2026-12-23T14:45:00Z",
@@ -7897,9 +7896,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-26T11:33:29Z",
+   "checked": "2026-12-26T11:48:36Z",
    "found": 6,
-   "lastOk": "2026-12-26T11:33:29Z",
+   "lastOk": "2026-12-26T11:48:36Z",
    "ok": true
   },
   "ams2": {
@@ -7915,10 +7914,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-26T11:43:31Z",
+   "checked": "2026-12-26T11:48:36Z",
    "feedUpdated": "2026-12-26T10:32:10Z",
    "found": 7,
-   "lastOk": "2026-12-26T11:43:31Z",
+   "lastOk": "2026-12-26T11:48:36Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-26T11:43:31Z",
@@ -7932,6 +7931,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-26T11:43:31Z",
+ "updated": "2026-12-26T11:48:36Z",
  "version": 1
 }
