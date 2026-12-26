@@ -5942,7 +5942,7 @@
    "game": "acevo",
    "id": "acevo-gp-evo-red-bull-ring-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-26T10:17:57Z",
+   "lastSeen": "2026-12-26T10:33:00Z",
    "starts": [
     "2026-12-23T11:45:00Z",
     "2026-12-23T13:45:00Z",
@@ -5981,9 +5981,8 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-circuit-of-the-americas-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-26T10:17:57Z",
+   "lastSeen": "2026-12-26T10:33:00Z",
    "starts": [
-    "2026-12-23T10:30:00Z",
     "2026-12-23T11:00:00Z",
     "2026-12-23T11:30:00Z",
     "2026-12-23T12:00:00Z",
@@ -6122,7 +6121,8 @@
     "2026-12-26T09:30:00Z",
     "2026-12-26T10:00:00Z",
     "2026-12-26T10:30:00Z",
-    "2026-12-26T11:00:00Z"
+    "2026-12-26T11:00:00Z",
+    "2026-12-26T11:30:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Circuit Of The Americas - GP",
@@ -6173,7 +6173,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-sebring-international-raceway-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-26T10:17:57Z",
+   "lastSeen": "2026-12-26T10:33:00Z",
    "starts": [
     "2026-12-23T14:00:00Z",
     "2026-12-23T17:00:00Z",
@@ -6199,7 +6199,7 @@
    "game": "acevo",
    "id": "acevo-racing-legends-brands-hatch-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-26T10:17:57Z",
+   "lastSeen": "2026-12-26T10:33:00Z",
    "starts": [
     "2026-12-24T01:45:00Z",
     "2026-12-24T03:45:00Z",
@@ -6253,7 +6253,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-26T10:17:57Z",
+   "lastSeen": "2026-12-26T10:33:00Z",
    "starts": [
     "2026-12-23T10:45:00Z",
     "2026-12-23T11:15:00Z",
@@ -6429,9 +6429,8 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-26T10:17:57Z",
+   "lastSeen": "2026-12-26T10:33:00Z",
    "starts": [
-    "2026-12-23T10:30:00Z",
     "2026-12-23T12:30:00Z",
     "2026-12-23T14:30:00Z",
     "2026-12-23T16:30:00Z",
@@ -6468,7 +6467,8 @@
     "2026-12-26T06:30:00Z",
     "2026-12-26T08:30:00Z",
     "2026-12-26T10:30:00Z",
-    "2026-12-26T12:30:00Z"
+    "2026-12-26T12:30:00Z",
+    "2026-12-26T14:30:00Z"
    ],
    "title": "The Ring",
    "track": "Nurburgring - 24h",
@@ -6835,7 +6835,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-23T10:30:00Z",
     "2026-12-23T12:30:00Z",
     "2026-12-23T14:30:00Z",
     "2026-12-23T18:30:00Z",
@@ -7870,9 +7869,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-26T10:17:57Z",
+   "checked": "2026-12-26T10:33:00Z",
    "found": 6,
-   "lastOk": "2026-12-26T10:17:57Z",
+   "lastOk": "2026-12-26T10:33:00Z",
    "ok": true
   },
   "ams2": {
@@ -7888,10 +7887,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-26T10:17:57Z",
+   "checked": "2026-12-26T10:33:00Z",
    "feedUpdated": "2026-12-26T09:32:07Z",
    "found": 7,
-   "lastOk": "2026-12-26T10:17:57Z",
+   "lastOk": "2026-12-26T10:33:00Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-26T10:12:45Z",
@@ -7908,6 +7907,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-26T10:17:57Z",
+ "updated": "2026-12-26T10:33:00Z",
  "version": 1
 }
