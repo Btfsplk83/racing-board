@@ -299,8 +299,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-26T07:11:06Z",
-  "lastOk": "2026-12-26T07:11:06Z",
+  "fetched": "2026-12-26T07:41:38Z",
+  "lastOk": "2026-12-26T07:41:38Z",
   "rows": [
    {
     "cars": [
@@ -2050,10 +2050,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-26T07:40:00Z",
      "2026-12-26T09:40:00Z",
      "2026-12-26T11:40:00Z",
-     "2026-12-26T13:40:00Z"
+     "2026-12-26T13:40:00Z",
+     "2026-12-26T15:40:00Z"
     ],
     "title": "TCR Cup",
     "track": "Suzuka (noDRS)",
@@ -2111,10 +2111,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-26T07:40:00Z",
      "2026-12-26T09:40:00Z",
      "2026-12-26T11:40:00Z",
-     "2026-12-26T13:40:00Z"
+     "2026-12-26T13:40:00Z",
+     "2026-12-26T15:40:00Z"
     ],
     "title": "Daytona Prototypes",
     "track": "Paul Ricard LFM Rolling Start",
@@ -5848,7 +5848,7 @@
   "Mantorp Park - Short Circuit": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2026-12-26T05:40:28Z"
+   "seen": "2026-12-26T07:41:38Z"
   },
   "Mid-Ohio Sports Car Course - Chicane": {
    "practiceMin": 5,
@@ -7212,17 +7212,17 @@
    "firstSeen": "2026-12-21T07:42:33Z",
    "game": "rr",
    "id": "rr-mantorp-park-short-circuit",
-   "lastSeen": "2026-12-26T05:40:28Z",
+   "lastSeen": "2026-12-26T07:41:38Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
-     "13394": "2026-12-26T05:40:28Z"
+     "13394": "2026-12-26T07:41:38Z"
     },
     "cars": {
-     "Alpine A110 Cup": "2026-12-26T05:40:28Z"
+     "Alpine A110 Cup": "2026-12-26T07:41:38Z"
     },
     "classes": {
-     "Alpine A110 Cup": "2026-12-26T05:40:28Z"
+     "Alpine A110 Cup": "2026-12-26T07:41:38Z"
     }
    },
    "practiceMin": 5,
@@ -7254,7 +7254,8 @@
     "2026-12-25T23:30:00Z",
     "2026-12-26T01:30:00Z",
     "2026-12-26T03:30:00Z",
-    "2026-12-26T05:30:00Z"
+    "2026-12-26T05:30:00Z",
+    "2026-12-26T07:30:00Z"
    ],
    "title": "Alpine A110 Cup",
    "track": "Mantorp Park - Short Circuit",
@@ -7991,28 +7992,28 @@
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-26T07:11:06Z",
+   "checked": "2026-12-26T07:41:38Z",
    "found": 37,
-   "lastOk": "2026-12-26T07:11:06Z",
+   "lastOk": "2026-12-26T07:41:38Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-26T07:31:35Z",
+   "checked": "2026-12-26T07:41:38Z",
    "feedUpdated": "2026-12-26T06:31:59Z",
    "found": 7,
-   "lastOk": "2026-12-26T07:31:35Z",
+   "lastOk": "2026-12-26T07:41:38Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-26T07:11:06Z",
+    "checked": "2026-12-26T07:41:38Z",
     "found": 1,
     "leadSec": {
-     "Daytona International Speedway - Road Course": 254
+     "Mantorp Park - Short Circuit": 254
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-26T07:31:35Z",
+ "updated": "2026-12-26T07:41:38Z",
  "version": 1
 }
