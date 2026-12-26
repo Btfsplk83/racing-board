@@ -5975,7 +5975,7 @@
    "game": "acevo",
    "id": "acevo-gp-evo-red-bull-ring-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-26T02:44:03Z",
+   "lastSeen": "2026-12-26T02:59:07Z",
    "starts": [
     "2026-12-23T09:45:00Z",
     "2026-12-23T11:45:00Z",
@@ -6015,7 +6015,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-circuit-of-the-americas-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-26T02:44:03Z",
+   "lastSeen": "2026-12-26T02:59:07Z",
    "starts": [
     "2026-12-23T09:00:00Z",
     "2026-12-23T09:30:00Z",
@@ -6195,7 +6195,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-sebring-international-raceway-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-26T02:44:03Z",
+   "lastSeen": "2026-12-26T02:59:07Z",
    "starts": [
     "2026-12-23T14:00:00Z",
     "2026-12-23T17:00:00Z",
@@ -6221,7 +6221,7 @@
    "game": "acevo",
    "id": "acevo-racing-legends-brands-hatch-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-26T02:44:03Z",
+   "lastSeen": "2026-12-26T02:59:07Z",
    "starts": [
     "2026-12-24T01:45:00Z",
     "2026-12-24T03:45:00Z",
@@ -6271,7 +6271,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-26T02:44:03Z",
+   "lastSeen": "2026-12-26T02:59:07Z",
    "starts": [
     "2026-12-23T09:15:00Z",
     "2026-12-23T09:45:00Z",
@@ -6400,7 +6400,8 @@
     "2026-12-26T01:45:00Z",
     "2026-12-26T02:15:00Z",
     "2026-12-26T02:45:00Z",
-    "2026-12-26T03:15:00Z"
+    "2026-12-26T03:15:00Z",
+    "2026-12-26T03:45:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Donington Park - GP",
@@ -6434,7 +6435,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-26T02:44:03Z",
+   "lastSeen": "2026-12-26T02:59:07Z",
    "starts": [
     "2026-12-23T10:30:00Z",
     "2026-12-23T12:30:00Z",
@@ -7791,7 +7792,6 @@
    "practiceMin": 5,
    "servers": 2,
    "starts": [
-    "2026-12-23T02:45:00Z",
     "2026-12-23T03:45:00Z",
     "2026-12-23T04:45:00Z",
     "2026-12-23T05:45:00Z",
@@ -7976,9 +7976,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-26T02:44:03Z",
+   "checked": "2026-12-26T02:59:07Z",
    "found": 6,
-   "lastOk": "2026-12-26T02:44:03Z",
+   "lastOk": "2026-12-26T02:59:07Z",
    "ok": true
   },
   "ams2": {
@@ -7994,10 +7994,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-26T02:49:05Z",
+   "checked": "2026-12-26T02:59:07Z",
    "feedUpdated": "2026-12-26T01:31:46Z",
    "found": 7,
-   "lastOk": "2026-12-26T02:49:05Z",
+   "lastOk": "2026-12-26T02:59:07Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-26T02:38:59Z",
@@ -8013,6 +8013,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-26T02:49:05Z",
+ "updated": "2026-12-26T02:59:07Z",
  "version": 1
 }
