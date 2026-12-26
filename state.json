@@ -299,8 +299,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-26T06:10:38Z",
-  "lastOk": "2026-12-26T06:10:38Z",
+  "fetched": "2026-12-26T06:40:54Z",
+  "lastOk": "2026-12-26T06:40:54Z",
   "rows": [
    {
     "cars": [
@@ -1914,10 +1914,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-26T06:20:00Z",
      "2026-12-26T08:20:00Z",
      "2026-12-26T10:20:00Z",
-     "2026-12-26T12:20:00Z"
+     "2026-12-26T12:20:00Z",
+     "2026-12-26T14:20:00Z"
     ],
     "title": "Open Wheel Championship",
     "track": "Barcelona Moto 2023 (noDRS)",
@@ -1980,10 +1980,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-26T06:20:00Z",
      "2026-12-26T08:20:00Z",
      "2026-12-26T10:20:00Z",
-     "2026-12-26T12:20:00Z"
+     "2026-12-26T12:20:00Z",
+     "2026-12-26T14:20:00Z"
     ],
     "title": "Mazda Cup",
     "track": "Charade",
@@ -5813,7 +5813,7 @@
   "Circuit Zandvoort - Modern - Grand Prix": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2026-12-26T04:40:02Z"
+   "seen": "2026-12-26T06:40:54Z"
   },
   "Circuit Zolder - Grand Prix": {
    "practiceMin": 5,
@@ -6854,17 +6854,17 @@
    "firstSeen": "2026-12-21T08:43:10Z",
    "game": "rr",
    "id": "rr-circuit-zandvoort-modern-grand-prix",
-   "lastSeen": "2026-12-26T04:40:02Z",
+   "lastSeen": "2026-12-26T06:40:54Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
-     "5051": "2026-12-26T04:40:02Z"
+     "5051": "2026-12-26T06:40:54Z"
     },
     "cars": {
-     "Tatuus F4": "2026-12-26T04:40:02Z"
+     "Tatuus F4": "2026-12-26T06:40:54Z"
     },
     "classes": {
-     "Tatuus F4 Cup": "2026-12-26T04:40:02Z"
+     "Tatuus F4 Cup": "2026-12-26T06:40:54Z"
     }
    },
    "practiceMin": 5,
@@ -6896,7 +6896,8 @@
     "2026-12-25T22:30:00Z",
     "2026-12-26T00:30:00Z",
     "2026-12-26T02:30:00Z",
-    "2026-12-26T04:30:00Z"
+    "2026-12-26T04:30:00Z",
+    "2026-12-26T06:30:00Z"
    ],
    "title": "Tatuus F4 Cup",
    "track": "Circuit Zandvoort - Modern - Grand Prix",
@@ -7993,28 +7994,28 @@
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-26T06:10:38Z",
+   "checked": "2026-12-26T06:40:54Z",
    "found": 37,
-   "lastOk": "2026-12-26T06:10:38Z",
+   "lastOk": "2026-12-26T06:40:54Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-26T06:30:52Z",
+   "checked": "2026-12-26T06:40:54Z",
    "feedUpdated": "2026-12-26T05:31:56Z",
    "found": 7,
-   "lastOk": "2026-12-26T06:30:52Z",
+   "lastOk": "2026-12-26T06:40:54Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-26T06:10:38Z",
+    "checked": "2026-12-26T06:40:54Z",
     "found": 1,
     "leadSec": {
-     "Daytona International Speedway - Road Course": 254
+     "Circuit Zandvoort - Modern - Grand Prix": 254
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-26T06:30:52Z",
+ "updated": "2026-12-26T06:40:54Z",
  "version": 1
 }
