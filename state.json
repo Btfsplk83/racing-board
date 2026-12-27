@@ -5853,7 +5853,7 @@
    "game": "acevo",
    "id": "acevo-gp-evo-red-bull-ring-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-27T23:34:21Z",
+   "lastSeen": "2026-12-27T23:49:41Z",
    "starts": [
     "2026-12-25T01:45:00Z",
     "2026-12-25T03:45:00Z",
@@ -5879,7 +5879,8 @@
     "2026-12-27T19:45:00Z",
     "2026-12-27T21:45:00Z",
     "2026-12-27T23:45:00Z",
-    "2026-12-28T01:45:00Z"
+    "2026-12-28T01:45:00Z",
+    "2026-12-28T03:45:00Z"
    ],
    "title": "GP EVO",
    "track": "Red Bull Ring - GP",
@@ -5896,7 +5897,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-circuit-of-the-americas-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-27T23:34:21Z",
+   "lastSeen": "2026-12-27T23:49:41Z",
    "starts": [
     "2026-12-25T00:00:00Z",
     "2026-12-25T00:30:00Z",
@@ -6120,7 +6121,6 @@
    "kind": "Daily Race",
    "lastSeen": "2026-12-26T23:36:43Z",
    "starts": [
-    "2026-12-24T23:45:00Z",
     "2026-12-26T01:45:00Z",
     "2026-12-26T03:45:00Z",
     "2026-12-26T05:45:00Z",
@@ -6138,23 +6138,6 @@
    "track": "Brands Hatch - GP",
    "url": "https://acevo.gg/events/30593"
   },
-  "acevo-road-car-cup-imola-gp": {
-   "classes": [
-    "Road Cars"
-   ],
-   "durationMin": 35,
-   "firstSeen": "2026-12-14T17:33:17Z",
-   "format": "P 2 min \u00b7 Q 8 min \u00b7 R 25 min",
-   "free": true,
-   "game": "acevo",
-   "id": "acevo-road-car-cup-imola-gp",
-   "kind": "Daily Race",
-   "lastSeen": "2026-12-19T23:40:43Z",
-   "starts": [],
-   "title": "Road Car Cup",
-   "track": "Imola - GP",
-   "url": "https://acevo.gg/events/30257"
-  },
   "acevo-roadster-challenge-donington-park-gp": {
    "classes": [
     "Mazda MX-5 Cup"
@@ -6166,9 +6149,8 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-27T23:34:21Z",
+   "lastSeen": "2026-12-27T23:49:41Z",
    "starts": [
-    "2026-12-24T23:45:00Z",
     "2026-12-25T00:15:00Z",
     "2026-12-25T00:45:00Z",
     "2026-12-25T01:15:00Z",
@@ -6311,7 +6293,8 @@
     "2026-12-27T22:45:00Z",
     "2026-12-27T23:15:00Z",
     "2026-12-27T23:45:00Z",
-    "2026-12-28T00:15:00Z"
+    "2026-12-28T00:15:00Z",
+    "2026-12-28T00:45:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Donington Park - GP",
@@ -6345,7 +6328,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-27T23:34:21Z",
+   "lastSeen": "2026-12-27T23:49:41Z",
    "starts": [
     "2026-12-25T00:30:00Z",
     "2026-12-25T02:30:00Z",
@@ -7736,7 +7719,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-24T23:45:00Z",
     "2026-12-25T00:45:00Z",
     "2026-12-25T02:45:00Z",
     "2026-12-25T03:45:00Z",
@@ -7938,9 +7920,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-27T23:34:21Z",
+   "checked": "2026-12-27T23:49:41Z",
    "found": 4,
-   "lastOk": "2026-12-27T23:34:21Z",
+   "lastOk": "2026-12-27T23:49:41Z",
    "ok": true
   },
   "ams2": {
@@ -7956,10 +7938,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-27T23:34:21Z",
+   "checked": "2026-12-27T23:49:41Z",
    "feedUpdated": "2026-12-27T23:33:50Z",
    "found": 7,
-   "lastOk": "2026-12-27T23:34:21Z",
+   "lastOk": "2026-12-27T23:49:41Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-27T23:34:21Z",
@@ -7973,6 +7955,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-27T23:34:21Z",
+ "updated": "2026-12-27T23:49:41Z",
  "version": 1
 }
