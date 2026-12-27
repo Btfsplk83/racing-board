@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-12-27T13:29:02Z",
-  "lastOk": "2026-12-27T13:29:02Z",
+  "fetched": "2026-12-27T14:29:34Z",
+  "lastOk": "2026-12-27T14:29:34Z",
   "rows": [
    {
     "classes": [
@@ -266,8 +266,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-27T13:59:23Z",
-  "lastOk": "2026-12-27T13:59:23Z",
+  "fetched": "2026-12-27T14:29:34Z",
+  "lastOk": "2026-12-27T14:29:34Z",
   "rows": [
    {
     "cars": [
@@ -1799,10 +1799,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-27T14:20:00Z",
      "2026-12-27T16:20:00Z",
      "2026-12-27T18:20:00Z",
-     "2026-12-27T20:20:00Z"
+     "2026-12-27T20:20:00Z",
+     "2026-12-27T22:20:00Z"
     ],
     "title": "Open Wheel Championship",
     "track": "Barcelona Moto 2023 (noDRS)",
@@ -1865,10 +1865,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-27T14:20:00Z",
      "2026-12-27T16:20:00Z",
      "2026-12-27T18:20:00Z",
-     "2026-12-27T20:20:00Z"
+     "2026-12-27T20:20:00Z",
+     "2026-12-27T22:20:00Z"
     ],
     "title": "Mazda Cup",
     "track": "Charade",
@@ -2164,8 +2164,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-12-27T12:33:20Z",
-  "fetched": "2026-12-27T13:29:02Z",
+  "feedUpdated": "2026-12-27T13:33:23Z",
+  "fetched": "2026-12-27T14:29:34Z",
   "series": [
    {
     "anchors": [
@@ -5700,12 +5700,12 @@
   "Circuit Zandvoort - Modern - Grand Prix": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2026-12-27T12:28:32Z"
+   "seen": "2026-12-27T14:29:34Z"
   },
   "Circuit Zolder - Grand Prix": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2026-12-27T13:29:02Z"
+   "seen": "2026-12-27T14:29:34Z"
   },
   "Circuit de Spa-Francorchamps - Modern - Grand Prix": {
    "practiceMin": 10,
@@ -5862,7 +5862,7 @@
    "game": "acevo",
    "id": "acevo-gp-evo-red-bull-ring-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-27T14:14:30Z",
+   "lastSeen": "2026-12-27T14:29:34Z",
    "starts": [
     "2026-12-25T01:45:00Z",
     "2026-12-25T03:45:00Z",
@@ -5901,7 +5901,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-circuit-of-the-americas-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-27T14:14:30Z",
+   "lastSeen": "2026-12-27T14:29:34Z",
    "starts": [
     "2026-12-24T14:30:00Z",
     "2026-12-24T15:00:00Z",
@@ -6044,7 +6044,8 @@
     "2026-12-27T13:30:00Z",
     "2026-12-27T14:00:00Z",
     "2026-12-27T14:30:00Z",
-    "2026-12-27T15:00:00Z"
+    "2026-12-27T15:00:00Z",
+    "2026-12-27T15:30:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Circuit Of The Americas - GP",
@@ -6095,7 +6096,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-sebring-international-raceway-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-27T14:14:30Z",
+   "lastSeen": "2026-12-27T14:29:34Z",
    "starts": [
     "2026-12-25T14:00:00Z",
     "2026-12-25T17:00:00Z",
@@ -6174,9 +6175,8 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-27T14:14:30Z",
+   "lastSeen": "2026-12-27T14:29:34Z",
    "starts": [
-    "2026-12-24T14:15:00Z",
     "2026-12-24T14:45:00Z",
     "2026-12-24T15:15:00Z",
     "2026-12-24T15:45:00Z",
@@ -6352,7 +6352,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-27T14:14:30Z",
+   "lastSeen": "2026-12-27T14:29:34Z",
    "starts": [
     "2026-12-24T14:30:00Z",
     "2026-12-24T16:30:00Z",
@@ -6391,7 +6391,8 @@
     "2026-12-27T10:30:00Z",
     "2026-12-27T12:30:00Z",
     "2026-12-27T14:30:00Z",
-    "2026-12-27T16:30:00Z"
+    "2026-12-27T16:30:00Z",
+    "2026-12-27T18:30:00Z"
    ],
    "title": "The Ring",
    "track": "Nurburgring - 24h",
@@ -6725,17 +6726,17 @@
    "firstSeen": "2026-12-21T08:43:10Z",
    "game": "rr",
    "id": "rr-circuit-zandvoort-modern-grand-prix",
-   "lastSeen": "2026-12-27T12:28:32Z",
+   "lastSeen": "2026-12-27T14:29:34Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
-     "5051": "2026-12-27T12:28:32Z"
+     "5051": "2026-12-27T14:29:34Z"
     },
     "cars": {
-     "Tatuus F4": "2026-12-27T12:28:32Z"
+     "Tatuus F4": "2026-12-27T14:29:34Z"
     },
     "classes": {
-     "Tatuus F4 Cup": "2026-12-27T12:28:32Z"
+     "Tatuus F4 Cup": "2026-12-27T14:29:34Z"
     }
    },
    "practiceMin": 5,
@@ -6765,7 +6766,8 @@
     "2026-12-26T22:30:00Z",
     "2026-12-27T00:30:00Z",
     "2026-12-27T10:30:00Z",
-    "2026-12-27T12:30:00Z"
+    "2026-12-27T12:30:00Z",
+    "2026-12-27T14:30:00Z"
    ],
    "title": "Tatuus F4 Cup",
    "track": "Circuit Zandvoort - Modern - Grand Prix",
@@ -6805,41 +6807,41 @@
    "firstSeen": "2026-12-21T07:11:55Z",
    "game": "rr",
    "id": "rr-circuit-zolder-grand-prix",
-   "lastSeen": "2026-12-27T13:29:02Z",
+   "lastSeen": "2026-12-27T14:29:34Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
-     "12556": "2026-12-27T13:29:02Z",
-     "12561": "2026-12-27T13:29:02Z",
-     "12652": "2026-12-27T13:29:02Z",
-     "12829": "2026-12-27T13:29:02Z",
-     "13049": "2026-12-27T13:29:02Z",
-     "13065": "2026-12-27T13:29:02Z",
-     "13183": "2026-12-27T13:29:02Z",
-     "13539": "2026-12-27T13:29:02Z",
+     "12556": "2026-12-27T14:29:34Z",
+     "12561": "2026-12-27T14:29:34Z",
+     "12652": "2026-12-27T14:29:34Z",
+     "12829": "2026-12-27T14:29:34Z",
+     "13049": "2026-12-27T14:29:34Z",
+     "13065": "2026-12-27T14:29:34Z",
+     "13183": "2026-12-27T14:29:34Z",
+     "13539": "2026-12-27T14:29:34Z",
      "13548": "2026-12-27T13:29:02Z",
-     "14155": "2026-12-27T13:29:02Z",
-     "8645": "2026-12-27T13:29:02Z"
+     "14155": "2026-12-27T14:29:34Z",
+     "8645": "2026-12-27T14:29:34Z"
     },
     "cars": {
-     "Alfa Romeo 156 Super Touring": "2026-12-27T13:29:02Z",
-     "Audi A4 Super Touring 1995": "2026-12-27T13:29:02Z",
-     "BMW 320i E36 Super Touring": "2026-12-27T13:29:02Z",
+     "Alfa Romeo 156 Super Touring": "2026-12-27T14:29:34Z",
+     "Audi A4 Super Touring 1995": "2026-12-27T14:29:34Z",
+     "BMW 320i E36 Super Touring": "2026-12-27T14:29:34Z",
      "Ford Mondeo Super Touring": "2026-12-27T13:29:02Z",
-     "Honda Accord Super Touring": "2026-12-27T13:29:02Z",
-     "Katsura ST2000": "2026-12-27T13:29:02Z",
-     "Opel Vectra Super Touring": "2026-12-27T13:29:02Z",
-     "Peugeot 406 Super Touring 1998": "2026-12-27T13:29:02Z",
-     "Renault Laguna Super Touring": "2026-12-27T13:29:02Z",
-     "Volvo 850 Super Touring": "2026-12-27T13:29:02Z",
-     "Volvo S40 Super Touring": "2026-12-27T13:29:02Z"
+     "Honda Accord Super Touring": "2026-12-27T14:29:34Z",
+     "Katsura ST2000": "2026-12-27T14:29:34Z",
+     "Opel Vectra Super Touring": "2026-12-27T14:29:34Z",
+     "Peugeot 406 Super Touring 1998": "2026-12-27T14:29:34Z",
+     "Renault Laguna Super Touring": "2026-12-27T14:29:34Z",
+     "Volvo 850 Super Touring": "2026-12-27T14:29:34Z",
+     "Volvo S40 Super Touring": "2026-12-27T14:29:34Z"
     },
     "classes": {
-     "Super Touring": "2026-12-27T13:29:02Z"
+     "Super Touring": "2026-12-27T14:29:34Z"
     }
    },
    "practiceMin": 5,
-   "servers": 3,
+   "servers": 4,
    "starts": [
     "2026-12-24T19:15:00Z",
     "2026-12-24T20:15:00Z",
@@ -6892,7 +6894,8 @@
     "2026-12-27T10:15:00Z",
     "2026-12-27T11:15:00Z",
     "2026-12-27T12:15:00Z",
-    "2026-12-27T13:15:00Z"
+    "2026-12-27T13:15:00Z",
+    "2026-12-27T14:15:00Z"
    ],
    "title": "Super Touring",
    "track": "Circuit Zolder - Grand Prix",
@@ -7855,41 +7858,41 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-27T14:14:30Z",
+   "checked": "2026-12-27T14:29:34Z",
    "found": 5,
-   "lastOk": "2026-12-27T14:14:30Z",
+   "lastOk": "2026-12-27T14:29:34Z",
    "ok": true
   },
   "ams2": {
-   "checked": "2026-12-27T13:29:02Z",
+   "checked": "2026-12-27T14:29:34Z",
    "found": 6,
-   "lastOk": "2026-12-27T13:29:02Z",
+   "lastOk": "2026-12-27T14:29:34Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-27T13:59:23Z",
+   "checked": "2026-12-27T14:29:34Z",
    "found": 36,
-   "lastOk": "2026-12-27T13:59:23Z",
+   "lastOk": "2026-12-27T14:29:34Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-27T14:19:32Z",
-   "feedUpdated": "2026-12-27T12:33:20Z",
+   "checked": "2026-12-27T14:29:34Z",
+   "feedUpdated": "2026-12-27T13:33:23Z",
    "found": 7,
-   "lastOk": "2026-12-27T14:19:32Z",
+   "lastOk": "2026-12-27T14:29:34Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-27T13:59:23Z",
+    "checked": "2026-12-27T14:29:34Z",
     "found": 2,
     "leadSec": {
-     "Daytona International Speedway - Road Course": 254,
-     "Sachsenring - Grand Prix": 254
+     "Circuit Zandvoort - Modern - Grand Prix": 254,
+     "Circuit Zolder - Grand Prix": 254
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-27T14:19:32Z",
+ "updated": "2026-12-27T14:29:34Z",
  "version": 1
 }
