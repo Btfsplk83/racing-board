@@ -266,8 +266,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-28T07:39:55Z",
-  "lastOk": "2026-12-28T07:39:55Z",
+  "fetched": "2026-12-28T08:10:21Z",
+  "lastOk": "2026-12-28T08:10:21Z",
   "rows": [
    {
     "cars": [
@@ -1926,10 +1926,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-28T07:40:00Z",
      "2026-12-28T09:40:00Z",
      "2026-12-28T11:40:00Z",
-     "2026-12-28T13:40:00Z"
+     "2026-12-28T13:40:00Z",
+     "2026-12-28T15:40:00Z"
     ],
     "title": "TCR Cup",
     "track": "Sebring LFM (Standing)",
@@ -1987,10 +1987,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-28T07:40:00Z",
      "2026-12-28T09:40:00Z",
      "2026-12-28T11:40:00Z",
-     "2026-12-28T13:40:00Z"
+     "2026-12-28T13:40:00Z",
+     "2026-12-28T15:40:00Z"
     ],
     "title": "Daytona Prototypes",
     "track": "Montreal LFM Rolling Start",
@@ -5740,8 +5740,8 @@
   },
   "Mount Panorama Circuit - Mount Panorama": {
    "practiceMin": 5,
-   "sec": 254,
-   "seen": "2026-12-28T07:09:41Z"
+   "sec": 242,
+   "seen": "2026-12-28T08:10:21Z"
   },
   "N\u00fcrburgring - Grand Prix - Sprint Fast Chicane": {
    "practiceMin": 5,
@@ -5754,9 +5754,9 @@
    "seen": "2026-12-21T02:08:55Z"
   },
   "N\u00fcrburgring - Nordschleife - NLS": {
-   "practiceMin": 10,
-   "sec": 244,
-   "seen": "2026-12-28T02:06:02Z"
+   "practiceMin": 5,
+   "sec": 254,
+   "seen": "2026-12-28T08:10:21Z"
   },
   "N\u00fcrburgring - Nordschleife - Nordschleife": {
    "practiceMin": 5,
@@ -5900,9 +5900,8 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-circuit-of-the-americas-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-28T07:55:17Z",
+   "lastSeen": "2026-12-28T08:10:21Z",
    "starts": [
-    "2026-12-25T08:00:00Z",
     "2026-12-25T08:30:00Z",
     "2026-12-25T09:00:00Z",
     "2026-12-25T09:30:00Z",
@@ -6044,7 +6043,8 @@
     "2026-12-28T07:00:00Z",
     "2026-12-28T07:30:00Z",
     "2026-12-28T08:00:00Z",
-    "2026-12-28T08:30:00Z"
+    "2026-12-28T08:30:00Z",
+    "2026-12-28T09:00:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Circuit Of The Americas - GP",
@@ -6152,7 +6152,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-28T07:55:17Z",
+   "lastSeen": "2026-12-28T08:10:21Z",
    "starts": [
     "2026-12-25T08:15:00Z",
     "2026-12-25T08:45:00Z",
@@ -6331,7 +6331,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-28T07:55:17Z",
+   "lastSeen": "2026-12-28T08:10:21Z",
    "starts": [
     "2026-12-25T08:30:00Z",
     "2026-12-25T10:30:00Z",
@@ -7050,7 +7050,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-25T08:00:00Z",
     "2026-12-25T09:00:00Z",
     "2026-12-25T10:00:00Z",
     "2026-12-25T11:00:00Z",
@@ -7180,7 +7179,10 @@
   "rr-mount-panorama-circuit-mount-panorama": {
    "carIds": [
     11536,
+    12090,
+    12405,
     12790,
+    12800,
     13141,
     13164,
     13172,
@@ -7188,16 +7190,19 @@
     13572,
     13594,
     13597,
-    13617
+    13617,
+    13620
    ],
    "cars": [
     "BMW M4 GT3",
     "BMW M4 GT3 DTM",
     "BMW M4 GT3 EVO DTM",
+    "Ferrari 296 GT3",
     "Ferrari 296 GT3 DTM",
     "Lamborghini Temerario GT3 DTM",
     "McLaren 720S GT3 EVO DTM",
     "Mercedes-AMG GT3 2020 DTM",
+    "Porsche 911 GT3 R (992)",
     "Porsche 911 GT3 R (992.2) DTM"
    ],
    "classes": [
@@ -7210,42 +7215,49 @@
    "firstSeen": "2026-12-28T07:09:41Z",
    "game": "rr",
    "id": "rr-mount-panorama-circuit-mount-panorama",
-   "lastSeen": "2026-12-28T07:09:41Z",
-   "leadSec": 254,
+   "lastSeen": "2026-12-28T08:10:21Z",
+   "leadSec": 242,
    "pool": {
     "carIds": {
      "11536": "2026-12-28T07:09:41Z",
+     "12090": "2026-12-28T08:10:21Z",
+     "12405": "2026-12-28T08:10:21Z",
      "12790": "2026-12-28T07:09:41Z",
+     "12800": "2026-12-28T08:10:21Z",
      "13141": "2026-12-28T07:09:41Z",
-     "13164": "2026-12-28T07:09:41Z",
+     "13164": "2026-12-28T08:10:21Z",
      "13172": "2026-12-28T07:09:41Z",
-     "13174": "2026-12-28T07:09:41Z",
-     "13572": "2026-12-28T07:09:41Z",
-     "13594": "2026-12-28T07:09:41Z",
-     "13597": "2026-12-28T07:09:41Z",
-     "13617": "2026-12-28T07:09:41Z"
+     "13174": "2026-12-28T08:10:21Z",
+     "13572": "2026-12-28T08:10:21Z",
+     "13594": "2026-12-28T08:10:21Z",
+     "13597": "2026-12-28T08:10:21Z",
+     "13617": "2026-12-28T08:10:21Z",
+     "13620": "2026-12-28T08:10:21Z"
     },
     "cars": {
      "BMW M4 GT3": "2026-12-28T07:09:41Z",
      "BMW M4 GT3 DTM": "2026-12-28T07:09:41Z",
-     "BMW M4 GT3 EVO DTM": "2026-12-28T07:09:41Z",
+     "BMW M4 GT3 EVO DTM": "2026-12-28T08:10:21Z",
+     "Ferrari 296 GT3": "2026-12-28T08:10:21Z",
      "Ferrari 296 GT3 DTM": "2026-12-28T07:09:41Z",
-     "Lamborghini Temerario GT3 DTM": "2026-12-28T07:09:41Z",
-     "McLaren 720S GT3 EVO DTM": "2026-12-28T07:09:41Z",
-     "Mercedes-AMG GT3 2020 DTM": "2026-12-28T07:09:41Z",
-     "Porsche 911 GT3 R (992.2) DTM": "2026-12-28T07:09:41Z"
+     "Lamborghini Temerario GT3 DTM": "2026-12-28T08:10:21Z",
+     "McLaren 720S GT3 EVO DTM": "2026-12-28T08:10:21Z",
+     "Mercedes-AMG GT3 2020 DTM": "2026-12-28T08:10:21Z",
+     "Porsche 911 GT3 R (992)": "2026-12-28T08:10:21Z",
+     "Porsche 911 GT3 R (992.2) DTM": "2026-12-28T08:10:21Z"
     },
     "classes": {
-     "DTM 2024": "2026-12-28T07:09:41Z",
-     "DTM 2025": "2026-12-28T07:09:41Z",
-     "DTM 2026": "2026-12-28T07:09:41Z",
-     "GTR 3": "2026-12-28T07:09:41Z"
+     "DTM 2024": "2026-12-28T08:10:21Z",
+     "DTM 2025": "2026-12-28T08:10:21Z",
+     "DTM 2026": "2026-12-28T08:10:21Z",
+     "GTR 3": "2026-12-28T08:10:21Z"
     }
    },
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-28T07:00:00Z"
+    "2026-12-28T07:00:00Z",
+    "2026-12-28T08:00:00Z"
    ],
    "title": "DTM 2024 + DTM 2025 + DTM 2026 + GTR 3",
    "track": "Mount Panorama Circuit - Mount Panorama",
@@ -7497,32 +7509,54 @@
   },
   "rr-n-rburgring-nordschleife-nls": {
    "carIds": [
-    4299
+    4299,
+    7859,
+    10674,
+    11318,
+    11320
    ],
    "cars": [
-    "Audi TT RS VLN"
+    "Audi TT RS VLN",
+    "Honda Civic TCR",
+    "Hyundai Elantra TCR 2022",
+    "Lada Vesta TCR",
+    "Volkswagen Golf GTI TCR"
    ],
    "classes": [
-    "Audi TT RS cup"
+    "Audi TT RS cup",
+    "WTCR 2019",
+    "WTCR 2021",
+    "WTCR 2022"
    ],
-   "durationMin": null,
+   "durationMin": 30,
    "firstSeen": "2026-11-17T02:29:47Z",
    "game": "rr",
    "id": "rr-n-rburgring-nordschleife-nls",
-   "lastSeen": "2026-12-28T02:06:02Z",
-   "leadSec": 244,
+   "lastSeen": "2026-12-28T08:10:21Z",
+   "leadSec": 254,
    "pool": {
     "carIds": {
-     "4299": "2026-12-28T02:06:02Z"
+     "10674": "2026-12-28T08:10:21Z",
+     "11318": "2026-12-28T08:10:21Z",
+     "11320": "2026-12-28T08:10:21Z",
+     "4299": "2026-12-28T02:06:02Z",
+     "7859": "2026-12-28T08:10:21Z"
     },
     "cars": {
-     "Audi TT RS VLN": "2026-12-28T02:06:02Z"
+     "Audi TT RS VLN": "2026-12-28T02:06:02Z",
+     "Honda Civic TCR": "2026-12-28T08:10:21Z",
+     "Hyundai Elantra TCR 2022": "2026-12-28T08:10:21Z",
+     "Lada Vesta TCR": "2026-12-28T08:10:21Z",
+     "Volkswagen Golf GTI TCR": "2026-12-28T08:10:21Z"
     },
     "classes": {
-     "Audi TT RS cup": "2026-12-28T02:06:02Z"
+     "Audi TT RS cup": "2026-12-28T02:06:02Z",
+     "WTCR 2019": "2026-12-28T08:10:21Z",
+     "WTCR 2021": "2026-12-28T08:10:21Z",
+     "WTCR 2022": "2026-12-28T08:10:21Z"
     }
    },
-   "practiceMin": 10,
+   "practiceMin": 5,
    "servers": 1,
    "starts": [
     "2026-12-25T11:00:00Z",
@@ -7539,9 +7573,10 @@
     "2026-12-27T18:00:00Z",
     "2026-12-27T20:00:00Z",
     "2026-12-27T22:00:00Z",
-    "2026-12-28T02:00:00Z"
+    "2026-12-28T02:00:00Z",
+    "2026-12-28T08:00:00Z"
    ],
-   "title": "Audi TT RS cup",
+   "title": "Audi TT RS cup + WTCR 2019 + WTCR 2021 + WTCR 2022",
    "track": "N\u00fcrburgring - Nordschleife - NLS",
    "trackId": 2812
   },
@@ -7939,7 +7974,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-25T08:00:00Z",
     "2026-12-25T17:00:00Z",
     "2026-12-25T19:00:00Z",
     "2026-12-25T21:00:00Z",
@@ -8031,9 +8065,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-28T07:55:17Z",
+   "checked": "2026-12-28T08:10:21Z",
    "found": 3,
-   "lastOk": "2026-12-28T07:55:17Z",
+   "lastOk": "2026-12-28T08:10:21Z",
    "ok": true
   },
   "ams2": {
@@ -8043,28 +8077,29 @@
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-28T07:39:55Z",
+   "checked": "2026-12-28T08:10:21Z",
    "found": 36,
-   "lastOk": "2026-12-28T07:39:55Z",
+   "lastOk": "2026-12-28T08:10:21Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-28T08:00:19Z",
+   "checked": "2026-12-28T08:10:21Z",
    "feedUpdated": "2026-12-28T07:34:13Z",
    "found": 7,
-   "lastOk": "2026-12-28T08:00:19Z",
+   "lastOk": "2026-12-28T08:10:21Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-28T07:39:55Z",
-    "found": 1,
+    "checked": "2026-12-28T08:10:21Z",
+    "found": 2,
     "leadSec": {
-     "WeatherTech Raceway Laguna Seca - Modern - Grand Prix": 254
+     "Mount Panorama Circuit - Mount Panorama": 242,
+     "N\u00fcrburgring - Nordschleife - NLS": 254
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-28T08:00:19Z",
+ "updated": "2026-12-28T08:10:21Z",
  "version": 1
 }
