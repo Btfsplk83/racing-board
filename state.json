@@ -5853,9 +5853,8 @@
    "game": "acevo",
    "id": "acevo-gp-evo-red-bull-ring-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-28T05:38:32Z",
+   "lastSeen": "2026-12-28T05:53:52Z",
    "starts": [
-    "2026-12-25T05:45:00Z",
     "2026-12-25T07:45:00Z",
     "2026-12-25T09:45:00Z",
     "2026-12-25T11:45:00Z",
@@ -5897,7 +5896,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-circuit-of-the-americas-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-28T05:38:32Z",
+   "lastSeen": "2026-12-28T05:53:52Z",
    "starts": [
     "2026-12-25T06:00:00Z",
     "2026-12-25T06:30:00Z",
@@ -6149,9 +6148,8 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-28T05:38:32Z",
+   "lastSeen": "2026-12-28T05:53:52Z",
    "starts": [
-    "2026-12-25T05:45:00Z",
     "2026-12-25T06:15:00Z",
     "2026-12-25T06:45:00Z",
     "2026-12-25T07:15:00Z",
@@ -6294,7 +6292,8 @@
     "2026-12-28T04:45:00Z",
     "2026-12-28T05:15:00Z",
     "2026-12-28T05:45:00Z",
-    "2026-12-28T06:15:00Z"
+    "2026-12-28T06:15:00Z",
+    "2026-12-28T06:45:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Donington Park - GP",
@@ -6328,7 +6327,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-28T05:38:32Z",
+   "lastSeen": "2026-12-28T05:53:52Z",
    "starts": [
     "2026-12-25T06:30:00Z",
     "2026-12-25T08:30:00Z",
@@ -7727,7 +7726,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-25T05:45:00Z",
     "2026-12-25T06:45:00Z",
     "2026-12-25T07:45:00Z",
     "2026-12-25T08:45:00Z",
@@ -7926,9 +7924,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-28T05:38:32Z",
+   "checked": "2026-12-28T05:53:52Z",
    "found": 4,
-   "lastOk": "2026-12-28T05:38:32Z",
+   "lastOk": "2026-12-28T05:53:52Z",
    "ok": true
   },
   "ams2": {
@@ -7944,10 +7942,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-28T05:48:51Z",
+   "checked": "2026-12-28T05:53:52Z",
    "feedUpdated": "2026-12-28T05:34:07Z",
    "found": 7,
-   "lastOk": "2026-12-28T05:48:51Z",
+   "lastOk": "2026-12-28T05:53:52Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-28T05:38:32Z",
@@ -7960,6 +7958,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-28T05:48:51Z",
+ "updated": "2026-12-28T05:53:52Z",
  "version": 1
 }
