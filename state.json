@@ -266,8 +266,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-28T22:53:01Z",
-  "lastOk": "2026-12-28T22:53:01Z",
+  "fetched": "2026-12-28T23:23:26Z",
+  "lastOk": "2026-12-28T23:23:26Z",
   "rows": [
    {
     "cars": [
@@ -306,10 +306,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-28T23:00:00Z",
      "2026-12-28T23:45:00Z",
      "2026-12-29T11:00:00Z",
-     "2026-12-29T11:45:00Z"
+     "2026-12-29T11:45:00Z",
+     "2026-12-29T17:00:00Z"
     ],
     "title": "Daily Tin Top",
     "track": "Mosport",
@@ -1243,10 +1243,10 @@
     "license": "Rookie, SR F",
     "source": "lfm",
     "starts": [
-     "2026-12-28T23:00:00Z",
      "2026-12-29T01:00:00Z",
      "2026-12-29T03:00:00Z",
-     "2026-12-29T05:00:00Z"
+     "2026-12-29T05:00:00Z",
+     "2026-12-29T07:00:00Z"
     ],
     "title": "GT3 Sprint Cup [BETA]",
     "track": "Suzuka / GP",
@@ -1509,10 +1509,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-28T23:00:00Z",
      "2026-12-29T01:00:00Z",
      "2026-12-29T03:00:00Z",
-     "2026-12-29T05:00:00Z"
+     "2026-12-29T05:00:00Z",
+     "2026-12-29T07:00:00Z"
     ],
     "title": "Daily Dash",
     "track": "Calabogie",
@@ -1643,10 +1643,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-28T23:00:00Z",
      "2026-12-29T01:00:00Z",
      "2026-12-29T03:00:00Z",
-     "2026-12-29T05:00:00Z"
+     "2026-12-29T05:00:00Z",
+     "2026-12-29T07:00:00Z"
     ],
     "title": "Supra Cup",
     "track": "Spa Francorchamps (Standing)",
@@ -5657,7 +5657,7 @@
   "Circuit de Spa-Francorchamps - 1995 - Grand Prix": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2026-12-28T22:22:47Z"
+   "seen": "2026-12-28T23:23:26Z"
   },
   "Circuit de Spa-Francorchamps - Modern - Grand Prix": {
    "practiceMin": 10,
@@ -5854,7 +5854,7 @@
    "game": "acevo",
    "id": "acevo-gt-trophy-kyalami-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-28T23:08:21Z",
+   "lastSeen": "2026-12-28T23:23:26Z",
    "starts": [
     "2026-12-28T11:45:00Z",
     "2026-12-28T13:45:00Z",
@@ -6016,7 +6016,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-28T23:08:21Z",
+   "lastSeen": "2026-12-28T23:23:26Z",
    "starts": [
     "2026-12-28T10:00:00Z",
     "2026-12-28T10:30:00Z",
@@ -6073,7 +6073,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-circuit-of-the-americas-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-28T23:08:21Z",
+   "lastSeen": "2026-12-28T23:23:26Z",
    "starts": [
     "2026-12-28T14:00:00Z",
     "2026-12-28T17:00:00Z",
@@ -6153,7 +6153,6 @@
    "kind": "Quick Race",
    "lastSeen": "2026-12-28T08:40:35Z",
    "starts": [
-    "2026-12-25T23:15:00Z",
     "2026-12-25T23:45:00Z",
     "2026-12-26T00:15:00Z",
     "2026-12-26T00:45:00Z",
@@ -6286,7 +6285,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-imola-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-28T23:08:21Z",
+   "lastSeen": "2026-12-28T23:23:26Z",
    "starts": [
     "2026-12-28T10:15:00Z",
     "2026-12-28T10:45:00Z",
@@ -6307,7 +6306,8 @@
     "2026-12-28T22:15:00Z",
     "2026-12-28T22:45:00Z",
     "2026-12-28T23:15:00Z",
-    "2026-12-28T23:45:00Z"
+    "2026-12-28T23:45:00Z",
+    "2026-12-29T00:15:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Imola - GP",
@@ -6341,7 +6341,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-28T23:08:21Z",
+   "lastSeen": "2026-12-28T23:23:26Z",
    "starts": [
     "2026-12-26T00:30:00Z",
     "2026-12-26T02:30:00Z",
@@ -6396,7 +6396,7 @@
    "game": "acevo",
    "id": "acevo-vintage-trophy-oulton-park-international",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-28T23:08:21Z",
+   "lastSeen": "2026-12-28T23:23:26Z",
    "starts": [
     "2026-12-29T01:45:00Z",
     "2026-12-29T03:45:00Z"
@@ -6800,37 +6800,37 @@
    "firstSeen": "2026-12-28T11:12:33Z",
    "game": "rr",
    "id": "rr-circuit-de-spa-francorchamps-1995-grand-prix",
-   "lastSeen": "2026-12-28T22:22:47Z",
+   "lastSeen": "2026-12-28T23:23:26Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
-     "12556": "2026-12-28T22:22:47Z",
-     "12561": "2026-12-28T22:22:47Z",
-     "12652": "2026-12-28T21:22:06Z",
-     "12829": "2026-12-28T22:22:47Z",
-     "13049": "2026-12-28T22:22:47Z",
-     "13065": "2026-12-28T22:22:47Z",
-     "13183": "2026-12-28T22:22:47Z",
-     "13539": "2026-12-28T22:22:47Z",
-     "13548": "2026-12-28T22:22:47Z",
-     "14155": "2026-12-28T22:22:47Z",
-     "8645": "2026-12-28T22:22:47Z"
+     "12556": "2026-12-28T23:23:26Z",
+     "12561": "2026-12-28T23:23:26Z",
+     "12652": "2026-12-28T23:23:26Z",
+     "12829": "2026-12-28T23:23:26Z",
+     "13049": "2026-12-28T23:23:26Z",
+     "13065": "2026-12-28T23:23:26Z",
+     "13183": "2026-12-28T23:23:26Z",
+     "13539": "2026-12-28T23:23:26Z",
+     "13548": "2026-12-28T23:23:26Z",
+     "14155": "2026-12-28T23:23:26Z",
+     "8645": "2026-12-28T23:23:26Z"
     },
     "cars": {
-     "Alfa Romeo 156 Super Touring": "2026-12-28T22:22:47Z",
-     "Audi A4 Super Touring 1995": "2026-12-28T22:22:47Z",
-     "BMW 320i E36 Super Touring": "2026-12-28T22:22:47Z",
-     "Ford Mondeo Super Touring": "2026-12-28T22:22:47Z",
-     "Honda Accord Super Touring": "2026-12-28T22:22:47Z",
-     "Katsura ST2000": "2026-12-28T22:22:47Z",
-     "Opel Vectra Super Touring": "2026-12-28T22:22:47Z",
-     "Peugeot 406 Super Touring 1998": "2026-12-28T22:22:47Z",
-     "Renault Laguna Super Touring": "2026-12-28T22:22:47Z",
-     "Volvo 850 Super Touring": "2026-12-28T21:22:06Z",
-     "Volvo S40 Super Touring": "2026-12-28T22:22:47Z"
+     "Alfa Romeo 156 Super Touring": "2026-12-28T23:23:26Z",
+     "Audi A4 Super Touring 1995": "2026-12-28T23:23:26Z",
+     "BMW 320i E36 Super Touring": "2026-12-28T23:23:26Z",
+     "Ford Mondeo Super Touring": "2026-12-28T23:23:26Z",
+     "Honda Accord Super Touring": "2026-12-28T23:23:26Z",
+     "Katsura ST2000": "2026-12-28T23:23:26Z",
+     "Opel Vectra Super Touring": "2026-12-28T23:23:26Z",
+     "Peugeot 406 Super Touring 1998": "2026-12-28T23:23:26Z",
+     "Renault Laguna Super Touring": "2026-12-28T23:23:26Z",
+     "Volvo 850 Super Touring": "2026-12-28T23:23:26Z",
+     "Volvo S40 Super Touring": "2026-12-28T23:23:26Z"
     },
     "classes": {
-     "Super Touring": "2026-12-28T22:22:47Z"
+     "Super Touring": "2026-12-28T23:23:26Z"
     }
    },
    "practiceMin": 5,
@@ -6842,7 +6842,8 @@
     "2026-12-28T14:15:00Z",
     "2026-12-28T15:15:00Z",
     "2026-12-28T21:15:00Z",
-    "2026-12-28T22:15:00Z"
+    "2026-12-28T22:15:00Z",
+    "2026-12-28T23:15:00Z"
    ],
    "title": "Super Touring",
    "track": "Circuit de Spa-Francorchamps - 1995 - Grand Prix",
@@ -8293,9 +8294,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-28T23:08:21Z",
+   "checked": "2026-12-28T23:23:26Z",
    "found": 6,
-   "lastOk": "2026-12-28T23:08:21Z",
+   "lastOk": "2026-12-28T23:23:26Z",
    "ok": true
   },
   "ams2": {
@@ -8305,28 +8306,28 @@
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-28T22:53:01Z",
+   "checked": "2026-12-28T23:23:26Z",
    "found": 35,
-   "lastOk": "2026-12-28T22:53:01Z",
+   "lastOk": "2026-12-28T23:23:26Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-28T23:18:24Z",
+   "checked": "2026-12-28T23:23:26Z",
    "feedUpdated": "2026-12-28T22:34:55Z",
    "found": 7,
-   "lastOk": "2026-12-28T23:18:24Z",
+   "lastOk": "2026-12-28T23:23:26Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-28T22:53:01Z",
+    "checked": "2026-12-28T23:23:26Z",
     "found": 1,
     "leadSec": {
-     "Hockenheimring - Modern - Grand Prix": 254
+     "Circuit de Spa-Francorchamps - 1995 - Grand Prix": 254
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-28T23:18:24Z",
+ "updated": "2026-12-28T23:23:26Z",
  "version": 1
 }
