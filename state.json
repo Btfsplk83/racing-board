@@ -266,8 +266,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-28T06:39:12Z",
-  "lastOk": "2026-12-28T06:39:12Z",
+  "fetched": "2026-12-28T07:09:41Z",
+  "lastOk": "2026-12-28T07:09:41Z",
   "rows": [
    {
     "cars": [
@@ -1286,10 +1286,10 @@
     "license": "Rookie, SR F",
     "source": "lfm",
     "starts": [
-     "2026-12-28T07:00:00Z",
      "2026-12-28T09:00:00Z",
      "2026-12-28T11:00:00Z",
-     "2026-12-28T13:00:00Z"
+     "2026-12-28T13:00:00Z",
+     "2026-12-28T15:00:00Z"
     ],
     "title": "GT3 Sprint Cup [BETA]",
     "track": "Suzuka / GP",
@@ -1552,10 +1552,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-28T07:00:00Z",
      "2026-12-28T09:00:00Z",
      "2026-12-28T11:00:00Z",
-     "2026-12-28T13:00:00Z"
+     "2026-12-28T13:00:00Z",
+     "2026-12-28T15:00:00Z"
     ],
     "title": "Daily Dash",
     "track": "Calabogie",
@@ -1686,10 +1686,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-28T07:00:00Z",
      "2026-12-28T09:00:00Z",
      "2026-12-28T11:00:00Z",
-     "2026-12-28T13:00:00Z"
+     "2026-12-28T13:00:00Z",
+     "2026-12-28T15:00:00Z"
     ],
     "title": "Supra Cup",
     "track": "Spa Francorchamps (Standing)",
@@ -5738,6 +5738,11 @@
    "sec": 255,
    "seen": "2026-12-14T07:00:48Z"
   },
+  "Mount Panorama Circuit - Mount Panorama": {
+   "practiceMin": 5,
+   "sec": 254,
+   "seen": "2026-12-28T07:09:41Z"
+  },
   "N\u00fcrburgring - Grand Prix - Sprint Fast Chicane": {
    "practiceMin": 5,
    "sec": 254,
@@ -5853,7 +5858,7 @@
    "game": "acevo",
    "id": "acevo-gp-evo-red-bull-ring-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-28T06:54:33Z",
+   "lastSeen": "2026-12-28T07:09:41Z",
    "starts": [
     "2026-12-25T07:45:00Z",
     "2026-12-25T09:45:00Z",
@@ -5896,9 +5901,8 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-circuit-of-the-americas-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-28T06:54:33Z",
+   "lastSeen": "2026-12-28T07:09:41Z",
    "starts": [
-    "2026-12-25T07:00:00Z",
     "2026-12-25T07:30:00Z",
     "2026-12-25T08:00:00Z",
     "2026-12-25T08:30:00Z",
@@ -6040,7 +6044,8 @@
     "2026-12-28T06:00:00Z",
     "2026-12-28T06:30:00Z",
     "2026-12-28T07:00:00Z",
-    "2026-12-28T07:30:00Z"
+    "2026-12-28T07:30:00Z",
+    "2026-12-28T08:00:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Circuit Of The Americas - GP",
@@ -6148,7 +6153,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-28T06:54:33Z",
+   "lastSeen": "2026-12-28T07:09:41Z",
    "starts": [
     "2026-12-25T07:15:00Z",
     "2026-12-25T07:45:00Z",
@@ -6327,7 +6332,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-28T06:54:33Z",
+   "lastSeen": "2026-12-28T07:09:41Z",
    "starts": [
     "2026-12-25T08:30:00Z",
     "2026-12-25T10:30:00Z",
@@ -7047,7 +7052,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-25T07:00:00Z",
     "2026-12-25T08:00:00Z",
     "2026-12-25T09:00:00Z",
     "2026-12-25T10:00:00Z",
@@ -7175,6 +7179,80 @@
    "title": "Alpine A110 Cup",
    "track": "Mantorp Park - Short Circuit",
    "trackId": 6009
+  },
+  "rr-mount-panorama-circuit-mount-panorama": {
+   "carIds": [
+    11536,
+    12790,
+    13141,
+    13164,
+    13172,
+    13174,
+    13572,
+    13594,
+    13597,
+    13617
+   ],
+   "cars": [
+    "BMW M4 GT3",
+    "BMW M4 GT3 DTM",
+    "BMW M4 GT3 EVO DTM",
+    "Ferrari 296 GT3 DTM",
+    "Lamborghini Temerario GT3 DTM",
+    "McLaren 720S GT3 EVO DTM",
+    "Mercedes-AMG GT3 2020 DTM",
+    "Porsche 911 GT3 R (992.2) DTM"
+   ],
+   "classes": [
+    "DTM 2024",
+    "DTM 2025",
+    "DTM 2026",
+    "GTR 3"
+   ],
+   "durationMin": 15,
+   "firstSeen": "2026-12-28T07:09:41Z",
+   "game": "rr",
+   "id": "rr-mount-panorama-circuit-mount-panorama",
+   "lastSeen": "2026-12-28T07:09:41Z",
+   "leadSec": 254,
+   "pool": {
+    "carIds": {
+     "11536": "2026-12-28T07:09:41Z",
+     "12790": "2026-12-28T07:09:41Z",
+     "13141": "2026-12-28T07:09:41Z",
+     "13164": "2026-12-28T07:09:41Z",
+     "13172": "2026-12-28T07:09:41Z",
+     "13174": "2026-12-28T07:09:41Z",
+     "13572": "2026-12-28T07:09:41Z",
+     "13594": "2026-12-28T07:09:41Z",
+     "13597": "2026-12-28T07:09:41Z",
+     "13617": "2026-12-28T07:09:41Z"
+    },
+    "cars": {
+     "BMW M4 GT3": "2026-12-28T07:09:41Z",
+     "BMW M4 GT3 DTM": "2026-12-28T07:09:41Z",
+     "BMW M4 GT3 EVO DTM": "2026-12-28T07:09:41Z",
+     "Ferrari 296 GT3 DTM": "2026-12-28T07:09:41Z",
+     "Lamborghini Temerario GT3 DTM": "2026-12-28T07:09:41Z",
+     "McLaren 720S GT3 EVO DTM": "2026-12-28T07:09:41Z",
+     "Mercedes-AMG GT3 2020 DTM": "2026-12-28T07:09:41Z",
+     "Porsche 911 GT3 R (992.2) DTM": "2026-12-28T07:09:41Z"
+    },
+    "classes": {
+     "DTM 2024": "2026-12-28T07:09:41Z",
+     "DTM 2025": "2026-12-28T07:09:41Z",
+     "DTM 2026": "2026-12-28T07:09:41Z",
+     "GTR 3": "2026-12-28T07:09:41Z"
+    }
+   },
+   "practiceMin": 5,
+   "servers": 1,
+   "starts": [
+    "2026-12-28T07:00:00Z"
+   ],
+   "title": "DTM 2024 + DTM 2025 + DTM 2026 + GTR 3",
+   "track": "Mount Panorama Circuit - Mount Panorama",
+   "trackId": 1845
   },
   "rr-n-rburgring-grand-prix-sprint-fast-chicane": {
    "carIds": [
@@ -7921,9 +7999,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-28T06:54:33Z",
+   "checked": "2026-12-28T07:09:41Z",
    "found": 4,
-   "lastOk": "2026-12-28T06:54:33Z",
+   "lastOk": "2026-12-28T07:09:41Z",
    "ok": true
   },
   "ams2": {
@@ -7933,28 +8011,28 @@
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-28T06:39:12Z",
+   "checked": "2026-12-28T07:09:41Z",
    "found": 36,
-   "lastOk": "2026-12-28T06:39:12Z",
+   "lastOk": "2026-12-28T07:09:41Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-28T07:04:37Z",
+   "checked": "2026-12-28T07:09:41Z",
    "feedUpdated": "2026-12-28T06:34:10Z",
    "found": 7,
-   "lastOk": "2026-12-28T07:04:37Z",
+   "lastOk": "2026-12-28T07:09:41Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-28T06:39:12Z",
+    "checked": "2026-12-28T07:09:41Z",
     "found": 1,
     "leadSec": {
-     "Circuit Zandvoort - Modern - Grand Prix": 254
+     "Mount Panorama Circuit - Mount Panorama": 254
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-28T07:04:37Z",
+ "updated": "2026-12-28T07:09:41Z",
  "version": 1
 }
