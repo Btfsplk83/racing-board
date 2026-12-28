@@ -5853,7 +5853,7 @@
    "game": "acevo",
    "id": "acevo-gp-evo-red-bull-ring-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-28T05:08:18Z",
+   "lastSeen": "2026-12-28T05:23:27Z",
    "starts": [
     "2026-12-25T05:45:00Z",
     "2026-12-25T07:45:00Z",
@@ -5897,7 +5897,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-circuit-of-the-americas-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-28T05:08:18Z",
+   "lastSeen": "2026-12-28T05:23:27Z",
    "starts": [
     "2026-12-25T05:30:00Z",
     "2026-12-25T06:00:00Z",
@@ -6149,9 +6149,8 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-28T05:08:18Z",
+   "lastSeen": "2026-12-28T05:23:27Z",
    "starts": [
-    "2026-12-25T05:15:00Z",
     "2026-12-25T05:45:00Z",
     "2026-12-25T06:15:00Z",
     "2026-12-25T06:45:00Z",
@@ -6294,7 +6293,8 @@
     "2026-12-28T04:15:00Z",
     "2026-12-28T04:45:00Z",
     "2026-12-28T05:15:00Z",
-    "2026-12-28T05:45:00Z"
+    "2026-12-28T05:45:00Z",
+    "2026-12-28T06:15:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Donington Park - GP",
@@ -6328,7 +6328,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-28T05:08:18Z",
+   "lastSeen": "2026-12-28T05:23:27Z",
    "starts": [
     "2026-12-25T06:30:00Z",
     "2026-12-25T08:30:00Z",
@@ -7925,9 +7925,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-28T05:08:18Z",
+   "checked": "2026-12-28T05:23:27Z",
    "found": 4,
-   "lastOk": "2026-12-28T05:08:18Z",
+   "lastOk": "2026-12-28T05:23:27Z",
    "ok": true
   },
   "ams2": {
@@ -7943,10 +7943,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-28T05:18:25Z",
+   "checked": "2026-12-28T05:23:27Z",
    "feedUpdated": "2026-12-28T04:34:04Z",
    "found": 7,
-   "lastOk": "2026-12-28T05:18:25Z",
+   "lastOk": "2026-12-28T05:23:27Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-28T05:08:18Z",
@@ -7959,6 +7959,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-28T05:18:25Z",
+ "updated": "2026-12-28T05:23:27Z",
  "version": 1
 }
