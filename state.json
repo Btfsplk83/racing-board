@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-12-29T08:46:13Z",
-  "lastOk": "2026-12-29T08:46:13Z",
+  "fetched": "2026-12-29T12:41:03Z",
+  "lastOk": "2026-12-29T12:41:03Z",
   "rows": [
    {
     "classes": [
@@ -266,8 +266,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-29T09:16:29Z",
-  "lastOk": "2026-12-29T09:16:29Z",
+  "fetched": "2026-12-29T12:41:03Z",
+  "lastOk": "2026-12-29T12:41:03Z",
   "rows": [
    {
     "cars": [
@@ -306,10 +306,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-29T11:00:00Z",
-     "2026-12-29T11:45:00Z",
      "2026-12-29T17:00:00Z",
-     "2026-12-29T17:45:00Z"
+     "2026-12-29T17:45:00Z",
+     "2026-12-29T18:30:00Z",
+     "2026-12-29T19:15:00Z"
     ],
     "title": "Daily Tin Top",
     "track": "Mosport",
@@ -1243,10 +1243,10 @@
     "license": "Rookie, SR F",
     "source": "lfm",
     "starts": [
-     "2026-12-29T11:00:00Z",
      "2026-12-29T13:00:00Z",
      "2026-12-29T15:00:00Z",
-     "2026-12-29T17:00:00Z"
+     "2026-12-29T17:00:00Z",
+     "2026-12-29T19:00:00Z"
     ],
     "title": "GT3 Sprint Cup [BETA]",
     "track": "Suzuka / GP",
@@ -1509,10 +1509,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-29T11:00:00Z",
      "2026-12-29T13:00:00Z",
      "2026-12-29T15:00:00Z",
-     "2026-12-29T17:00:00Z"
+     "2026-12-29T17:00:00Z",
+     "2026-12-29T19:00:00Z"
     ],
     "title": "Daily Dash",
     "track": "Calabogie",
@@ -1643,10 +1643,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-29T11:00:00Z",
      "2026-12-29T13:00:00Z",
      "2026-12-29T15:00:00Z",
-     "2026-12-29T17:00:00Z"
+     "2026-12-29T17:00:00Z",
+     "2026-12-29T19:00:00Z"
     ],
     "title": "Supra Cup",
     "track": "Spa Francorchamps (Standing)",
@@ -1747,10 +1747,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-29T10:20:00Z",
-     "2026-12-29T12:20:00Z",
      "2026-12-29T14:20:00Z",
-     "2026-12-29T16:20:00Z"
+     "2026-12-29T16:20:00Z",
+     "2026-12-29T18:20:00Z",
+     "2026-12-29T20:20:00Z"
     ],
     "title": "Open Wheel Championship",
     "track": "Montreal LFM",
@@ -1813,10 +1813,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-29T10:20:00Z",
-     "2026-12-29T12:20:00Z",
      "2026-12-29T14:20:00Z",
-     "2026-12-29T16:20:00Z"
+     "2026-12-29T16:20:00Z",
+     "2026-12-29T18:20:00Z",
+     "2026-12-29T20:20:00Z"
     ],
     "title": "Mazda Cup",
     "track": "Bathurst",
@@ -1882,10 +1882,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-29T09:40:00Z",
-     "2026-12-29T11:40:00Z",
      "2026-12-29T13:40:00Z",
-     "2026-12-29T15:40:00Z"
+     "2026-12-29T15:40:00Z",
+     "2026-12-29T17:40:00Z",
+     "2026-12-29T19:40:00Z"
     ],
     "title": "TCR Cup",
     "track": "Sebring LFM (Standing)",
@@ -1943,10 +1943,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2026-12-29T09:40:00Z",
-     "2026-12-29T11:40:00Z",
      "2026-12-29T13:40:00Z",
-     "2026-12-29T15:40:00Z"
+     "2026-12-29T15:40:00Z",
+     "2026-12-29T17:40:00Z",
+     "2026-12-29T19:40:00Z"
     ],
     "title": "Daytona Prototypes",
     "track": "Montreal LFM Rolling Start",
@@ -2111,8 +2111,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-12-29T08:35:22Z",
-  "fetched": "2026-12-29T08:46:13Z",
+  "feedUpdated": "2026-12-29T12:35:33Z",
+  "fetched": "2026-12-29T12:41:03Z",
   "series": [
    {
     "anchors": [
@@ -5767,7 +5767,7 @@
   "Suzuka International Racing Course - Grand Prix": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2026-12-29T08:46:13Z"
+   "seen": "2026-12-29T12:41:03Z"
   },
   "Twin Ring Motegi - Road Course": {
    "practiceMin": 5,
@@ -5836,7 +5836,7 @@
    "game": "acevo",
    "id": "acevo-gt-trophy-kyalami-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-29T09:16:29Z",
+   "lastSeen": "2026-12-29T12:41:03Z",
    "starts": [
     "2026-12-28T11:45:00Z",
     "2026-12-28T13:45:00Z",
@@ -5865,13 +5865,6 @@
    "kind": "Quick Race",
    "lastSeen": "2026-12-28T08:55:57Z",
    "starts": [
-    "2026-12-26T09:30:00Z",
-    "2026-12-26T10:00:00Z",
-    "2026-12-26T10:30:00Z",
-    "2026-12-26T11:00:00Z",
-    "2026-12-26T11:30:00Z",
-    "2026-12-26T12:00:00Z",
-    "2026-12-26T12:30:00Z",
     "2026-12-26T13:00:00Z",
     "2026-12-26T13:30:00Z",
     "2026-12-26T14:00:00Z",
@@ -5979,7 +5972,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-29T09:16:29Z",
+   "lastSeen": "2026-12-29T12:41:03Z",
    "starts": [
     "2026-12-28T10:00:00Z",
     "2026-12-28T10:30:00Z",
@@ -6021,27 +6014,12 @@
     "2026-12-29T08:30:00Z",
     "2026-12-29T09:00:00Z",
     "2026-12-29T09:30:00Z",
-    "2026-12-29T10:00:00Z"
+    "2026-12-29T10:00:00Z",
+    "2026-12-29T13:00:00Z",
+    "2026-12-29T13:30:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Donington Park - GP",
-   "url": "https://acevo.gg/events/29866"
-  },
-  "acevo-gt3-sprint-cup-sebring-international-raceway-gp": {
-   "classes": [
-    "GT3"
-   ],
-   "durationMin": 17,
-   "firstSeen": "2026-12-14T17:33:17Z",
-   "format": "P 2 min \u00b7 R 15 min",
-   "free": true,
-   "game": "acevo",
-   "id": "acevo-gt3-sprint-cup-sebring-international-raceway-gp",
-   "kind": "Quick Race",
-   "lastSeen": "2026-12-21T09:28:42Z",
-   "starts": [],
-   "title": "GT3 Sprint Cup",
-   "track": "Sebring International Raceway - GP",
    "url": "https://acevo.gg/events/29866"
   },
   "acevo-mini-enduro-circuit-of-the-americas-gp": {
@@ -6055,7 +6033,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-circuit-of-the-americas-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-29T09:16:29Z",
+   "lastSeen": "2026-12-29T12:41:03Z",
    "starts": [
     "2026-12-28T14:00:00Z",
     "2026-12-28T17:00:00Z",
@@ -6105,8 +6083,6 @@
    "kind": "Daily Race",
    "lastSeen": "2026-12-26T23:36:43Z",
    "starts": [
-    "2026-12-26T09:45:00Z",
-    "2026-12-26T11:45:00Z",
     "2026-12-26T13:45:00Z",
     "2026-12-26T15:45:00Z",
     "2026-12-26T17:45:00Z",
@@ -6131,12 +6107,6 @@
    "kind": "Quick Race",
    "lastSeen": "2026-12-28T08:40:35Z",
    "starts": [
-    "2026-12-26T09:45:00Z",
-    "2026-12-26T10:15:00Z",
-    "2026-12-26T10:45:00Z",
-    "2026-12-26T11:15:00Z",
-    "2026-12-26T11:45:00Z",
-    "2026-12-26T12:15:00Z",
     "2026-12-26T12:45:00Z",
     "2026-12-26T13:15:00Z",
     "2026-12-26T13:45:00Z",
@@ -6243,7 +6213,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-imola-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-29T09:16:29Z",
+   "lastSeen": "2026-12-29T12:41:03Z",
    "starts": [
     "2026-12-28T10:15:00Z",
     "2026-12-28T10:45:00Z",
@@ -6285,7 +6255,9 @@
     "2026-12-29T08:45:00Z",
     "2026-12-29T09:15:00Z",
     "2026-12-29T09:45:00Z",
-    "2026-12-29T10:15:00Z"
+    "2026-12-29T10:15:00Z",
+    "2026-12-29T12:45:00Z",
+    "2026-12-29T13:15:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Imola - GP",
@@ -6302,10 +6274,8 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-29T09:16:29Z",
+   "lastSeen": "2026-12-29T12:41:03Z",
    "starts": [
-    "2026-12-26T10:30:00Z",
-    "2026-12-26T12:30:00Z",
     "2026-12-26T14:30:00Z",
     "2026-12-26T16:30:00Z",
     "2026-12-26T18:30:00Z",
@@ -6340,7 +6310,9 @@
     "2026-12-29T06:30:00Z",
     "2026-12-29T08:30:00Z",
     "2026-12-29T10:30:00Z",
-    "2026-12-29T12:30:00Z"
+    "2026-12-29T12:30:00Z",
+    "2026-12-29T14:30:00Z",
+    "2026-12-29T16:30:00Z"
    ],
    "title": "The Ring",
    "track": "Nurburgring - 24h",
@@ -6357,14 +6329,16 @@
    "game": "acevo",
    "id": "acevo-vintage-trophy-oulton-park-international",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-29T09:16:29Z",
+   "lastSeen": "2026-12-29T12:41:03Z",
    "starts": [
     "2026-12-29T01:45:00Z",
     "2026-12-29T03:45:00Z",
     "2026-12-29T05:45:00Z",
     "2026-12-29T07:45:00Z",
     "2026-12-29T09:45:00Z",
-    "2026-12-29T11:45:00Z"
+    "2026-12-29T11:45:00Z",
+    "2026-12-29T13:45:00Z",
+    "2026-12-29T15:45:00Z"
    ],
    "title": "Vintage Trophy",
    "track": "Oulton Park - International",
@@ -6640,8 +6614,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-26T10:30:00Z",
-    "2026-12-26T12:30:00Z",
     "2026-12-26T14:30:00Z",
     "2026-12-26T18:30:00Z",
     "2026-12-26T20:30:00Z",
@@ -6733,9 +6705,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-26T10:15:00Z",
-    "2026-12-26T11:15:00Z",
-    "2026-12-26T12:15:00Z",
     "2026-12-26T13:15:00Z",
     "2026-12-26T14:15:00Z",
     "2026-12-26T15:15:00Z",
@@ -6896,9 +6865,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-26T10:00:00Z",
-    "2026-12-26T11:00:00Z",
-    "2026-12-26T12:00:00Z",
     "2026-12-26T13:00:00Z",
     "2026-12-26T14:00:00Z",
     "2026-12-26T15:00:00Z",
@@ -7092,8 +7058,6 @@
    "practiceMin": 5,
    "servers": 2,
    "starts": [
-    "2026-12-26T09:30:00Z",
-    "2026-12-26T11:30:00Z",
     "2026-12-26T13:30:00Z",
     "2026-12-26T15:30:00Z",
     "2026-12-26T17:30:00Z",
@@ -7327,7 +7291,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-26T11:00:00Z",
     "2026-12-26T18:00:00Z",
     "2026-12-26T20:00:00Z",
     "2026-12-26T22:00:00Z",
@@ -7469,9 +7432,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-26T09:45:00Z",
-    "2026-12-26T10:45:00Z",
-    "2026-12-26T11:45:00Z",
     "2026-12-26T12:45:00Z",
     "2026-12-26T13:45:00Z",
     "2026-12-26T14:45:00Z",
@@ -7528,21 +7488,21 @@
    "firstSeen": "2026-12-21T08:12:49Z",
    "game": "rr",
    "id": "rr-suzuka-international-racing-course-grand-prix",
-   "lastSeen": "2026-12-29T08:46:13Z",
+   "lastSeen": "2026-12-29T12:41:03Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
-     "5051": "2026-12-29T08:46:13Z"
+     "5051": "2026-12-29T12:41:03Z"
     },
     "cars": {
-     "Tatuus F4": "2026-12-29T08:46:13Z"
+     "Tatuus F4": "2026-12-29T12:41:03Z"
     },
     "classes": {
-     "Tatuus F4 Cup": "2026-12-29T08:46:13Z"
+     "Tatuus F4 Cup": "2026-12-29T12:41:03Z"
     }
    },
    "practiceMin": 5,
-   "servers": 1,
+   "servers": 3,
    "starts": [
     "2026-12-26T17:00:00Z",
     "2026-12-26T19:00:00Z",
@@ -7559,7 +7519,8 @@
     "2026-12-28T20:30:00Z",
     "2026-12-29T04:30:00Z",
     "2026-12-29T06:30:00Z",
-    "2026-12-29T08:30:00Z"
+    "2026-12-29T08:30:00Z",
+    "2026-12-29T12:30:00Z"
    ],
    "title": "Tatuus F4 Cup",
    "track": "Suzuka International Racing Course - Grand Prix",
@@ -7611,41 +7572,40 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-29T09:16:29Z",
+   "checked": "2026-12-29T12:41:03Z",
    "found": 6,
-   "lastOk": "2026-12-29T09:16:29Z",
+   "lastOk": "2026-12-29T12:41:03Z",
    "ok": true
   },
   "ams2": {
-   "checked": "2026-12-29T08:46:13Z",
+   "checked": "2026-12-29T12:41:03Z",
    "found": 6,
-   "lastOk": "2026-12-29T08:46:13Z",
+   "lastOk": "2026-12-29T12:41:03Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-29T09:16:29Z",
+   "checked": "2026-12-29T12:41:03Z",
    "found": 35,
-   "lastOk": "2026-12-29T09:16:29Z",
+   "lastOk": "2026-12-29T12:41:03Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-29T09:21:33Z",
-   "feedUpdated": "2026-12-29T08:35:22Z",
+   "checked": "2026-12-29T12:41:03Z",
+   "feedUpdated": "2026-12-29T12:35:33Z",
    "found": 7,
-   "lastOk": "2026-12-29T09:21:33Z",
+   "lastOk": "2026-12-29T12:41:03Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-29T09:16:29Z",
-    "found": 2,
+    "checked": "2026-12-29T12:41:03Z",
+    "found": 1,
     "leadSec": {
-     "Circuit de Spa-Francorchamps - 1995 - Grand Prix": 254,
-     "Mount Panorama Circuit - Mount Panorama": 254
+     "Suzuka International Racing Course - Grand Prix": 254
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-29T09:21:33Z",
+ "updated": "2026-12-29T12:41:03Z",
  "version": 1
 }
