@@ -7361,10 +7361,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-30T12:12:12Z",
+   "checked": "2026-12-30T12:17:15Z",
    "feedUpdated": "2026-12-30T10:36:34Z",
    "found": 7,
-   "lastOk": "2026-12-30T12:12:12Z",
+   "lastOk": "2026-12-30T12:17:15Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-30T11:57:04Z",
@@ -7378,6 +7378,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-30T12:12:12Z",
+ "updated": "2026-12-30T12:17:15Z",
  "version": 1
 }
