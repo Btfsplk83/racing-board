@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-12-31T08:36:38Z",
-  "lastOk": "2026-12-31T08:36:38Z",
+  "fetched": "2026-12-31T09:37:09Z",
+  "lastOk": "2026-12-31T09:37:09Z",
   "rows": [
    {
     "classes": [
@@ -299,8 +299,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-31T09:06:58Z",
-  "lastOk": "2026-12-31T09:06:58Z",
+  "fetched": "2026-12-31T09:37:09Z",
+  "lastOk": "2026-12-31T09:37:09Z",
   "rows": [
    {
     "cars": [
@@ -1824,8 +1824,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-12-31T07:37:31Z",
-  "fetched": "2026-12-31T08:36:38Z",
+  "feedUpdated": "2026-12-31T08:37:33Z",
+  "fetched": "2026-12-31T09:37:09Z",
   "series": [
    {
     "anchors": [
@@ -5500,7 +5500,7 @@
   "WeatherTech Raceway Laguna Seca - Modern - Grand Prix": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2026-12-31T07:36:07Z"
+   "seen": "2026-12-31T09:37:09Z"
   }
  },
  "series": {
@@ -5532,7 +5532,7 @@
    "game": "acevo",
    "id": "acevo-gt-trophy-kyalami-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-31T09:22:05Z",
+   "lastSeen": "2026-12-31T09:37:09Z",
    "starts": [
     "2026-12-28T11:45:00Z",
     "2026-12-28T13:45:00Z",
@@ -5573,7 +5573,6 @@
    "kind": "Quick Race",
    "lastSeen": "2026-12-28T08:55:57Z",
    "starts": [
-    "2026-12-28T09:30:00Z",
     "2026-12-30T21:00:00Z"
    ],
    "title": "GT3 Sprint Cup",
@@ -5591,7 +5590,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-31T09:22:05Z",
+   "lastSeen": "2026-12-31T09:37:09Z",
    "starts": [
     "2026-12-28T10:00:00Z",
     "2026-12-28T10:30:00Z",
@@ -5715,7 +5714,8 @@
     "2026-12-31T08:30:00Z",
     "2026-12-31T09:00:00Z",
     "2026-12-31T09:30:00Z",
-    "2026-12-31T10:00:00Z"
+    "2026-12-31T10:00:00Z",
+    "2026-12-31T10:30:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Donington Park - GP",
@@ -5732,7 +5732,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-circuit-of-the-americas-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-31T09:22:05Z",
+   "lastSeen": "2026-12-31T09:37:09Z",
    "starts": [
     "2026-12-28T14:00:00Z",
     "2026-12-28T17:00:00Z",
@@ -5811,7 +5811,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-imola-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-31T09:22:05Z",
+   "lastSeen": "2026-12-31T09:37:09Z",
    "starts": [
     "2026-12-28T10:15:00Z",
     "2026-12-28T10:45:00Z",
@@ -5954,7 +5954,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-31T09:22:05Z",
+   "lastSeen": "2026-12-31T09:37:09Z",
    "starts": [
     "2026-12-28T10:30:00Z",
     "2026-12-28T12:30:00Z",
@@ -6009,7 +6009,7 @@
    "game": "acevo",
    "id": "acevo-vintage-trophy-oulton-park-international",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-31T09:22:05Z",
+   "lastSeen": "2026-12-31T09:37:09Z",
    "starts": [
     "2026-12-29T01:45:00Z",
     "2026-12-29T03:45:00Z",
@@ -7196,23 +7196,22 @@
    "firstSeen": "2026-12-28T07:39:55Z",
    "game": "rr",
    "id": "rr-weathertech-raceway-laguna-seca-modern-grand-prix",
-   "lastSeen": "2026-12-31T07:36:07Z",
+   "lastSeen": "2026-12-31T09:37:09Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
-     "13394": "2026-12-31T07:36:07Z"
+     "13394": "2026-12-31T09:37:09Z"
     },
     "cars": {
-     "Alpine A110 Cup": "2026-12-31T07:36:07Z"
+     "Alpine A110 Cup": "2026-12-31T09:37:09Z"
     },
     "classes": {
-     "Alpine A110 Cup": "2026-12-31T07:36:07Z"
+     "Alpine A110 Cup": "2026-12-31T09:37:09Z"
     }
    },
    "practiceMin": 5,
-   "servers": 2,
+   "servers": 3,
    "starts": [
-    "2026-12-28T09:30:00Z",
     "2026-12-28T11:30:00Z",
     "2026-12-28T13:30:00Z",
     "2026-12-28T15:30:00Z",
@@ -7232,7 +7231,8 @@
     "2026-12-30T23:30:00Z",
     "2026-12-31T01:30:00Z",
     "2026-12-31T03:30:00Z",
-    "2026-12-31T07:30:00Z"
+    "2026-12-31T07:30:00Z",
+    "2026-12-31T09:30:00Z"
    ],
    "title": "Alpine A110 Cup",
    "track": "WeatherTech Raceway Laguna Seca - Modern - Grand Prix",
@@ -7241,40 +7241,40 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-31T09:22:05Z",
+   "checked": "2026-12-31T09:37:09Z",
    "found": 6,
-   "lastOk": "2026-12-31T09:22:05Z",
+   "lastOk": "2026-12-31T09:37:09Z",
    "ok": true
   },
   "ams2": {
-   "checked": "2026-12-31T08:36:38Z",
+   "checked": "2026-12-31T09:37:09Z",
    "found": 7,
-   "lastOk": "2026-12-31T08:36:38Z",
+   "lastOk": "2026-12-31T09:37:09Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-31T09:06:58Z",
+   "checked": "2026-12-31T09:37:09Z",
    "found": 29,
-   "lastOk": "2026-12-31T09:06:58Z",
+   "lastOk": "2026-12-31T09:37:09Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-31T09:32:07Z",
-   "feedUpdated": "2026-12-31T07:37:31Z",
+   "checked": "2026-12-31T09:37:09Z",
+   "feedUpdated": "2026-12-31T08:37:33Z",
    "found": 7,
-   "lastOk": "2026-12-31T09:32:07Z",
+   "lastOk": "2026-12-31T09:37:09Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-31T09:06:58Z",
+    "checked": "2026-12-31T09:37:09Z",
     "found": 1,
     "leadSec": {
-     "Mount Panorama Circuit - Mount Panorama": 254
+     "WeatherTech Raceway Laguna Seca - Modern - Grand Prix": 254
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-31T09:32:07Z",
+ "updated": "2026-12-31T09:37:09Z",
  "version": 1
 }
