@@ -7271,10 +7271,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-31T00:57:00Z",
+   "checked": "2026-12-31T01:02:03Z",
    "feedUpdated": "2026-12-31T00:37:12Z",
    "found": 7,
-   "lastOk": "2026-12-31T00:57:00Z",
+   "lastOk": "2026-12-31T01:02:03Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-31T00:46:45Z",
@@ -7288,6 +7288,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-31T00:57:00Z",
+ "updated": "2026-12-31T01:02:03Z",
  "version": 1
 }
