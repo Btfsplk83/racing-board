@@ -1,37 +1,38 @@
 {
  "version": 2,
- "updated": "2026-12-31T05:19:32Z",
+ "updated": "2026-12-31T06:35:39Z",
  "sources": {
   "acevo": {
-   "checked": "2026-12-31T05:14:30Z",
-   "found": 6,
-   "lastOk": "2026-12-31T05:14:30Z",
-   "ok": true
+   "ok": true,
+   "checked": "2026-12-31T06:35:39Z",
+   "lastOk": "2026-12-31T06:35:39Z",
+   "found": 6
   },
   "ams2": {
    "ok": true,
-   "checked": "2026-12-31T04:49:10Z",
-   "lastOk": "2026-12-31T04:49:10Z",
+   "checked": "2026-12-31T06:35:39Z",
+   "lastOk": "2026-12-31T06:35:39Z",
    "found": 7
   },
   "lfm": {
    "ok": true,
-   "checked": "2026-12-31T05:19:32Z",
-   "lastOk": "2026-12-31T05:19:32Z",
+   "checked": "2026-12-31T06:35:39Z",
+   "lastOk": "2026-12-31T06:35:39Z",
    "found": 29
   },
   "rr": {
    "ok": true,
    "via": "feed",
    "found": 7,
-   "feedUpdated": "2026-12-31T04:37:23Z",
-   "checked": "2026-12-31T05:19:32Z",
-   "lastOk": "2026-12-31T05:19:32Z",
+   "feedUpdated": "2026-12-31T05:37:25Z",
+   "checked": "2026-12-31T06:35:39Z",
+   "lastOk": "2026-12-31T06:35:39Z",
    "serverCheck": {
-    "checked": "2026-12-31T05:19:32Z",
-    "found": 1,
+    "checked": "2026-12-31T06:35:39Z",
+    "found": 2,
     "leadSec": {
-     "Circuit de Spa-Francorchamps - 1995 - Grand Prix": 254
+     "Circuit de Spa-Francorchamps - 1995 - Grand Prix": 254,
+     "Suzuka International Racing Course - Grand Prix": 254
     },
     "mismatch": []
    }
@@ -483,7 +484,7 @@
     "2026-12-31T13:00:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Calabogie",
@@ -540,13 +541,13 @@
    "week": 12,
    "url": "https://lowfuelmotorsport.com/series/ac-dp-s24",
    "starts": [
-    "2026-12-31T05:40:00Z",
     "2026-12-31T07:40:00Z",
     "2026-12-31T09:40:00Z",
-    "2026-12-31T11:40:00Z"
+    "2026-12-31T11:40:00Z",
+    "2026-12-31T13:40:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Montreal LFM Rolling Start",
@@ -637,7 +638,7 @@
     "2027-01-02T19:00:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Nordschleife 24h LFM",
@@ -696,13 +697,13 @@
    "week": 12,
    "url": "https://lowfuelmotorsport.com/series/ac-mazda-cup-s24",
    "starts": [
-    "2026-12-31T06:20:00Z",
     "2026-12-31T08:20:00Z",
     "2026-12-31T10:20:00Z",
-    "2026-12-31T12:20:00Z"
+    "2026-12-31T12:20:00Z",
+    "2026-12-31T14:20:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Bathurst",
@@ -756,13 +757,13 @@
    "week": 12,
    "url": "https://lowfuelmotorsport.com/series/ac-f4-s24",
    "starts": [
-    "2026-12-31T06:20:00Z",
     "2026-12-31T08:20:00Z",
     "2026-12-31T10:20:00Z",
-    "2026-12-31T12:20:00Z"
+    "2026-12-31T12:20:00Z",
+    "2026-12-31T14:20:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Montreal LFM",
@@ -812,7 +813,7 @@
     "2026-12-31T18:00:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Spa Francorchamps (Standing)",
@@ -895,7 +896,7 @@
     "2027-01-03T19:15:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Montreal LFM Rolling Start",
@@ -955,7 +956,7 @@
     "2027-01-02T16:00:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Monza (noDRS)",
@@ -1008,7 +1009,7 @@
     "2026-12-31T13:00:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Spa Francorchamps (Standing)",
@@ -1073,13 +1074,13 @@
    "week": 12,
    "url": "https://lowfuelmotorsport.com/series/ac-tcr-s24",
    "starts": [
-    "2026-12-31T05:40:00Z",
     "2026-12-31T07:40:00Z",
     "2026-12-31T09:40:00Z",
-    "2026-12-31T11:40:00Z"
+    "2026-12-31T11:40:00Z",
+    "2026-12-31T13:40:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Sebring LFM (Standing)",
@@ -1131,7 +1132,7 @@
     "2027-01-01T17:00:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "N\u00fcrburgring GT (noDRS)",
@@ -1162,14 +1163,13 @@
    "url": "https://acevo.gg/events/30756",
    "intervalMin": 120,
    "starts": [
-    "2026-12-30T17:45:00Z",
     "2026-12-30T19:45:00Z",
     "2026-12-30T21:45:00Z",
     "2026-12-30T23:45:00Z",
     "2027-01-01T01:45:00Z",
     "2027-01-01T03:45:00Z"
    ],
-   "lastSeen": "2026-12-31T05:14:30Z"
+   "lastSeen": "2026-12-31T06:35:39Z"
   },
   {
    "game": "acevo",
@@ -1186,8 +1186,6 @@
    "url": "https://acevo.gg/events/29866",
    "intervalMin": 30,
    "starts": [
-    "2026-12-30T18:00:00Z",
-    "2026-12-30T18:30:00Z",
     "2026-12-30T19:00:00Z",
     "2026-12-30T19:30:00Z",
     "2026-12-30T20:00:00Z",
@@ -1210,9 +1208,11 @@
     "2026-12-31T04:30:00Z",
     "2026-12-31T05:00:00Z",
     "2026-12-31T05:30:00Z",
-    "2026-12-31T06:00:00Z"
+    "2026-12-31T06:00:00Z",
+    "2026-12-31T07:00:00Z",
+    "2026-12-31T07:30:00Z"
    ],
-   "lastSeen": "2026-12-31T05:14:30Z"
+   "lastSeen": "2026-12-31T06:35:39Z"
   },
   {
    "game": "acevo",
@@ -1245,7 +1245,7 @@
     "2026-12-31T13:00:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z"
+   "lastSeen": "2026-12-31T06:35:39Z"
   },
   {
    "game": "acevo",
@@ -1278,7 +1278,7 @@
     "2027-01-03T21:15:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z"
+   "lastSeen": "2026-12-31T06:35:39Z"
   },
   {
    "game": "acevo",
@@ -1300,7 +1300,7 @@
     "2027-01-01T14:00:00Z",
     "2027-01-01T17:00:00Z"
    ],
-   "lastSeen": "2026-12-31T05:14:30Z"
+   "lastSeen": "2026-12-31T06:35:39Z"
   },
   {
    "game": "acevo",
@@ -1336,7 +1336,7 @@
     "2027-01-02T19:15:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z"
+   "lastSeen": "2026-12-31T06:35:39Z"
   },
   {
    "game": "acevo",
@@ -1365,7 +1365,7 @@
     "2026-12-31T21:15:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z"
+   "lastSeen": "2026-12-31T06:35:39Z"
   },
   {
    "game": "acevo",
@@ -1382,8 +1382,6 @@
    "url": "https://acevo.gg/events/29867",
    "intervalMin": 30,
    "starts": [
-    "2026-12-30T17:45:00Z",
-    "2026-12-30T18:15:00Z",
     "2026-12-30T18:45:00Z",
     "2026-12-30T19:15:00Z",
     "2026-12-30T19:45:00Z",
@@ -1407,9 +1405,11 @@
     "2026-12-31T04:45:00Z",
     "2026-12-31T05:15:00Z",
     "2026-12-31T05:45:00Z",
-    "2026-12-31T06:15:00Z"
+    "2026-12-31T06:15:00Z",
+    "2026-12-31T06:45:00Z",
+    "2026-12-31T07:15:00Z"
    ],
-   "lastSeen": "2026-12-31T05:14:30Z"
+   "lastSeen": "2026-12-31T06:35:39Z"
   },
   {
    "game": "acevo",
@@ -1441,7 +1441,7 @@
     "2027-01-01T21:15:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z"
+   "lastSeen": "2026-12-31T06:35:39Z"
   },
   {
    "game": "acevo",
@@ -1457,16 +1457,16 @@
    "url": "https://acevo.gg/events/29868",
    "intervalMin": 120,
    "starts": [
-    "2026-12-30T18:30:00Z",
     "2026-12-30T20:30:00Z",
     "2026-12-30T22:30:00Z",
     "2026-12-31T00:30:00Z",
     "2026-12-31T02:30:00Z",
     "2026-12-31T04:30:00Z",
     "2026-12-31T06:30:00Z",
-    "2026-12-31T08:30:00Z"
+    "2026-12-31T08:30:00Z",
+    "2026-12-31T10:30:00Z"
    ],
-   "lastSeen": "2026-12-31T05:14:30Z"
+   "lastSeen": "2026-12-31T06:35:39Z"
   },
   {
    "game": "acevo",
@@ -1486,29 +1486,30 @@
     "2026-12-31T01:45:00Z",
     "2026-12-31T03:45:00Z",
     "2026-12-31T05:45:00Z",
-    "2026-12-31T07:45:00Z"
+    "2026-12-31T07:45:00Z",
+    "2026-12-31T09:45:00Z"
    ],
-   "lastSeen": "2026-12-31T05:14:30Z"
+   "lastSeen": "2026-12-31T06:35:39Z"
   },
   {
+   "game": "ams2",
+   "id": "ams2-jr-765248",
+   "title": "Casual Riders",
+   "league": "Chill Apex Racing",
+   "round": 4,
+   "eventName": "F1 V8 Gen 1 Montr\u00e9al",
+   "track": "Montreal",
    "classes": [
     "Formula V8 Gen1"
    ],
    "durationMin": 36,
-   "eventName": "F1 V8 Gen 1 Montr\u00e9al",
    "format": "Q 14 min \u00b7 R 22 min",
-   "game": "ams2",
-   "id": "ams2-jr-765248",
-   "league": "Chill Apex Racing",
-   "round": 4,
+   "url": "https://chillapexracing.justrace.net/en/events",
    "starts": [
     "2027-01-08T13:42:00Z"
    ],
-   "title": "Casual Riders",
-   "track": "Montreal",
-   "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Montreal",
@@ -1525,24 +1526,24 @@
    }
   },
   {
+   "game": "ams2",
+   "id": "ams2-jr-765291",
+   "title": "Casual Riders",
+   "league": "Chill Apex Racing",
+   "round": 5,
+   "eventName": "F1 V8 Gen 1 Kyalami 1976",
+   "track": "Kyalami Historic 1976",
    "classes": [
     "Formula V8 Gen1"
    ],
    "durationMin": 36,
-   "eventName": "F1 V8 Gen 1 Kyalami 1976",
    "format": "Q 14 min \u00b7 R 22 min",
-   "game": "ams2",
-   "id": "ams2-jr-765291",
-   "league": "Chill Apex Racing",
-   "round": 5,
+   "url": "https://chillapexracing.justrace.net/en/events",
    "starts": [
     "2027-01-22T13:43:00Z"
    ],
-   "title": "Casual Riders",
-   "track": "Kyalami Historic 1976",
-   "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Kyalami Historic 1976",
@@ -1585,7 +1586,7 @@
     "2026-12-31T17:45:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Mosport",
@@ -1628,7 +1629,7 @@
     "2026-12-31T20:00:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Spielberg Historic 2001",
@@ -1671,7 +1672,7 @@
     "2027-01-02T20:00:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Cascavel",
@@ -1715,7 +1716,7 @@
     "2027-01-02T19:45:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Laguna Seca 2020",
@@ -1764,7 +1765,7 @@
     "2027-01-01T20:00:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Laguna Seca 2020",
@@ -1813,7 +1814,7 @@
     "2027-01-03T19:00:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Bathurst Historic 1983",
@@ -1866,7 +1867,7 @@
     "2027-01-03T17:00:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Silverstone",
@@ -1925,7 +1926,7 @@
     "2027-01-02T22:15:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Silverstone",
@@ -1974,7 +1975,7 @@
     "2027-01-02T18:25:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Curitiba",
@@ -1991,24 +1992,24 @@
    }
   },
   {
+   "game": "ams2",
+   "id": "ams2-jr-765857",
+   "title": "World Tour Events Chapter 1",
+   "league": "Chill Apex Racing",
+   "round": 3,
+   "eventName": "World Tour Daytona GTE",
+   "track": "Daytona Sports Car Course",
    "classes": [
     "GTE"
    ],
    "durationMin": 36,
-   "eventName": "World Tour Daytona GTE",
    "format": "Q 14 min \u00b7 R 22 min",
-   "game": "ams2",
-   "id": "ams2-jr-765857",
-   "league": "Chill Apex Racing",
-   "round": 3,
+   "url": "https://chillapexracing.justrace.net/en/events",
    "starts": [
     "2027-01-15T13:43:00Z"
    ],
-   "title": "World Tour Events Chapter 1",
-   "track": "Daytona Sports Car Course",
-   "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Daytona Sports Car Course",
@@ -2030,24 +2031,24 @@
    }
   },
   {
+   "game": "ams2",
+   "id": "ams2-jr-765859",
+   "title": "World Tour Events Chapter 1",
+   "league": "Chill Apex Racing",
+   "round": 4,
+   "eventName": "World Tour Spielberg",
+   "track": "Spielberg",
    "classes": [
     "Porsche Carrera Cup"
    ],
    "durationMin": 36,
-   "eventName": "World Tour Spielberg",
    "format": "Q 14 min \u00b7 R 22 min",
-   "game": "ams2",
-   "id": "ams2-jr-765859",
-   "league": "Chill Apex Racing",
-   "round": 4,
+   "url": "https://chillapexracing.justrace.net/en/events",
    "starts": [
     "2027-01-29T13:43:00Z"
    ],
-   "title": "World Tour Events Chapter 1",
-   "track": "Spielberg",
-   "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Spielberg",
@@ -2064,25 +2065,25 @@
    }
   },
   {
+   "game": "ams2",
+   "id": "ams2-jr-766960",
+   "title": "World Tour Hot Laps Chapter 1",
+   "league": "Chill Apex Racing",
+   "eventName": "World Tour Hot Laps Le Mans 71",
+   "track": "Le Mans 24hr Historic 1971",
    "classes": [
     "S5"
    ],
    "durationMin": 6390,
-   "eventName": "World Tour Hot Laps Le Mans 71",
    "format": "",
-   "game": "ams2",
-   "hotlap": true,
-   "id": "ams2-jr-766960",
-   "league": "Chill Apex Racing",
+   "url": "https://chillapexracing.justrace.net/en/events",
    "starts": [
     "2027-01-02T06:30:00Z"
    ],
-   "title": "World Tour Hot Laps Chapter 1",
-   "track": "Le Mans 24hr Historic 1971",
+   "hotlap": true,
    "until": "2027-01-06T17:00:00Z",
-   "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Le Mans 24hr Historic 1971",
@@ -2099,25 +2100,25 @@
    }
   },
   {
+   "game": "ams2",
+   "id": "ams2-jr-766279",
+   "title": "World Tour Hot Laps Chapter 1",
+   "league": "Chill Apex Racing",
+   "eventName": "World Tour Hot Laps Daytona GTE",
+   "track": "Daytona Sports Car Course",
    "classes": [
     "GTE"
    ],
    "durationMin": 6210,
-   "eventName": "World Tour Hot Laps Daytona GTE",
    "format": "",
-   "game": "ams2",
-   "hotlap": true,
-   "id": "ams2-jr-766279",
-   "league": "Chill Apex Racing",
+   "url": "https://chillapexracing.justrace.net/en/events",
    "starts": [
     "2027-01-11T06:00:00Z"
    ],
-   "title": "World Tour Hot Laps Chapter 1",
-   "track": "Daytona Sports Car Course",
+   "hotlap": true,
    "until": "2027-01-15T13:30:00Z",
-   "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Daytona Sports Car Course",
@@ -2139,25 +2140,25 @@
    }
   },
   {
+   "game": "ams2",
+   "id": "ams2-jr-766300",
+   "title": "World Tour Hot Laps Chapter 1",
+   "league": "Chill Apex Racing",
+   "eventName": "World Tour Hot Laps Spielberg Porsche Cup",
+   "track": "Spielberg",
    "classes": [
     "Porsche Carrera Cup"
    ],
    "durationMin": 6210,
-   "eventName": "World Tour Hot Laps Spielberg Porsche Cup",
    "format": "",
-   "game": "ams2",
-   "hotlap": true,
-   "id": "ams2-jr-766300",
-   "league": "Chill Apex Racing",
+   "url": "https://chillapexracing.justrace.net/en/events",
    "starts": [
     "2027-01-25T06:00:00Z"
    ],
-   "title": "World Tour Hot Laps Chapter 1",
-   "track": "Spielberg",
+   "hotlap": true,
    "until": "2027-01-29T13:30:00Z",
-   "url": "https://chillapexracing.justrace.net/en/events",
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "access": {
     "track": {
      "name": "Spielberg",
@@ -2215,7 +2216,7 @@
     "2027-01-01T23:30:00Z"
    ],
    "until": "2027-01-04T07:00:00Z",
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "free": true,
    "access": {
     "track": {
@@ -2320,7 +2321,7 @@
     "2027-01-01T23:45:00Z"
    ],
    "until": "2027-01-04T07:00:00Z",
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "free": false,
    "access": {
     "track": {
@@ -2391,7 +2392,7 @@
     "2026-12-31T19:45:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z"
+   "lastSeen": "2026-12-31T06:35:39Z"
   },
   {
    "game": "rr",
@@ -2505,7 +2506,7 @@
     "2027-01-01T23:00:00Z"
    ],
    "until": "2027-01-04T07:00:00Z",
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "free": false,
    "access": {
     "track": {
@@ -2558,7 +2559,7 @@
     "2027-01-01T22:00:00Z"
    ],
    "until": "2027-01-04T07:00:00Z",
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "free": false,
    "access": {
     "track": {
@@ -2619,7 +2620,7 @@
     "2027-01-01T19:45:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z"
+   "lastSeen": "2026-12-31T06:35:39Z"
   },
   {
    "game": "rr",
@@ -2662,7 +2663,7 @@
     "2027-01-03T18:00:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z"
+   "lastSeen": "2026-12-31T06:35:39Z"
   },
   {
    "game": "rr",
@@ -2703,7 +2704,7 @@
     "2027-01-03T19:00:00Z"
    ],
    "event": true,
-   "lastSeen": "2026-12-31T05:19:32Z"
+   "lastSeen": "2026-12-31T06:35:39Z"
   },
   {
    "game": "rr",
@@ -2782,7 +2783,7 @@
     "2027-01-01T23:15:00Z"
    ],
    "until": "2027-01-04T07:00:00Z",
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "free": false,
    "access": {
     "track": {
@@ -2849,7 +2850,7 @@
     "2027-01-01T22:30:00Z"
    ],
    "until": "2027-01-04T07:00:00Z",
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "free": false,
    "access": {
     "track": {
@@ -2914,7 +2915,7 @@
     "2027-01-01T21:00:00Z"
    ],
    "until": "2027-01-04T07:00:00Z",
-   "lastSeen": "2026-12-31T05:19:32Z",
+   "lastSeen": "2026-12-31T06:35:39Z",
    "free": false,
    "access": {
     "track": {
