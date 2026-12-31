@@ -5532,7 +5532,7 @@
    "game": "acevo",
    "id": "acevo-gt-trophy-kyalami-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-31T17:53:17Z",
+   "lastSeen": "2026-12-31T18:08:26Z",
    "starts": [
     "2026-12-28T19:45:00Z",
     "2026-12-28T21:45:00Z",
@@ -5586,7 +5586,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-31T17:53:17Z",
+   "lastSeen": "2026-12-31T18:08:26Z",
    "starts": [
     "2026-12-28T21:00:00Z",
     "2026-12-28T21:30:00Z",
@@ -5708,7 +5708,8 @@
     "2026-12-31T17:00:00Z",
     "2026-12-31T17:30:00Z",
     "2026-12-31T18:00:00Z",
-    "2026-12-31T18:30:00Z"
+    "2026-12-31T18:30:00Z",
+    "2026-12-31T19:00:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Donington Park - GP",
@@ -5725,7 +5726,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-circuit-of-the-americas-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-31T17:53:17Z",
+   "lastSeen": "2026-12-31T18:08:26Z",
    "starts": [
     "2026-12-28T20:00:00Z",
     "2026-12-28T23:00:00Z",
@@ -5802,7 +5803,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-imola-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-31T17:53:17Z",
+   "lastSeen": "2026-12-31T18:08:26Z",
    "starts": [
     "2026-12-28T21:15:00Z",
     "2026-12-28T21:45:00Z",
@@ -5943,7 +5944,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-31T17:53:17Z",
+   "lastSeen": "2026-12-31T18:08:26Z",
    "starts": [
     "2026-12-28T18:30:00Z",
     "2026-12-28T22:30:00Z",
@@ -5998,7 +5999,7 @@
    "game": "acevo",
    "id": "acevo-vintage-trophy-oulton-park-international",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-31T17:53:17Z",
+   "lastSeen": "2026-12-31T18:08:26Z",
    "starts": [
     "2026-12-29T01:45:00Z",
     "2026-12-29T03:45:00Z",
@@ -7240,9 +7241,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-31T17:53:17Z",
+   "checked": "2026-12-31T18:08:26Z",
    "found": 6,
-   "lastOk": "2026-12-31T17:53:17Z",
+   "lastOk": "2026-12-31T18:08:26Z",
    "ok": true
   },
   "ams2": {
@@ -7258,10 +7259,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-31T18:03:24Z",
+   "checked": "2026-12-31T18:08:26Z",
    "feedUpdated": "2026-12-31T16:37:55Z",
    "found": 7,
-   "lastOk": "2026-12-31T18:03:24Z",
+   "lastOk": "2026-12-31T18:08:26Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-31T17:53:17Z",
@@ -7274,6 +7275,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-31T18:03:24Z",
+ "updated": "2026-12-31T18:08:26Z",
  "version": 1
 }
