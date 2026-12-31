@@ -5504,7 +5504,7 @@
    "game": "acevo",
    "id": "acevo-gt-trophy-kyalami-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-30T23:56:25Z",
+   "lastSeen": "2026-12-31T00:11:29Z",
    "starts": [
     "2026-12-28T11:45:00Z",
     "2026-12-28T13:45:00Z",
@@ -5545,7 +5545,6 @@
    "kind": "Quick Race",
    "lastSeen": "2026-12-28T08:55:57Z",
    "starts": [
-    "2026-12-28T00:00:00Z",
     "2026-12-28T00:30:00Z",
     "2026-12-28T01:00:00Z",
     "2026-12-28T01:30:00Z",
@@ -5582,7 +5581,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-30T23:56:25Z",
+   "lastSeen": "2026-12-31T00:11:29Z",
    "starts": [
     "2026-12-28T10:00:00Z",
     "2026-12-28T10:30:00Z",
@@ -5688,7 +5687,8 @@
     "2026-12-30T23:00:00Z",
     "2026-12-30T23:30:00Z",
     "2026-12-31T00:00:00Z",
-    "2026-12-31T00:30:00Z"
+    "2026-12-31T00:30:00Z",
+    "2026-12-31T01:00:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Donington Park - GP",
@@ -5705,7 +5705,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-circuit-of-the-americas-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-30T23:56:25Z",
+   "lastSeen": "2026-12-31T00:11:29Z",
    "starts": [
     "2026-12-28T14:00:00Z",
     "2026-12-28T17:00:00Z",
@@ -5804,7 +5804,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-imola-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-30T23:56:25Z",
+   "lastSeen": "2026-12-31T00:11:29Z",
    "starts": [
     "2026-12-28T10:15:00Z",
     "2026-12-28T10:45:00Z",
@@ -5928,7 +5928,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-30T23:56:25Z",
+   "lastSeen": "2026-12-31T00:11:29Z",
    "starts": [
     "2026-12-28T00:30:00Z",
     "2026-12-28T02:30:00Z",
@@ -5983,7 +5983,7 @@
    "game": "acevo",
    "id": "acevo-vintage-trophy-oulton-park-international",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-30T23:56:25Z",
+   "lastSeen": "2026-12-31T00:11:29Z",
    "starts": [
     "2026-12-29T01:45:00Z",
     "2026-12-29T03:45:00Z",
@@ -6138,7 +6138,6 @@
    "practiceMin": 10,
    "servers": 1,
    "starts": [
-    "2026-12-28T00:00:00Z",
     "2026-12-28T01:45:00Z"
    ],
    "title": "DTM 2024 + DTM 2025 + DTM 2026 + GTR 3 + Hypercars",
@@ -6501,7 +6500,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-28T00:00:00Z",
     "2026-12-28T01:00:00Z",
     "2026-12-28T02:00:00Z",
     "2026-12-28T03:00:00Z",
@@ -7255,9 +7253,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-30T23:56:25Z",
+   "checked": "2026-12-31T00:11:29Z",
    "found": 6,
-   "lastOk": "2026-12-30T23:56:25Z",
+   "lastOk": "2026-12-31T00:11:29Z",
    "ok": true
   },
   "ams2": {
@@ -7273,10 +7271,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-31T00:01:27Z",
+   "checked": "2026-12-31T00:11:29Z",
    "feedUpdated": "2026-12-30T23:37:09Z",
    "found": 7,
-   "lastOk": "2026-12-31T00:01:27Z",
+   "lastOk": "2026-12-31T00:11:29Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-30T23:46:09Z",
@@ -7290,6 +7288,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-31T00:01:27Z",
+ "updated": "2026-12-31T00:11:29Z",
  "version": 1
 }
