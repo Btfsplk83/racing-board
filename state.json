@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2026-12-31T10:37:39Z",
-  "lastOk": "2026-12-31T10:37:39Z",
+  "fetched": "2026-12-31T11:38:11Z",
+  "lastOk": "2026-12-31T11:38:11Z",
   "rows": [
    {
     "classes": [
@@ -18,26 +18,12 @@
       "classes": [
        "GTE"
       ],
-      "dlc": [
-       {
-        "appid": 3532160,
-        "name": "Endurance Pack Pt.3"
-       },
-       {
-        "appid": 1648061,
-        "name": "Racing USA Pack Pt.1"
-       }
-      ],
-      "free": false
+      "dlc": [],
+      "free": true
      },
      "track": {
-      "dlc": [
-       {
-        "appid": 1648061,
-        "name": "Racing USA Pack Pt.1"
-       }
-      ],
-      "free": false,
+      "dlc": [],
+      "free": true,
       "name": "Daytona Sports Car Course"
      }
     },
@@ -101,13 +87,8 @@
       "free": true
      },
      "track": {
-      "dlc": [
-       {
-        "appid": 1648063,
-        "name": "Racing USA Pack Pt.3"
-       }
-      ],
-      "free": false,
+      "dlc": [],
+      "free": true,
       "name": "Auto Club Speedway Sports Car Course"
      }
     },
@@ -168,26 +149,12 @@
       "classes": [
        "GTE"
       ],
-      "dlc": [
-       {
-        "appid": 3532160,
-        "name": "Endurance Pack Pt.3"
-       },
-       {
-        "appid": 1648061,
-        "name": "Racing USA Pack Pt.1"
-       }
-      ],
-      "free": false
+      "dlc": [],
+      "free": true
      },
      "track": {
-      "dlc": [
-       {
-        "appid": 1648061,
-        "name": "Racing USA Pack Pt.1"
-       }
-      ],
-      "free": false,
+      "dlc": [],
+      "free": true,
       "name": "Daytona Sports Car Course"
      }
     },
@@ -299,8 +266,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2026-12-31T11:08:00Z",
-  "lastOk": "2026-12-31T11:08:00Z",
+  "fetched": "2026-12-31T11:38:11Z",
+  "lastOk": "2026-12-31T11:38:11Z",
   "rows": [
    {
     "cars": [
@@ -1824,8 +1791,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2026-12-31T10:37:39Z",
-  "fetched": "2026-12-31T10:37:39Z",
+  "feedUpdated": "2026-12-31T11:37:41Z",
+  "fetched": "2026-12-31T11:38:11Z",
   "series": [
    {
     "anchors": [
@@ -5430,7 +5397,7 @@
   "N\u00fcrburgring - Nordschleife - NLS": {
    "practiceMin": 10,
    "sec": 254,
-   "seen": "2026-12-31T11:08:00Z"
+   "seen": "2026-12-31T11:38:11Z"
   },
   "N\u00fcrburgring - Nordschleife - Nordschleife": {
    "practiceMin": 5,
@@ -5500,7 +5467,7 @@
   "WeatherTech Raceway Laguna Seca - Modern - Grand Prix": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2026-12-31T09:37:09Z"
+   "seen": "2026-12-31T11:38:11Z"
   }
  },
  "series": {
@@ -5532,7 +5499,7 @@
    "game": "acevo",
    "id": "acevo-gt-trophy-kyalami-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-31T11:23:07Z",
+   "lastSeen": "2026-12-31T11:38:11Z",
    "starts": [
     "2026-12-28T11:45:00Z",
     "2026-12-28T13:45:00Z",
@@ -5590,9 +5557,8 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-31T11:23:07Z",
+   "lastSeen": "2026-12-31T11:38:11Z",
    "starts": [
-    "2026-12-28T11:30:00Z",
     "2026-12-28T12:00:00Z",
     "2026-12-28T12:30:00Z",
     "2026-12-28T13:00:00Z",
@@ -5715,7 +5681,8 @@
     "2026-12-31T10:30:00Z",
     "2026-12-31T11:00:00Z",
     "2026-12-31T11:30:00Z",
-    "2026-12-31T12:00:00Z"
+    "2026-12-31T12:00:00Z",
+    "2026-12-31T12:30:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Donington Park - GP",
@@ -5732,7 +5699,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-circuit-of-the-americas-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-31T11:23:07Z",
+   "lastSeen": "2026-12-31T11:38:11Z",
    "starts": [
     "2026-12-28T14:00:00Z",
     "2026-12-28T17:00:00Z",
@@ -5811,7 +5778,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-imola-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-31T11:23:07Z",
+   "lastSeen": "2026-12-31T11:38:11Z",
    "starts": [
     "2026-12-28T11:45:00Z",
     "2026-12-28T12:15:00Z",
@@ -5955,7 +5922,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-31T11:23:07Z",
+   "lastSeen": "2026-12-31T11:38:11Z",
    "starts": [
     "2026-12-28T12:30:00Z",
     "2026-12-28T14:30:00Z",
@@ -6010,7 +5977,7 @@
    "game": "acevo",
    "id": "acevo-vintage-trophy-oulton-park-international",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-31T11:23:07Z",
+   "lastSeen": "2026-12-31T11:38:11Z",
    "starts": [
     "2026-12-29T01:45:00Z",
     "2026-12-29T03:45:00Z",
@@ -6925,7 +6892,7 @@
    "firstSeen": "2026-11-17T02:29:47Z",
    "game": "rr",
    "id": "rr-n-rburgring-nordschleife-nls",
-   "lastSeen": "2026-12-31T11:08:00Z",
+   "lastSeen": "2026-12-31T11:38:11Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
@@ -6933,7 +6900,7 @@
      "11320": "2026-12-31T08:06:27Z",
      "11323": "2026-12-31T08:06:27Z",
      "11328": "2026-12-31T08:06:27Z",
-     "12012": "2026-12-31T11:08:00Z",
+     "12012": "2026-12-31T11:38:11Z",
      "7859": "2026-12-31T08:06:27Z"
     },
     "cars": {
@@ -6941,11 +6908,11 @@
      "CUPRA Leon Competici\u00f3n": "2026-12-31T08:06:27Z",
      "Honda Civic TCR": "2026-12-31T08:06:27Z",
      "Lynk & Co 03 TCR": "2026-12-31T08:06:27Z",
-     "Porsche 911 GT3 Cup (992) Endurance": "2026-12-31T11:08:00Z",
+     "Porsche 911 GT3 Cup (992) Endurance": "2026-12-31T11:38:11Z",
      "Volkswagen Golf GTI TCR": "2026-12-31T08:06:27Z"
     },
     "classes": {
-     "Porsche 992 GT3 Cup": "2026-12-31T11:08:00Z",
+     "Porsche 992 GT3 Cup": "2026-12-31T11:38:11Z",
      "WTCR 2019": "2026-12-31T08:06:27Z",
      "WTCR 2021": "2026-12-31T08:06:27Z",
      "WTCR 2022": "2026-12-31T08:06:27Z"
@@ -7175,23 +7142,22 @@
    "firstSeen": "2026-12-28T07:39:55Z",
    "game": "rr",
    "id": "rr-weathertech-raceway-laguna-seca-modern-grand-prix",
-   "lastSeen": "2026-12-31T09:37:09Z",
+   "lastSeen": "2026-12-31T11:38:11Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
-     "13394": "2026-12-31T09:37:09Z"
+     "13394": "2026-12-31T11:38:11Z"
     },
     "cars": {
-     "Alpine A110 Cup": "2026-12-31T09:37:09Z"
+     "Alpine A110 Cup": "2026-12-31T11:38:11Z"
     },
     "classes": {
-     "Alpine A110 Cup": "2026-12-31T09:37:09Z"
+     "Alpine A110 Cup": "2026-12-31T11:38:11Z"
     }
    },
    "practiceMin": 5,
-   "servers": 3,
+   "servers": 5,
    "starts": [
-    "2026-12-28T11:30:00Z",
     "2026-12-28T13:30:00Z",
     "2026-12-28T15:30:00Z",
     "2026-12-29T03:30:00Z",
@@ -7211,7 +7177,8 @@
     "2026-12-31T01:30:00Z",
     "2026-12-31T03:30:00Z",
     "2026-12-31T07:30:00Z",
-    "2026-12-31T09:30:00Z"
+    "2026-12-31T09:30:00Z",
+    "2026-12-31T11:30:00Z"
    ],
    "title": "Alpine A110 Cup",
    "track": "WeatherTech Raceway Laguna Seca - Modern - Grand Prix",
@@ -7220,41 +7187,41 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-31T11:23:07Z",
+   "checked": "2026-12-31T11:38:11Z",
    "found": 6,
-   "lastOk": "2026-12-31T11:23:07Z",
+   "lastOk": "2026-12-31T11:38:11Z",
    "ok": true
   },
   "ams2": {
-   "checked": "2026-12-31T10:37:39Z",
+   "checked": "2026-12-31T11:38:11Z",
    "found": 7,
-   "lastOk": "2026-12-31T10:37:39Z",
+   "lastOk": "2026-12-31T11:38:11Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2026-12-31T11:08:00Z",
+   "checked": "2026-12-31T11:38:11Z",
    "found": 29,
-   "lastOk": "2026-12-31T11:08:00Z",
+   "lastOk": "2026-12-31T11:38:11Z",
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-31T11:33:10Z",
-   "feedUpdated": "2026-12-31T10:37:39Z",
+   "checked": "2026-12-31T11:38:11Z",
+   "feedUpdated": "2026-12-31T11:37:41Z",
    "found": 7,
-   "lastOk": "2026-12-31T11:33:10Z",
+   "lastOk": "2026-12-31T11:38:11Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2026-12-31T11:08:00Z",
+    "checked": "2026-12-31T11:38:11Z",
     "found": 2,
     "leadSec": {
-     "Mount Panorama Circuit - Mount Panorama": 235,
-     "N\u00fcrburgring - Nordschleife - NLS": 254
+     "N\u00fcrburgring - Nordschleife - NLS": 254,
+     "WeatherTech Raceway Laguna Seca - Modern - Grand Prix": 254
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2026-12-31T11:33:10Z",
+ "updated": "2026-12-31T11:38:11Z",
  "version": 1
 }
