@@ -5372,7 +5372,7 @@
    "game": "acevo",
    "id": "acevo-gt-trophy-kyalami-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-31T22:24:02Z",
+   "lastSeen": "2026-12-31T22:39:10Z",
    "starts": [
     "2026-12-28T23:45:00Z",
     "2026-12-30T01:45:00Z",
@@ -5424,9 +5424,8 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-31T22:24:02Z",
+   "lastSeen": "2026-12-31T22:39:10Z",
    "starts": [
-    "2026-12-28T22:30:00Z",
     "2026-12-28T23:00:00Z",
     "2026-12-28T23:30:00Z",
     "2026-12-29T00:00:00Z",
@@ -5552,7 +5551,8 @@
     "2026-12-31T21:30:00Z",
     "2026-12-31T22:00:00Z",
     "2026-12-31T22:30:00Z",
-    "2026-12-31T23:00:00Z"
+    "2026-12-31T23:00:00Z",
+    "2026-12-31T23:30:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Donington Park - GP",
@@ -5569,7 +5569,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-circuit-of-the-americas-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-31T22:24:02Z",
+   "lastSeen": "2026-12-31T22:39:10Z",
    "starts": [
     "2026-12-28T23:00:00Z",
     "2026-12-30T14:00:00Z",
@@ -5645,7 +5645,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-imola-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-31T22:24:02Z",
+   "lastSeen": "2026-12-31T22:39:10Z",
    "starts": [
     "2026-12-28T22:45:00Z",
     "2026-12-28T23:15:00Z",
@@ -5792,9 +5792,8 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-31T22:24:02Z",
+   "lastSeen": "2026-12-31T22:39:10Z",
    "starts": [
-    "2026-12-28T22:30:00Z",
     "2026-12-29T00:30:00Z",
     "2026-12-29T02:30:00Z",
     "2026-12-29T04:30:00Z",
@@ -5831,7 +5830,8 @@
     "2026-12-31T18:30:00Z",
     "2026-12-31T20:30:00Z",
     "2026-12-31T22:30:00Z",
-    "2027-01-01T00:30:00Z"
+    "2027-01-01T00:30:00Z",
+    "2027-01-01T02:30:00Z"
    ],
    "title": "The Ring",
    "track": "Nurburgring - 24h",
@@ -5848,7 +5848,7 @@
    "game": "acevo",
    "id": "acevo-vintage-trophy-oulton-park-international",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-31T22:24:02Z",
+   "lastSeen": "2026-12-31T22:39:10Z",
    "starts": [
     "2026-12-29T01:45:00Z",
     "2026-12-29T03:45:00Z",
@@ -7103,9 +7103,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-31T22:24:02Z",
+   "checked": "2026-12-31T22:39:10Z",
    "found": 6,
-   "lastOk": "2026-12-31T22:24:02Z",
+   "lastOk": "2026-12-31T22:39:10Z",
    "ok": true
   },
   "ams2": {
@@ -7121,10 +7121,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-31T22:34:09Z",
+   "checked": "2026-12-31T22:39:10Z",
    "feedUpdated": "2026-12-31T21:38:08Z",
    "found": 7,
-   "lastOk": "2026-12-31T22:34:09Z",
+   "lastOk": "2026-12-31T22:39:10Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-31T22:24:02Z",
@@ -7139,6 +7139,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-31T22:34:09Z",
+ "updated": "2026-12-31T22:39:10Z",
  "version": 1
 }
