@@ -5532,7 +5532,7 @@
    "game": "acevo",
    "id": "acevo-gt-trophy-kyalami-gp",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-31T09:37:09Z",
+   "lastSeen": "2026-12-31T09:52:25Z",
    "starts": [
     "2026-12-28T11:45:00Z",
     "2026-12-28T13:45:00Z",
@@ -5590,7 +5590,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-31T09:37:09Z",
+   "lastSeen": "2026-12-31T09:52:25Z",
    "starts": [
     "2026-12-28T10:00:00Z",
     "2026-12-28T10:30:00Z",
@@ -5732,7 +5732,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-circuit-of-the-americas-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2026-12-31T09:37:09Z",
+   "lastSeen": "2026-12-31T09:52:25Z",
    "starts": [
     "2026-12-28T14:00:00Z",
     "2026-12-28T17:00:00Z",
@@ -5811,7 +5811,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-imola-gp",
    "kind": "Quick Race",
-   "lastSeen": "2026-12-31T09:37:09Z",
+   "lastSeen": "2026-12-31T09:52:25Z",
    "starts": [
     "2026-12-28T10:15:00Z",
     "2026-12-28T10:45:00Z",
@@ -5937,7 +5937,8 @@
     "2026-12-31T08:45:00Z",
     "2026-12-31T09:15:00Z",
     "2026-12-31T09:45:00Z",
-    "2026-12-31T10:15:00Z"
+    "2026-12-31T10:15:00Z",
+    "2026-12-31T10:45:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Imola - GP",
@@ -5954,7 +5955,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-31T09:37:09Z",
+   "lastSeen": "2026-12-31T09:52:25Z",
    "starts": [
     "2026-12-28T10:30:00Z",
     "2026-12-28T12:30:00Z",
@@ -6009,7 +6010,7 @@
    "game": "acevo",
    "id": "acevo-vintage-trophy-oulton-park-international",
    "kind": "Daily Race",
-   "lastSeen": "2026-12-31T09:37:09Z",
+   "lastSeen": "2026-12-31T09:52:25Z",
    "starts": [
     "2026-12-29T01:45:00Z",
     "2026-12-29T03:45:00Z",
@@ -6028,7 +6029,8 @@
     "2026-12-31T05:45:00Z",
     "2026-12-31T07:45:00Z",
     "2026-12-31T09:45:00Z",
-    "2026-12-31T11:45:00Z"
+    "2026-12-31T11:45:00Z",
+    "2026-12-31T13:45:00Z"
    ],
    "title": "Vintage Trophy",
    "track": "Oulton Park - International",
@@ -6647,7 +6649,6 @@
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-28T09:45:00Z",
     "2026-12-28T10:45:00Z",
     "2026-12-28T11:45:00Z",
     "2026-12-28T12:45:00Z",
@@ -7241,9 +7242,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2026-12-31T09:37:09Z",
+   "checked": "2026-12-31T09:52:25Z",
    "found": 6,
-   "lastOk": "2026-12-31T09:37:09Z",
+   "lastOk": "2026-12-31T09:52:25Z",
    "ok": true
   },
   "ams2": {
@@ -7259,10 +7260,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2026-12-31T09:47:23Z",
+   "checked": "2026-12-31T09:52:25Z",
    "feedUpdated": "2026-12-31T08:37:33Z",
    "found": 7,
-   "lastOk": "2026-12-31T09:47:23Z",
+   "lastOk": "2026-12-31T09:52:25Z",
    "ok": true,
    "serverCheck": {
     "checked": "2026-12-31T09:37:09Z",
@@ -7275,6 +7276,6 @@
    "via": "feed"
   }
  },
- "updated": "2026-12-31T09:47:23Z",
+ "updated": "2026-12-31T09:52:25Z",
  "version": 1
 }
