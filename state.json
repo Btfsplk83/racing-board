@@ -7200,10 +7200,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2027-01-01T20:11:07Z",
+   "checked": "2027-01-01T20:16:08Z",
    "feedUpdated": "2027-01-01T19:39:08Z",
    "found": 7,
-   "lastOk": "2027-01-01T20:11:07Z",
+   "lastOk": "2027-01-01T20:16:08Z",
    "ok": true,
    "serverCheck": {
     "checked": "2027-01-01T19:55:46Z",
@@ -7219,6 +7219,6 @@
    "via": "feed"
   }
  },
- "updated": "2027-01-01T20:11:07Z",
+ "updated": "2027-01-01T20:16:08Z",
  "version": 1
 }
