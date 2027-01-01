@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2027-01-01T06:59:24Z",
-  "lastOk": "2027-01-01T06:59:24Z",
+  "fetched": "2027-01-01T08:00:04Z",
+  "lastOk": "2027-01-01T08:00:04Z",
   "rows": [
    {
     "classes": [
@@ -299,8 +299,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2027-01-01T07:29:48Z",
-  "lastOk": "2027-01-01T07:29:48Z",
+  "fetched": "2027-01-01T08:00:04Z",
+  "lastOk": "2027-01-01T08:00:04Z",
   "rows": [
    {
     "cars": [
@@ -1436,10 +1436,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2027-01-01T07:40:00Z",
      "2027-01-01T09:40:00Z",
      "2027-01-01T11:40:00Z",
-     "2027-01-01T13:40:00Z"
+     "2027-01-01T13:40:00Z",
+     "2027-01-01T15:40:00Z"
     ],
     "title": "TCR Cup",
     "track": "Sebring LFM (Standing)",
@@ -1497,10 +1497,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2027-01-01T07:40:00Z",
      "2027-01-01T09:40:00Z",
      "2027-01-01T11:40:00Z",
-     "2027-01-01T13:40:00Z"
+     "2027-01-01T13:40:00Z",
+     "2027-01-01T15:40:00Z"
     ],
     "title": "Daytona Prototypes",
     "track": "Montreal LFM Rolling Start",
@@ -1664,8 +1664,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2027-01-01T06:38:32Z",
-  "fetched": "2027-01-01T06:59:24Z",
+  "feedUpdated": "2027-01-01T07:38:35Z",
+  "fetched": "2027-01-01T08:00:04Z",
   "series": [
    {
     "anchors": [
@@ -5235,7 +5235,7 @@
   "Hockenheimring - Modern - Grand Prix": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2027-01-01T06:59:24Z"
+   "seen": "2027-01-01T08:00:04Z"
   },
   "Mantorp Park - Short Circuit": {
    "practiceMin": 5,
@@ -5255,7 +5255,7 @@
   "Mount Panorama Circuit - Mount Panorama": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2027-01-01T06:59:24Z"
+   "seen": "2027-01-01T08:00:04Z"
   },
   "N\u00fcrburgring - Grand Prix - Sprint Fast Chicane": {
    "practiceMin": 5,
@@ -5268,9 +5268,9 @@
    "seen": "2026-12-21T02:08:55Z"
   },
   "N\u00fcrburgring - Nordschleife - NLS": {
-   "practiceMin": 10,
-   "sec": 243,
-   "seen": "2027-01-01T02:26:35Z"
+   "practiceMin": 5,
+   "sec": 246,
+   "seen": "2027-01-01T08:00:04Z"
   },
   "N\u00fcrburgring - Nordschleife - Nordschleife": {
    "practiceMin": 5,
@@ -5372,7 +5372,7 @@
    "game": "acevo",
    "id": "acevo-gt-trophy-kyalami-gp",
    "kind": "Daily Race",
-   "lastSeen": "2027-01-01T07:44:58Z",
+   "lastSeen": "2027-01-01T08:00:04Z",
    "starts": [
     "2026-12-30T01:45:00Z",
     "2026-12-30T03:45:00Z",
@@ -5427,9 +5427,8 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2027-01-01T07:44:58Z",
+   "lastSeen": "2027-01-01T08:00:04Z",
    "starts": [
-    "2026-12-29T08:00:00Z",
     "2026-12-29T08:30:00Z",
     "2026-12-29T09:00:00Z",
     "2026-12-29T09:30:00Z",
@@ -5556,7 +5555,8 @@
     "2027-01-01T07:00:00Z",
     "2027-01-01T07:30:00Z",
     "2027-01-01T08:00:00Z",
-    "2027-01-01T08:30:00Z"
+    "2027-01-01T08:30:00Z",
+    "2027-01-01T09:00:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Donington Park - GP",
@@ -5573,7 +5573,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-circuit-of-the-americas-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2027-01-01T07:44:58Z",
+   "lastSeen": "2027-01-01T08:00:04Z",
    "starts": [
     "2026-12-30T14:00:00Z",
     "2026-12-30T17:00:00Z",
@@ -5648,9 +5648,8 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-imola-gp",
    "kind": "Quick Race",
-   "lastSeen": "2027-01-01T07:44:58Z",
+   "lastSeen": "2027-01-01T08:00:04Z",
    "starts": [
-    "2026-12-29T07:45:00Z",
     "2026-12-29T08:15:00Z",
     "2026-12-29T08:45:00Z",
     "2026-12-29T09:15:00Z",
@@ -5796,7 +5795,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2027-01-01T07:44:58Z",
+   "lastSeen": "2027-01-01T08:00:04Z",
    "starts": [
     "2026-12-29T08:30:00Z",
     "2026-12-29T10:30:00Z",
@@ -5852,9 +5851,8 @@
    "game": "acevo",
    "id": "acevo-vintage-trophy-oulton-park-international",
    "kind": "Daily Race",
-   "lastSeen": "2027-01-01T07:44:58Z",
+   "lastSeen": "2027-01-01T08:00:04Z",
    "starts": [
-    "2026-12-29T07:45:00Z",
     "2026-12-29T09:45:00Z",
     "2026-12-29T11:45:00Z",
     "2026-12-29T13:45:00Z",
@@ -6391,7 +6389,6 @@
     13141,
     13150,
     13160,
-    13164,
     13172,
     13174,
     13190,
@@ -6431,7 +6428,7 @@
    "firstSeen": "2026-12-28T09:41:15Z",
    "game": "rr",
    "id": "rr-hockenheimring-modern-grand-prix",
-   "lastSeen": "2027-01-01T06:59:24Z",
+   "lastSeen": "2027-01-01T08:00:04Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
@@ -6444,30 +6441,29 @@
      "13141": "2027-01-01T04:58:09Z",
      "13150": "2027-01-01T00:55:36Z",
      "13160": "2027-01-01T04:58:09Z",
-     "13164": "2026-12-31T23:54:54Z",
      "13172": "2027-01-01T05:58:48Z",
      "13174": "2027-01-01T02:56:48Z",
      "13190": "2027-01-01T02:56:48Z",
      "13572": "2027-01-01T06:59:24Z",
-     "13591": "2027-01-01T05:58:48Z",
-     "13594": "2027-01-01T05:58:48Z",
+     "13591": "2027-01-01T08:00:04Z",
+     "13594": "2027-01-01T08:00:04Z",
      "13597": "2027-01-01T06:59:24Z",
      "13603": "2027-01-01T04:58:09Z",
-     "13617": "2027-01-01T04:58:09Z",
-     "13620": "2027-01-01T04:58:09Z"
+     "13617": "2027-01-01T08:00:04Z",
+     "13620": "2027-01-01T08:00:04Z"
     },
     "cars": {
      "Aston Martin Vantage AMR GT3 EVO DTM": "2027-01-01T04:58:09Z",
      "Audi R8 LMS GT3 EVO II DTM": "2027-01-01T02:56:48Z",
      "BMW M4 GT3 DTM": "2027-01-01T06:59:24Z",
-     "BMW M4 GT3 EVO DTM": "2027-01-01T05:58:48Z",
+     "BMW M4 GT3 EVO DTM": "2027-01-01T08:00:04Z",
      "BMW M6 GT3 DTM": "2027-01-01T04:58:09Z",
      "Ferrari 296 GT3 DTM": "2027-01-01T04:58:09Z",
-     "Ford Mustang GT3 EVO DTM": "2027-01-01T05:58:48Z",
+     "Ford Mustang GT3 EVO DTM": "2027-01-01T08:00:04Z",
      "Lamborghini Hurac\u00e1n GT3 EVO II DTM": "2027-01-01T04:58:09Z",
-     "Lamborghini Temerario GT3 DTM": "2027-01-01T05:58:48Z",
+     "Lamborghini Temerario GT3 DTM": "2027-01-01T08:00:04Z",
      "McLaren 720S GT3 DTM": "2027-01-01T00:55:36Z",
-     "McLaren 720S GT3 EVO DTM": "2027-01-01T04:58:09Z",
+     "McLaren 720S GT3 EVO DTM": "2027-01-01T08:00:04Z",
      "Mercedes-AMG GT3 2020 DTM": "2027-01-01T06:59:24Z",
      "Porsche 911 GT3 R (2019) DTM": "2027-01-01T05:58:48Z",
      "Porsche 911 GT3 R (992) DTM": "2027-01-01T00:55:36Z",
@@ -6478,13 +6474,12 @@
      "DTM 2023": "2027-01-01T06:59:24Z",
      "DTM 2024": "2027-01-01T04:58:09Z",
      "DTM 2025": "2027-01-01T05:58:48Z",
-     "DTM 2026": "2027-01-01T06:59:24Z"
+     "DTM 2026": "2027-01-01T08:00:04Z"
     }
    },
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-29T07:45:00Z",
     "2026-12-29T08:45:00Z",
     "2026-12-29T13:45:00Z",
     "2026-12-29T14:45:00Z",
@@ -6536,7 +6531,8 @@
     "2027-01-01T03:45:00Z",
     "2027-01-01T04:45:00Z",
     "2027-01-01T05:45:00Z",
-    "2027-01-01T06:45:00Z"
+    "2027-01-01T06:45:00Z",
+    "2027-01-01T07:45:00Z"
    ],
    "title": "DTM 2021 + DTM 2023 + DTM 2024 + DTM 2025 + DTM 2026",
    "track": "Hockenheimring - Modern - Grand Prix",
@@ -6592,10 +6588,12 @@
     13572,
     13594,
     13597,
+    13603,
     13617,
     13620
    ],
    "cars": [
+    "Aston Martin Vantage AMR GT3 EVO DTM",
     "Audi R8 LMS GT3 EVO II DTM",
     "BMW M4 GT3",
     "BMW M4 GT3 EVO DTM",
@@ -6618,51 +6616,52 @@
    "firstSeen": "2026-12-28T07:09:41Z",
    "game": "rr",
    "id": "rr-mount-panorama-circuit-mount-panorama",
-   "lastSeen": "2027-01-01T06:59:24Z",
+   "lastSeen": "2027-01-01T08:00:04Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
      "11536": "2027-01-01T06:59:24Z",
-     "12090": "2027-01-01T06:59:24Z",
+     "12090": "2027-01-01T08:00:04Z",
      "12771": "2027-01-01T03:57:32Z",
      "12792": "2027-01-01T03:57:32Z",
      "12807": "2027-01-01T06:59:24Z",
-     "13141": "2027-01-01T06:59:24Z",
+     "13141": "2027-01-01T08:00:04Z",
      "13150": "2027-01-01T06:59:24Z",
-     "13164": "2027-01-01T04:58:09Z",
+     "13164": "2027-01-01T08:00:04Z",
      "13172": "2027-01-01T05:58:48Z",
-     "13174": "2027-01-01T03:57:32Z",
-     "13190": "2027-01-01T05:58:48Z",
-     "13572": "2027-01-01T06:59:24Z",
-     "13594": "2027-01-01T06:59:24Z",
-     "13597": "2027-01-01T06:59:24Z",
-     "13617": "2027-01-01T06:59:24Z",
+     "13174": "2027-01-01T08:00:04Z",
+     "13190": "2027-01-01T08:00:04Z",
+     "13572": "2027-01-01T08:00:04Z",
+     "13594": "2027-01-01T08:00:04Z",
+     "13597": "2027-01-01T08:00:04Z",
+     "13603": "2027-01-01T08:00:04Z",
+     "13617": "2027-01-01T08:00:04Z",
      "13620": "2027-01-01T06:59:24Z"
     },
     "cars": {
-     "Audi R8 LMS GT3 EVO II DTM": "2027-01-01T05:58:48Z",
+     "Aston Martin Vantage AMR GT3 EVO DTM": "2027-01-01T08:00:04Z",
+     "Audi R8 LMS GT3 EVO II DTM": "2027-01-01T08:00:04Z",
      "BMW M4 GT3": "2027-01-01T06:59:24Z",
-     "BMW M4 GT3 EVO DTM": "2027-01-01T06:59:24Z",
-     "Ferrari 296 GT3 DTM": "2027-01-01T06:59:24Z",
+     "BMW M4 GT3 EVO DTM": "2027-01-01T08:00:04Z",
+     "Ferrari 296 GT3 DTM": "2027-01-01T08:00:04Z",
      "Lamborghini Hurac\u00e1n GT3 EVO II": "2027-01-01T03:57:32Z",
-     "Lamborghini Temerario GT3 DTM": "2027-01-01T06:59:24Z",
-     "McLaren 720S GT3 EVO DTM": "2027-01-01T06:59:24Z",
-     "Mercedes-AMG GT3 2020 DTM": "2027-01-01T06:59:24Z",
-     "Porsche 911 GT3 R (992)": "2027-01-01T06:59:24Z",
+     "Lamborghini Temerario GT3 DTM": "2027-01-01T08:00:04Z",
+     "McLaren 720S GT3 EVO DTM": "2027-01-01T08:00:04Z",
+     "Mercedes-AMG GT3 2020 DTM": "2027-01-01T08:00:04Z",
+     "Porsche 911 GT3 R (992)": "2027-01-01T08:00:04Z",
      "Porsche 911 GT3 R (992) DTM": "2027-01-01T06:59:24Z",
-     "Porsche 911 GT3 R (992.2) DTM": "2027-01-01T06:59:24Z"
+     "Porsche 911 GT3 R (992.2) DTM": "2027-01-01T08:00:04Z"
     },
     "classes": {
      "DTM 2024": "2027-01-01T06:59:24Z",
-     "DTM 2025": "2027-01-01T06:59:24Z",
-     "DTM 2026": "2027-01-01T06:59:24Z",
-     "GTR 3": "2027-01-01T06:59:24Z"
+     "DTM 2025": "2027-01-01T08:00:04Z",
+     "DTM 2026": "2027-01-01T08:00:04Z",
+     "GTR 3": "2027-01-01T08:00:04Z"
     }
    },
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-29T08:00:00Z",
     "2026-12-29T09:00:00Z",
     "2026-12-29T13:00:00Z",
     "2026-12-29T14:00:00Z",
@@ -6701,7 +6700,8 @@
     "2027-01-01T04:00:00Z",
     "2027-01-01T05:00:00Z",
     "2027-01-01T06:00:00Z",
-    "2027-01-01T07:00:00Z"
+    "2027-01-01T07:00:00Z",
+    "2027-01-01T08:00:00Z"
    ],
    "title": "DTM 2024 + DTM 2025 + DTM 2026 + GTR 3",
    "track": "Mount Panorama Circuit - Mount Panorama",
@@ -6710,25 +6710,21 @@
   "rr-n-rburgring-nordschleife-nls": {
    "carIds": [
     7011,
-    7029,
+    7105,
     7125,
     7853,
     7856,
     7859,
-    9278,
     9467,
-    10371,
+    10345,
     10397,
-    10401,
     11318,
     11320,
     11323,
     11325,
-    11328,
     12012
    ],
    "cars": [
-    "Alfa Romeo Giulietta TCR",
     "Audi RS 3 LMS",
     "Audi RS 3 LMS 2021",
     "CUPRA Leon Competici\u00f3n",
@@ -6736,7 +6732,6 @@
     "Hyundai Elantra TCR 2021",
     "Hyundai Elantra TCR 2022",
     "Hyundai i30 N TCR",
-    "Lynk & Co 03 TCR",
     "Porsche 911 GT3 Cup (992) Endurance",
     "Renault M\u00e9gane RS TCR",
     "Volkswagen Golf GTI TCR"
@@ -6749,59 +6744,53 @@
     "WTCR 2021",
     "WTCR 2022"
    ],
-   "durationMin": null,
+   "durationMin": 30,
    "firstSeen": "2026-11-17T02:29:47Z",
    "game": "rr",
    "id": "rr-n-rburgring-nordschleife-nls",
-   "lastSeen": "2027-01-01T02:26:35Z",
-   "leadSec": 243,
+   "lastSeen": "2027-01-01T08:00:04Z",
+   "leadSec": 246,
    "pool": {
     "carIds": {
-     "10371": "2026-12-31T19:24:10Z",
+     "10345": "2027-01-01T08:00:04Z",
      "10397": "2027-01-01T01:26:00Z",
-     "10401": "2026-12-31T19:24:10Z",
-     "11318": "2027-01-01T01:26:00Z",
+     "11318": "2027-01-01T08:00:04Z",
      "11320": "2027-01-01T01:26:00Z",
-     "11323": "2026-12-31T19:24:10Z",
-     "11325": "2027-01-01T01:26:00Z",
-     "11328": "2026-12-31T19:24:10Z",
+     "11323": "2027-01-01T08:00:04Z",
+     "11325": "2027-01-01T08:00:04Z",
      "12012": "2027-01-01T02:26:35Z",
      "7011": "2027-01-01T01:26:00Z",
-     "7029": "2026-12-31T19:24:10Z",
+     "7105": "2027-01-01T08:00:04Z",
      "7125": "2027-01-01T01:26:00Z",
-     "7853": "2027-01-01T01:26:00Z",
-     "7856": "2026-12-31T19:24:10Z",
+     "7853": "2027-01-01T08:00:04Z",
+     "7856": "2027-01-01T08:00:04Z",
      "7859": "2027-01-01T01:26:00Z",
-     "9278": "2026-12-31T19:24:10Z",
      "9467": "2027-01-01T01:26:00Z"
     },
     "cars": {
-     "Alfa Romeo Giulietta TCR": "2026-12-31T19:24:10Z",
      "Audi RS 3 LMS": "2027-01-01T01:26:00Z",
-     "Audi RS 3 LMS 2021": "2027-01-01T01:26:00Z",
-     "CUPRA Leon Competici\u00f3n": "2026-12-31T19:24:10Z",
-     "Honda Civic TCR": "2027-01-01T01:26:00Z",
+     "Audi RS 3 LMS 2021": "2027-01-01T08:00:04Z",
+     "CUPRA Leon Competici\u00f3n": "2027-01-01T08:00:04Z",
+     "Honda Civic TCR": "2027-01-01T08:00:04Z",
      "Hyundai Elantra TCR 2021": "2027-01-01T01:26:00Z",
-     "Hyundai Elantra TCR 2022": "2027-01-01T01:26:00Z",
-     "Hyundai i30 N TCR": "2026-12-31T19:24:10Z",
-     "Lynk & Co 03 TCR": "2026-12-31T19:24:10Z",
+     "Hyundai Elantra TCR 2022": "2027-01-01T08:00:04Z",
+     "Hyundai i30 N TCR": "2027-01-01T08:00:04Z",
      "Porsche 911 GT3 Cup (992) Endurance": "2027-01-01T02:26:35Z",
      "Renault M\u00e9gane RS TCR": "2027-01-01T01:26:00Z",
-     "Volkswagen Golf GTI TCR": "2027-01-01T01:26:00Z"
+     "Volkswagen Golf GTI TCR": "2027-01-01T08:00:04Z"
     },
     "classes": {
      "Porsche 992 GT3 Cup": "2027-01-01T02:26:35Z",
-     "WTCR 2018": "2027-01-01T01:26:00Z",
-     "WTCR 2019": "2027-01-01T01:26:00Z",
+     "WTCR 2018": "2027-01-01T08:00:04Z",
+     "WTCR 2019": "2027-01-01T08:00:04Z",
      "WTCR 2020": "2027-01-01T01:26:00Z",
-     "WTCR 2021": "2027-01-01T01:26:00Z",
-     "WTCR 2022": "2027-01-01T01:26:00Z"
+     "WTCR 2021": "2027-01-01T08:00:04Z",
+     "WTCR 2022": "2027-01-01T08:00:04Z"
     }
    },
-   "practiceMin": 10,
+   "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-29T08:00:00Z",
     "2026-12-29T17:00:00Z",
     "2026-12-29T18:00:00Z",
     "2026-12-29T21:00:00Z",
@@ -6824,7 +6813,8 @@
     "2026-12-31T20:00:00Z",
     "2026-12-31T22:00:00Z",
     "2027-01-01T01:00:00Z",
-    "2027-01-01T02:00:00Z"
+    "2027-01-01T02:00:00Z",
+    "2027-01-01T08:00:00Z"
    ],
    "title": "Porsche 992 GT3 Cup + WTCR 2018 + WTCR 2019 + WTCR 2020 + WTCR 2021 + WTCR 2022",
    "track": "N\u00fcrburgring - Nordschleife - NLS",
@@ -7067,41 +7057,42 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2027-01-01T07:44:58Z",
+   "checked": "2027-01-01T08:00:04Z",
    "found": 6,
-   "lastOk": "2027-01-01T07:44:58Z",
+   "lastOk": "2027-01-01T08:00:04Z",
    "ok": true
   },
   "ams2": {
-   "checked": "2027-01-01T06:59:24Z",
+   "checked": "2027-01-01T08:00:04Z",
    "found": 7,
-   "lastOk": "2027-01-01T06:59:24Z",
+   "lastOk": "2027-01-01T08:00:04Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2027-01-01T07:29:48Z",
+   "checked": "2027-01-01T08:00:04Z",
    "found": 25,
-   "lastOk": "2027-01-01T07:29:48Z",
+   "lastOk": "2027-01-01T08:00:04Z",
    "ok": true
   },
   "rr": {
-   "checked": "2027-01-01T07:50:02Z",
-   "feedUpdated": "2027-01-01T06:38:32Z",
+   "checked": "2027-01-01T08:00:04Z",
+   "feedUpdated": "2027-01-01T07:38:35Z",
    "found": 7,
-   "lastOk": "2027-01-01T07:50:02Z",
+   "lastOk": "2027-01-01T08:00:04Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2027-01-01T07:29:48Z",
-    "found": 2,
+    "checked": "2027-01-01T08:00:04Z",
+    "found": 3,
     "leadSec": {
-     "Circuit de Spa-Francorchamps - 1995 - Grand Prix": 254,
-     "WeatherTech Raceway Laguna Seca - Modern - Grand Prix": 254
+     "Hockenheimring - Modern - Grand Prix": 254,
+     "Mount Panorama Circuit - Mount Panorama": 254,
+     "N\u00fcrburgring - Nordschleife - NLS": 246
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2027-01-01T07:50:02Z",
+ "updated": "2027-01-01T08:00:04Z",
  "version": 1
 }
