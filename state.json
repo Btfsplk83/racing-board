@@ -299,8 +299,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2027-01-01T05:58:48Z",
-  "lastOk": "2027-01-01T05:58:48Z",
+  "fetched": "2027-01-01T06:29:12Z",
+  "lastOk": "2027-01-01T06:29:12Z",
   "rows": [
    {
     "cars": [
@@ -1301,10 +1301,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2027-01-01T06:20:00Z",
      "2027-01-01T08:20:00Z",
      "2027-01-01T10:20:00Z",
-     "2027-01-01T12:20:00Z"
+     "2027-01-01T12:20:00Z",
+     "2027-01-01T14:20:00Z"
     ],
     "title": "Open Wheel Championship",
     "track": "Montreal LFM",
@@ -1367,10 +1367,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2027-01-01T06:20:00Z",
      "2027-01-01T08:20:00Z",
      "2027-01-01T10:20:00Z",
-     "2027-01-01T12:20:00Z"
+     "2027-01-01T12:20:00Z",
+     "2027-01-01T14:20:00Z"
     ],
     "title": "Mazda Cup",
     "track": "Bathurst",
@@ -5210,7 +5210,7 @@
   "Circuit de Spa-Francorchamps - 1995 - Grand Prix": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2027-01-01T05:28:33Z"
+   "seen": "2027-01-01T06:29:12Z"
   },
   "Circuit de Spa-Francorchamps - Modern - Grand Prix": {
    "practiceMin": 10,
@@ -5320,7 +5320,7 @@
   "Suzuka International Racing Course - Grand Prix": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2027-01-01T04:27:56Z"
+   "seen": "2027-01-01T06:29:12Z"
   },
   "Twin Ring Motegi - Road Course": {
    "practiceMin": 5,
@@ -5372,7 +5372,7 @@
    "game": "acevo",
    "id": "acevo-gt-trophy-kyalami-gp",
    "kind": "Daily Race",
-   "lastSeen": "2027-01-01T06:14:08Z",
+   "lastSeen": "2027-01-01T06:29:12Z",
    "starts": [
     "2026-12-30T01:45:00Z",
     "2026-12-30T03:45:00Z",
@@ -5426,7 +5426,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2027-01-01T06:14:08Z",
+   "lastSeen": "2027-01-01T06:29:12Z",
    "starts": [
     "2026-12-29T06:30:00Z",
     "2026-12-29T07:00:00Z",
@@ -5572,7 +5572,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-circuit-of-the-americas-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2027-01-01T06:14:08Z",
+   "lastSeen": "2027-01-01T06:29:12Z",
    "starts": [
     "2026-12-30T14:00:00Z",
     "2026-12-30T17:00:00Z",
@@ -5647,9 +5647,8 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-imola-gp",
    "kind": "Quick Race",
-   "lastSeen": "2027-01-01T06:14:08Z",
+   "lastSeen": "2027-01-01T06:29:12Z",
    "starts": [
-    "2026-12-29T06:15:00Z",
     "2026-12-29T06:45:00Z",
     "2026-12-29T07:15:00Z",
     "2026-12-29T07:45:00Z",
@@ -5777,7 +5776,8 @@
     "2027-01-01T05:15:00Z",
     "2027-01-01T05:45:00Z",
     "2027-01-01T06:15:00Z",
-    "2027-01-01T06:45:00Z"
+    "2027-01-01T06:45:00Z",
+    "2027-01-01T07:15:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Imola - GP",
@@ -5794,7 +5794,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2027-01-01T06:14:08Z",
+   "lastSeen": "2027-01-01T06:29:12Z",
    "starts": [
     "2026-12-29T06:30:00Z",
     "2026-12-29T08:30:00Z",
@@ -5850,7 +5850,7 @@
    "game": "acevo",
    "id": "acevo-vintage-trophy-oulton-park-international",
    "kind": "Daily Race",
-   "lastSeen": "2027-01-01T06:14:08Z",
+   "lastSeen": "2027-01-01T06:29:12Z",
    "starts": [
     "2026-12-29T07:45:00Z",
     "2026-12-29T09:45:00Z",
@@ -6052,43 +6052,42 @@
    "firstSeen": "2026-12-28T11:12:33Z",
    "game": "rr",
    "id": "rr-circuit-de-spa-francorchamps-1995-grand-prix",
-   "lastSeen": "2027-01-01T05:28:33Z",
+   "lastSeen": "2027-01-01T06:29:12Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
      "12556": "2027-01-01T05:28:33Z",
-     "12561": "2027-01-01T05:28:33Z",
+     "12561": "2027-01-01T06:29:12Z",
      "12652": "2027-01-01T04:27:56Z",
-     "12829": "2027-01-01T05:28:33Z",
+     "12829": "2027-01-01T06:29:12Z",
      "13049": "2027-01-01T05:28:33Z",
-     "13065": "2027-01-01T02:26:35Z",
-     "13183": "2027-01-01T05:28:33Z",
+     "13065": "2027-01-01T06:29:12Z",
+     "13183": "2027-01-01T06:29:12Z",
      "13539": "2027-01-01T04:27:56Z",
      "13548": "2027-01-01T01:26:00Z",
-     "14155": "2027-01-01T05:28:33Z",
+     "14155": "2027-01-01T06:29:12Z",
      "8645": "2027-01-01T05:28:33Z"
     },
     "cars": {
      "Alfa Romeo 156 Super Touring": "2027-01-01T05:28:33Z",
-     "Audi A4 Super Touring 1995": "2027-01-01T05:28:33Z",
+     "Audi A4 Super Touring 1995": "2027-01-01T06:29:12Z",
      "BMW 320i E36 Super Touring": "2027-01-01T05:28:33Z",
      "Ford Mondeo Super Touring": "2027-01-01T01:26:00Z",
      "Honda Accord Super Touring": "2027-01-01T05:28:33Z",
-     "Katsura ST2000": "2027-01-01T05:28:33Z",
-     "Opel Vectra Super Touring": "2027-01-01T02:26:35Z",
+     "Katsura ST2000": "2027-01-01T06:29:12Z",
+     "Opel Vectra Super Touring": "2027-01-01T06:29:12Z",
      "Peugeot 406 Super Touring 1998": "2027-01-01T04:27:56Z",
-     "Renault Laguna Super Touring": "2027-01-01T05:28:33Z",
+     "Renault Laguna Super Touring": "2027-01-01T06:29:12Z",
      "Volvo 850 Super Touring": "2027-01-01T04:27:56Z",
-     "Volvo S40 Super Touring": "2027-01-01T05:28:33Z"
+     "Volvo S40 Super Touring": "2027-01-01T06:29:12Z"
     },
     "classes": {
-     "Super Touring": "2027-01-01T05:28:33Z"
+     "Super Touring": "2027-01-01T06:29:12Z"
     }
    },
    "practiceMin": 5,
    "servers": 1,
    "starts": [
-    "2026-12-29T06:15:00Z",
     "2026-12-29T07:15:00Z",
     "2026-12-29T08:15:00Z",
     "2026-12-29T09:15:00Z",
@@ -6142,7 +6141,8 @@
     "2027-01-01T02:15:00Z",
     "2027-01-01T03:15:00Z",
     "2027-01-01T04:15:00Z",
-    "2027-01-01T05:15:00Z"
+    "2027-01-01T05:15:00Z",
+    "2027-01-01T06:15:00Z"
    ],
    "title": "Super Touring",
    "track": "Circuit de Spa-Francorchamps - 1995 - Grand Prix",
@@ -6984,17 +6984,17 @@
    "firstSeen": "2026-12-21T08:12:49Z",
    "game": "rr",
    "id": "rr-suzuka-international-racing-course-grand-prix",
-   "lastSeen": "2027-01-01T04:27:56Z",
+   "lastSeen": "2027-01-01T06:29:12Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
-     "5051": "2027-01-01T04:27:56Z"
+     "5051": "2027-01-01T06:29:12Z"
     },
     "cars": {
-     "Tatuus F4": "2027-01-01T04:27:56Z"
+     "Tatuus F4": "2027-01-01T06:29:12Z"
     },
     "classes": {
-     "Tatuus F4 Cup": "2027-01-01T04:27:56Z"
+     "Tatuus F4 Cup": "2027-01-01T06:29:12Z"
     }
    },
    "practiceMin": 5,
@@ -7019,7 +7019,8 @@
     "2026-12-31T08:30:00Z",
     "2026-12-31T10:30:00Z",
     "2026-12-31T16:30:00Z",
-    "2027-01-01T04:30:00Z"
+    "2027-01-01T04:30:00Z",
+    "2027-01-01T06:30:00Z"
    ],
    "title": "Tatuus F4 Cup",
    "track": "Suzuka International Racing Course - Grand Prix",
@@ -7083,9 +7084,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2027-01-01T06:14:08Z",
+   "checked": "2027-01-01T06:29:12Z",
    "found": 6,
-   "lastOk": "2027-01-01T06:14:08Z",
+   "lastOk": "2027-01-01T06:29:12Z",
    "ok": true
   },
   "ams2": {
@@ -7095,29 +7096,29 @@
    "ok": true
   },
   "lfm": {
-   "checked": "2027-01-01T05:58:48Z",
+   "checked": "2027-01-01T06:29:12Z",
    "found": 25,
-   "lastOk": "2027-01-01T05:58:48Z",
+   "lastOk": "2027-01-01T06:29:12Z",
    "ok": true
   },
   "rr": {
-   "checked": "2027-01-01T06:19:11Z",
+   "checked": "2027-01-01T06:29:12Z",
    "feedUpdated": "2027-01-01T05:38:30Z",
    "found": 7,
-   "lastOk": "2027-01-01T06:19:11Z",
+   "lastOk": "2027-01-01T06:29:12Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2027-01-01T05:58:48Z",
+    "checked": "2027-01-01T06:29:12Z",
     "found": 2,
     "leadSec": {
-     "Hockenheimring - Modern - Grand Prix": 254,
-     "Mount Panorama Circuit - Mount Panorama": 254
+     "Circuit de Spa-Francorchamps - 1995 - Grand Prix": 254,
+     "Suzuka International Racing Course - Grand Prix": 254
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2027-01-01T06:19:11Z",
+ "updated": "2027-01-01T06:29:12Z",
  "version": 1
 }
