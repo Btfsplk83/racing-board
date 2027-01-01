@@ -7197,10 +7197,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2027-01-01T19:10:29Z",
+   "checked": "2027-01-01T19:15:31Z",
    "feedUpdated": "2027-01-01T18:39:05Z",
    "found": 7,
-   "lastOk": "2027-01-01T19:10:29Z",
+   "lastOk": "2027-01-01T19:15:31Z",
    "ok": true,
    "serverCheck": {
     "checked": "2027-01-01T18:55:08Z",
@@ -7213,6 +7213,6 @@
    "via": "feed"
   }
  },
- "updated": "2027-01-01T19:10:29Z",
+ "updated": "2027-01-01T19:15:31Z",
  "version": 1
 }
