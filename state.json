@@ -6925,10 +6925,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2027-01-02T19:42:14Z",
+   "checked": "2027-01-02T19:47:16Z",
    "feedUpdated": "2027-01-02T18:40:10Z",
    "found": 7,
-   "lastOk": "2027-01-02T19:42:14Z",
+   "lastOk": "2027-01-02T19:47:16Z",
    "ok": true,
    "serverCheck": {
     "checked": "2027-01-02T19:26:56Z",
@@ -6945,6 +6945,6 @@
    "via": "feed"
   }
  },
- "updated": "2027-01-02T19:42:14Z",
+ "updated": "2027-01-02T19:47:16Z",
  "version": 1
 }
