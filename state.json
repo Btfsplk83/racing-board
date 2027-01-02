@@ -336,8 +336,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2027-01-02T05:03:06Z",
-  "lastOk": "2027-01-02T05:03:06Z",
+  "fetched": "2027-01-02T05:33:28Z",
+  "lastOk": "2027-01-02T05:33:28Z",
   "rows": [
    {
     "cars": [
@@ -5079,7 +5079,7 @@
   "Circuit de Spa-Francorchamps - 1995 - Grand Prix": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2027-01-02T04:32:56Z"
+   "seen": "2027-01-02T05:33:28Z"
   },
   "Circuit de Spa-Francorchamps - Modern - Grand Prix": {
    "practiceMin": 10,
@@ -5209,7 +5209,7 @@
   "WeatherTech Raceway Laguna Seca - Modern - Grand Prix": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2027-01-02T03:32:22Z"
+   "seen": "2027-01-02T05:33:28Z"
   }
  },
  "series": {
@@ -5241,7 +5241,7 @@
    "game": "acevo",
    "id": "acevo-gt-trophy-kyalami-gp",
    "kind": "Daily Race",
-   "lastSeen": "2027-01-02T05:18:25Z",
+   "lastSeen": "2027-01-02T05:33:28Z",
    "starts": [
     "2026-12-30T05:45:00Z",
     "2026-12-30T07:45:00Z",
@@ -5302,9 +5302,8 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2027-01-02T05:18:25Z",
+   "lastSeen": "2027-01-02T05:33:28Z",
    "starts": [
-    "2026-12-30T05:30:00Z",
     "2026-12-30T06:00:00Z",
     "2026-12-30T06:30:00Z",
     "2026-12-30T07:00:00Z",
@@ -5435,7 +5434,8 @@
     "2027-01-02T04:30:00Z",
     "2027-01-02T05:00:00Z",
     "2027-01-02T05:30:00Z",
-    "2027-01-02T06:00:00Z"
+    "2027-01-02T06:00:00Z",
+    "2027-01-02T06:30:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Donington Park - GP",
@@ -5452,7 +5452,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-circuit-of-the-americas-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2027-01-02T05:18:25Z",
+   "lastSeen": "2027-01-02T05:33:28Z",
    "starts": [
     "2026-12-30T14:00:00Z",
     "2026-12-30T17:00:00Z",
@@ -5531,7 +5531,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-imola-gp",
    "kind": "Quick Race",
-   "lastSeen": "2027-01-02T05:18:25Z",
+   "lastSeen": "2027-01-02T05:33:28Z",
    "starts": [
     "2026-12-30T05:45:00Z",
     "2026-12-30T06:15:00Z",
@@ -5681,7 +5681,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2027-01-02T05:18:25Z",
+   "lastSeen": "2027-01-02T05:33:28Z",
    "starts": [
     "2026-12-30T06:30:00Z",
     "2026-12-30T08:30:00Z",
@@ -5737,7 +5737,7 @@
    "game": "acevo",
    "id": "acevo-vintage-trophy-oulton-park-international",
    "kind": "Daily Race",
-   "lastSeen": "2027-01-02T05:18:25Z",
+   "lastSeen": "2027-01-02T05:33:28Z",
    "starts": [
     "2026-12-31T01:45:00Z",
     "2026-12-31T03:45:00Z",
@@ -5932,37 +5932,37 @@
    "firstSeen": "2026-12-28T11:12:33Z",
    "game": "rr",
    "id": "rr-circuit-de-spa-francorchamps-1995-grand-prix",
-   "lastSeen": "2027-01-02T04:32:56Z",
+   "lastSeen": "2027-01-02T05:33:28Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
-     "12556": "2027-01-02T03:32:22Z",
-     "12561": "2027-01-02T04:32:56Z",
+     "12556": "2027-01-02T05:33:28Z",
+     "12561": "2027-01-02T05:33:28Z",
      "12652": "2027-01-02T01:31:18Z",
-     "12829": "2027-01-02T04:32:56Z",
+     "12829": "2027-01-02T05:33:28Z",
      "13049": "2027-01-02T03:32:22Z",
      "13065": "2027-01-02T03:32:22Z",
-     "13183": "2027-01-02T04:32:56Z",
+     "13183": "2027-01-02T05:33:28Z",
      "13539": "2027-01-02T00:28:40Z",
-     "13548": "2027-01-02T04:32:56Z",
-     "14155": "2027-01-02T04:32:56Z",
+     "13548": "2027-01-02T05:33:28Z",
+     "14155": "2027-01-02T05:33:28Z",
      "8645": "2027-01-02T04:32:56Z"
     },
     "cars": {
      "Alfa Romeo 156 Super Touring": "2027-01-02T03:32:22Z",
-     "Audi A4 Super Touring 1995": "2027-01-02T04:32:56Z",
-     "BMW 320i E36 Super Touring": "2027-01-02T03:32:22Z",
-     "Ford Mondeo Super Touring": "2027-01-02T04:32:56Z",
+     "Audi A4 Super Touring 1995": "2027-01-02T05:33:28Z",
+     "BMW 320i E36 Super Touring": "2027-01-02T05:33:28Z",
+     "Ford Mondeo Super Touring": "2027-01-02T05:33:28Z",
      "Honda Accord Super Touring": "2027-01-02T04:32:56Z",
-     "Katsura ST2000": "2027-01-02T04:32:56Z",
+     "Katsura ST2000": "2027-01-02T05:33:28Z",
      "Opel Vectra Super Touring": "2027-01-02T03:32:22Z",
      "Peugeot 406 Super Touring 1998": "2027-01-02T00:28:40Z",
-     "Renault Laguna Super Touring": "2027-01-02T04:32:56Z",
+     "Renault Laguna Super Touring": "2027-01-02T05:33:28Z",
      "Volvo 850 Super Touring": "2027-01-02T01:31:18Z",
-     "Volvo S40 Super Touring": "2027-01-02T04:32:56Z"
+     "Volvo S40 Super Touring": "2027-01-02T05:33:28Z"
     },
     "classes": {
-     "Super Touring": "2027-01-02T04:32:56Z"
+     "Super Touring": "2027-01-02T05:33:28Z"
     }
    },
    "practiceMin": 5,
@@ -6022,7 +6022,8 @@
     "2027-01-02T01:15:00Z",
     "2027-01-02T02:15:00Z",
     "2027-01-02T03:15:00Z",
-    "2027-01-02T04:15:00Z"
+    "2027-01-02T04:15:00Z",
+    "2027-01-02T05:15:00Z"
    ],
    "title": "Super Touring",
    "track": "Circuit de Spa-Francorchamps - 1995 - Grand Prix",
@@ -7092,17 +7093,17 @@
    "firstSeen": "2026-12-28T07:39:55Z",
    "game": "rr",
    "id": "rr-weathertech-raceway-laguna-seca-modern-grand-prix",
-   "lastSeen": "2027-01-02T03:32:22Z",
+   "lastSeen": "2027-01-02T05:33:28Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
-     "13394": "2027-01-02T03:32:22Z"
+     "13394": "2027-01-02T05:33:28Z"
     },
     "cars": {
-     "Alpine A110 Cup": "2027-01-02T03:32:22Z"
+     "Alpine A110 Cup": "2027-01-02T05:33:28Z"
     },
     "classes": {
-     "Alpine A110 Cup": "2027-01-02T03:32:22Z"
+     "Alpine A110 Cup": "2027-01-02T05:33:28Z"
     }
    },
    "practiceMin": 5,
@@ -7129,7 +7130,8 @@
     "2027-01-01T15:30:00Z",
     "2027-01-01T23:30:00Z",
     "2027-01-02T01:30:00Z",
-    "2027-01-02T03:30:00Z"
+    "2027-01-02T03:30:00Z",
+    "2027-01-02T05:30:00Z"
    ],
    "title": "Alpine A110 Cup",
    "track": "WeatherTech Raceway Laguna Seca - Modern - Grand Prix",
@@ -7138,9 +7140,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2027-01-02T05:18:25Z",
+   "checked": "2027-01-02T05:33:28Z",
    "found": 6,
-   "lastOk": "2027-01-02T05:18:25Z",
+   "lastOk": "2027-01-02T05:33:28Z",
    "ok": true
   },
   "ams2": {
@@ -7150,28 +7152,29 @@
    "ok": true
   },
   "lfm": {
-   "checked": "2027-01-02T05:03:06Z",
+   "checked": "2027-01-02T05:33:28Z",
    "found": 21,
-   "lastOk": "2027-01-02T05:03:06Z",
+   "lastOk": "2027-01-02T05:33:28Z",
    "ok": true
   },
   "rr": {
-   "checked": "2027-01-02T05:18:25Z",
+   "checked": "2027-01-02T05:33:28Z",
    "feedUpdated": "2027-01-02T04:39:32Z",
    "found": 7,
-   "lastOk": "2027-01-02T05:18:25Z",
+   "lastOk": "2027-01-02T05:33:28Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2027-01-02T05:03:06Z",
-    "found": 1,
+    "checked": "2027-01-02T05:33:28Z",
+    "found": 2,
     "leadSec": {
-     "Mount Panorama Circuit - Mount Panorama": 254
+     "Circuit de Spa-Francorchamps - 1995 - Grand Prix": 254,
+     "WeatherTech Raceway Laguna Seca - Modern - Grand Prix": 254
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2027-01-02T05:18:25Z",
+ "updated": "2027-01-02T05:33:28Z",
  "version": 1
 }
