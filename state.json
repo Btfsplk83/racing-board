@@ -5184,7 +5184,7 @@
    "game": "acevo",
    "id": "acevo-gt-trophy-kyalami-gp",
    "kind": "Daily Race",
-   "lastSeen": "2027-01-02T16:25:02Z",
+   "lastSeen": "2027-01-02T16:40:22Z",
    "starts": [
     "2026-12-30T17:45:00Z",
     "2026-12-30T19:45:00Z",
@@ -5239,7 +5239,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2027-01-02T16:25:02Z",
+   "lastSeen": "2027-01-02T16:40:22Z",
    "starts": [
     "2026-12-30T18:00:00Z",
     "2026-12-30T18:30:00Z",
@@ -5371,7 +5371,8 @@
     "2027-01-02T15:30:00Z",
     "2027-01-02T16:00:00Z",
     "2027-01-02T16:30:00Z",
-    "2027-01-02T17:00:00Z"
+    "2027-01-02T17:00:00Z",
+    "2027-01-02T17:30:00Z"
    ],
    "title": "GT3 Sprint Cup",
    "track": "Donington Park - GP",
@@ -5388,7 +5389,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-circuit-of-the-americas-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2027-01-02T16:25:02Z",
+   "lastSeen": "2027-01-02T16:40:22Z",
    "starts": [
     "2026-12-30T17:00:00Z",
     "2026-12-30T20:00:00Z",
@@ -5467,7 +5468,7 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-imola-gp",
    "kind": "Quick Race",
-   "lastSeen": "2027-01-02T16:25:02Z",
+   "lastSeen": "2027-01-02T16:40:22Z",
    "starts": [
     "2026-12-30T17:45:00Z",
     "2026-12-30T18:15:00Z",
@@ -5616,9 +5617,8 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2027-01-02T16:25:02Z",
+   "lastSeen": "2027-01-02T16:40:22Z",
    "starts": [
-    "2026-12-30T16:30:00Z",
     "2026-12-30T18:30:00Z",
     "2026-12-30T20:30:00Z",
     "2026-12-30T22:30:00Z",
@@ -5655,7 +5655,8 @@
     "2027-01-02T12:30:00Z",
     "2027-01-02T14:30:00Z",
     "2027-01-02T16:30:00Z",
-    "2027-01-02T18:30:00Z"
+    "2027-01-02T18:30:00Z",
+    "2027-01-02T20:30:00Z"
    ],
    "title": "The Ring",
    "track": "Nurburgring - 24h",
@@ -5672,7 +5673,7 @@
    "game": "acevo",
    "id": "acevo-vintage-trophy-oulton-park-international",
    "kind": "Daily Race",
-   "lastSeen": "2027-01-02T16:25:02Z",
+   "lastSeen": "2027-01-02T16:40:22Z",
    "starts": [
     "2026-12-31T01:45:00Z",
     "2026-12-31T03:45:00Z",
@@ -7019,9 +7020,9 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2027-01-02T16:25:02Z",
+   "checked": "2027-01-02T16:40:22Z",
    "found": 6,
-   "lastOk": "2027-01-02T16:25:02Z",
+   "lastOk": "2027-01-02T16:40:22Z",
    "ok": true
   },
   "ams2": {
@@ -7037,10 +7038,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2027-01-02T16:30:20Z",
+   "checked": "2027-01-02T16:40:22Z",
    "feedUpdated": "2027-01-02T15:40:01Z",
    "found": 7,
-   "lastOk": "2027-01-02T16:30:20Z",
+   "lastOk": "2027-01-02T16:40:22Z",
    "ok": true,
    "serverCheck": {
     "checked": "2027-01-02T16:25:02Z",
@@ -7053,6 +7054,6 @@
    "via": "feed"
   }
  },
- "updated": "2027-01-02T16:30:20Z",
+ "updated": "2027-01-02T16:40:22Z",
  "version": 1
 }
