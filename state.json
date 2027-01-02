@@ -1,7 +1,7 @@
 {
  "jrFeed": {
-  "fetched": "2027-01-02T07:47:43Z",
-  "lastOk": "2027-01-02T07:47:43Z",
+  "fetched": "2027-01-02T08:48:12Z",
+  "lastOk": "2027-01-02T08:48:12Z",
   "rows": [
    {
     "classes": [
@@ -336,8 +336,8 @@
   ]
  },
  "lfmFeed": {
-  "fetched": "2027-01-02T08:18:02Z",
-  "lastOk": "2027-01-02T08:18:02Z",
+  "fetched": "2027-01-02T08:48:12Z",
+  "lastOk": "2027-01-02T08:48:12Z",
   "rows": [
    {
     "cars": [
@@ -1170,10 +1170,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2027-01-02T08:20:00Z",
      "2027-01-02T10:20:00Z",
      "2027-01-02T12:20:00Z",
-     "2027-01-02T14:20:00Z"
+     "2027-01-02T14:20:00Z",
+     "2027-01-02T16:20:00Z"
     ],
     "title": "Open Wheel Championship",
     "track": "Montreal LFM",
@@ -1236,10 +1236,10 @@
     },
     "source": "lfm",
     "starts": [
-     "2027-01-02T08:20:00Z",
      "2027-01-02T10:20:00Z",
      "2027-01-02T12:20:00Z",
-     "2027-01-02T14:20:00Z"
+     "2027-01-02T14:20:00Z",
+     "2027-01-02T16:20:00Z"
     ],
     "title": "Mazda Cup",
     "track": "Bathurst",
@@ -1533,8 +1533,8 @@
  },
  "rrByTrack": true,
  "rrFeed": {
-  "feedUpdated": "2027-01-02T07:39:40Z",
-  "fetched": "2027-01-02T07:47:43Z",
+  "feedUpdated": "2027-01-02T08:39:42Z",
+  "fetched": "2027-01-02T08:48:12Z",
   "series": [
    {
     "anchors": [
@@ -5104,7 +5104,7 @@
   "Hockenheimring - Modern - Grand Prix": {
    "practiceMin": 5,
    "sec": 254,
-   "seen": "2027-01-02T07:47:43Z"
+   "seen": "2027-01-02T08:48:12Z"
   },
   "Mantorp Park - Short Circuit": {
    "practiceMin": 5,
@@ -5241,7 +5241,7 @@
    "game": "acevo",
    "id": "acevo-gt-trophy-kyalami-gp",
    "kind": "Daily Race",
-   "lastSeen": "2027-01-02T08:33:09Z",
+   "lastSeen": "2027-01-02T08:48:12Z",
    "starts": [
     "2026-12-30T09:45:00Z",
     "2026-12-30T11:45:00Z",
@@ -5300,7 +5300,7 @@
    "game": "acevo",
    "id": "acevo-gt3-sprint-cup-donington-park-gp",
    "kind": "Quick Race",
-   "lastSeen": "2027-01-02T08:33:09Z",
+   "lastSeen": "2027-01-02T08:48:12Z",
    "starts": [
     "2026-12-30T09:30:00Z",
     "2026-12-30T10:00:00Z",
@@ -5449,7 +5449,7 @@
    "game": "acevo",
    "id": "acevo-mini-enduro-circuit-of-the-americas-gp",
    "kind": "Weekly Event",
-   "lastSeen": "2027-01-02T08:33:09Z",
+   "lastSeen": "2027-01-02T08:48:12Z",
    "starts": [
     "2026-12-30T14:00:00Z",
     "2026-12-30T17:00:00Z",
@@ -5528,9 +5528,8 @@
    "game": "acevo",
    "id": "acevo-roadster-challenge-imola-gp",
    "kind": "Quick Race",
-   "lastSeen": "2027-01-02T08:33:09Z",
+   "lastSeen": "2027-01-02T08:48:12Z",
    "starts": [
-    "2026-12-30T08:45:00Z",
     "2026-12-30T09:45:00Z",
     "2026-12-30T10:15:00Z",
     "2026-12-30T10:45:00Z",
@@ -5660,7 +5659,8 @@
     "2027-01-02T07:15:00Z",
     "2027-01-02T08:15:00Z",
     "2027-01-02T08:45:00Z",
-    "2027-01-02T09:15:00Z"
+    "2027-01-02T09:15:00Z",
+    "2027-01-02T09:45:00Z"
    ],
    "title": "Roadster Challenge",
    "track": "Imola - GP",
@@ -5677,7 +5677,7 @@
    "game": "acevo",
    "id": "acevo-the-ring-nurburgring-24h",
    "kind": "Daily Race",
-   "lastSeen": "2027-01-02T08:33:09Z",
+   "lastSeen": "2027-01-02T08:48:12Z",
    "starts": [
     "2026-12-30T10:30:00Z",
     "2026-12-30T12:30:00Z",
@@ -5733,7 +5733,7 @@
    "game": "acevo",
    "id": "acevo-vintage-trophy-oulton-park-international",
    "kind": "Daily Race",
-   "lastSeen": "2027-01-02T08:33:09Z",
+   "lastSeen": "2027-01-02T08:48:12Z",
    "starts": [
     "2026-12-31T01:45:00Z",
     "2026-12-31T03:45:00Z",
@@ -6263,7 +6263,7 @@
     10546,
     10556,
     10564,
-    12237,
+    12352,
     12788,
     12790,
     12815,
@@ -6310,57 +6310,57 @@
    "firstSeen": "2026-12-28T09:41:15Z",
    "game": "rr",
    "id": "rr-hockenheimring-modern-grand-prix",
-   "lastSeen": "2027-01-02T07:47:43Z",
+   "lastSeen": "2027-01-02T08:48:12Z",
    "leadSec": 254,
    "pool": {
     "carIds": {
      "10387": "2027-01-02T04:02:33Z",
-     "10541": "2027-01-02T01:00:56Z",
+     "10541": "2027-01-02T08:48:12Z",
      "10546": "2027-01-02T04:02:33Z",
      "10556": "2027-01-02T04:02:33Z",
      "10564": "2027-01-02T04:02:33Z",
-     "12237": "2027-01-01T23:58:16Z",
+     "12352": "2027-01-02T08:48:12Z",
      "12788": "2027-01-02T02:01:29Z",
-     "12790": "2027-01-02T04:02:33Z",
+     "12790": "2027-01-02T08:48:12Z",
      "12815": "2027-01-02T03:02:00Z",
      "13141": "2027-01-02T04:02:33Z",
      "13150": "2027-01-02T07:47:43Z",
      "13160": "2027-01-02T02:01:29Z",
-     "13164": "2027-01-01T23:58:16Z",
+     "13164": "2027-01-02T08:48:12Z",
      "13172": "2027-01-02T02:01:29Z",
      "13174": "2027-01-02T07:47:43Z",
-     "13572": "2027-01-02T07:47:43Z",
+     "13572": "2027-01-02T08:48:12Z",
      "13591": "2027-01-02T04:02:33Z",
      "13594": "2027-01-02T07:47:43Z",
-     "13597": "2027-01-02T07:47:43Z",
+     "13597": "2027-01-02T08:48:12Z",
      "13603": "2027-01-02T04:02:33Z",
-     "13617": "2027-01-02T04:02:33Z",
-     "13620": "2027-01-02T07:47:43Z"
+     "13617": "2027-01-02T08:48:12Z",
+     "13620": "2027-01-02T08:48:12Z"
     },
     "cars": {
      "Aston Martin Vantage AMR GT3 EVO DTM": "2027-01-02T04:02:33Z",
-     "Audi R8 LMS GT3 EVO DTM": "2027-01-02T01:00:56Z",
-     "Audi R8 LMS GT3 EVO II DTM": "2027-01-02T02:01:29Z",
-     "BMW M4 GT3 DTM": "2027-01-02T04:02:33Z",
-     "BMW M4 GT3 EVO DTM": "2027-01-02T04:02:33Z",
+     "Audi R8 LMS GT3 EVO DTM": "2027-01-02T08:48:12Z",
+     "Audi R8 LMS GT3 EVO II DTM": "2027-01-02T08:48:12Z",
+     "BMW M4 GT3 DTM": "2027-01-02T08:48:12Z",
+     "BMW M4 GT3 EVO DTM": "2027-01-02T08:48:12Z",
      "BMW M6 GT3 DTM": "2027-01-02T04:02:33Z",
      "Ferrari 296 GT3 DTM": "2027-01-02T04:02:33Z",
      "Ferrari 488 GT3 EVO 2020 DTM": "2027-01-02T04:02:33Z",
      "Ford Mustang GT3 EVO DTM": "2027-01-02T04:02:33Z",
      "Lamborghini Hurac\u00e1n GT3 EVO II DTM": "2027-01-02T02:01:29Z",
      "Lamborghini Temerario GT3 DTM": "2027-01-02T07:47:43Z",
-     "McLaren 720S GT3 EVO DTM": "2027-01-02T07:47:43Z",
-     "Mercedes-AMG GT3 2020 DTM": "2027-01-02T07:47:43Z",
+     "McLaren 720S GT3 EVO DTM": "2027-01-02T08:48:12Z",
+     "Mercedes-AMG GT3 2020 DTM": "2027-01-02T08:48:12Z",
      "Porsche 911 GT3 R (2019) DTM": "2027-01-02T04:02:33Z",
      "Porsche 911 GT3 R (992) DTM": "2027-01-02T07:47:43Z",
-     "Porsche 911 GT3 R (992.2) DTM": "2027-01-02T07:47:43Z"
+     "Porsche 911 GT3 R (992.2) DTM": "2027-01-02T08:48:12Z"
     },
     "classes": {
-     "DTM 2021": "2027-01-02T04:02:33Z",
-     "DTM 2023": "2027-01-01T23:58:16Z",
-     "DTM 2024": "2027-01-02T04:02:33Z",
-     "DTM 2025": "2027-01-02T07:47:43Z",
-     "DTM 2026": "2027-01-02T07:47:43Z"
+     "DTM 2021": "2027-01-02T08:48:12Z",
+     "DTM 2023": "2027-01-02T08:48:12Z",
+     "DTM 2024": "2027-01-02T08:48:12Z",
+     "DTM 2025": "2027-01-02T08:48:12Z",
+     "DTM 2026": "2027-01-02T08:48:12Z"
     }
    },
    "practiceMin": 5,
@@ -6418,7 +6418,8 @@
     "2027-01-02T01:45:00Z",
     "2027-01-02T02:45:00Z",
     "2027-01-02T03:45:00Z",
-    "2027-01-02T07:45:00Z"
+    "2027-01-02T07:45:00Z",
+    "2027-01-02T08:45:00Z"
    ],
    "title": "DTM 2021 + DTM 2023 + DTM 2024 + DTM 2025 + DTM 2026",
    "track": "Hockenheimring - Modern - Grand Prix",
@@ -7108,42 +7109,40 @@
  },
  "sources": {
   "acevo": {
-   "checked": "2027-01-02T08:33:09Z",
+   "checked": "2027-01-02T08:48:12Z",
    "found": 6,
-   "lastOk": "2027-01-02T08:33:09Z",
+   "lastOk": "2027-01-02T08:48:12Z",
    "ok": true
   },
   "ams2": {
-   "checked": "2027-01-02T07:47:43Z",
+   "checked": "2027-01-02T08:48:12Z",
    "found": 8,
-   "lastOk": "2027-01-02T07:47:43Z",
+   "lastOk": "2027-01-02T08:48:12Z",
    "ok": true
   },
   "lfm": {
-   "checked": "2027-01-02T08:18:02Z",
+   "checked": "2027-01-02T08:48:12Z",
    "found": 21,
-   "lastOk": "2027-01-02T08:18:02Z",
+   "lastOk": "2027-01-02T08:48:12Z",
    "ok": true
   },
   "rr": {
-   "checked": "2027-01-02T08:33:09Z",
-   "feedUpdated": "2027-01-02T07:39:40Z",
+   "checked": "2027-01-02T08:48:12Z",
+   "feedUpdated": "2027-01-02T08:39:42Z",
    "found": 7,
-   "lastOk": "2027-01-02T08:33:09Z",
+   "lastOk": "2027-01-02T08:48:12Z",
    "ok": true,
    "serverCheck": {
-    "checked": "2027-01-02T08:18:02Z",
-    "found": 3,
+    "checked": "2027-01-02T08:48:12Z",
+    "found": 1,
     "leadSec": {
-     "Circuit de Spa-Francorchamps - 1995 - Grand Prix": 254,
-     "Mount Panorama Circuit - Mount Panorama": 254,
-     "N\u00fcrburgring - Nordschleife - NLS": 244
+     "Hockenheimring - Modern - Grand Prix": 254
     },
     "mismatch": []
    },
    "via": "feed"
   }
  },
- "updated": "2027-01-02T08:33:09Z",
+ "updated": "2027-01-02T08:48:12Z",
  "version": 1
 }
