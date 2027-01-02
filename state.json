@@ -7074,10 +7074,10 @@
    "ok": true
   },
   "rr": {
-   "checked": "2027-01-02T12:35:07Z",
+   "checked": "2027-01-02T12:45:09Z",
    "feedUpdated": "2027-01-02T11:39:50Z",
    "found": 7,
-   "lastOk": "2027-01-02T12:35:07Z",
+   "lastOk": "2027-01-02T12:45:09Z",
    "ok": true,
    "serverCheck": {
     "checked": "2027-01-02T12:19:59Z",
@@ -7091,6 +7091,6 @@
    "via": "feed"
   }
  },
- "updated": "2027-01-02T12:35:07Z",
+ "updated": "2027-01-02T12:45:09Z",
  "version": 1
 }
